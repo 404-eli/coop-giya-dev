@@ -1,26 +1,125 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+/*
+ * Design tokens. Source: section 4 of docs/FinHealth-frontend-plan.md,
+ * which comes from reference/styles.css. Components use these names only.
+ * Never type a raw hex color outside this block.
+ */
+@theme static {
+  /* Turn off Tailwind's default palette so only our tokens exist. */
+  --color-*: initial;
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+  /* Brand and surfaces */
+  --color-violet: #5359a8;
+  --color-violet-ink: #5b4bc4;
+  --color-violet-soft: #e6e5f6;
+  --color-bg: #f7f7f8;
+  --color-card: #ffffff;
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  /* Text */
+  --color-ink: #1f2a37;
+  --color-ink-2: #2f3542;
+  --color-muted: #6b7280;
+
+  /* Lines and tracks */
+  --color-rule: #e7e7ea;
+  --color-border: #d5d5d8;
+  --color-track: #e8e7e1;
+
+  /* Status (score colors: under 40 bad, 40 to 59 warn, 60 or more good) */
+  --color-good: #2e7d5b;
+  --color-warn: #c98a2e;
+  --color-bad: #b23a2e;
+
+  /* Other */
+  --color-peach-shadow: rgba(244, 160, 128, 0.35);
+  --color-alert-bg: #f7e0dc;
+  --color-alert-ink: #a33a2d;
+  --color-branch-dot: #f08a5d;
+
+  /* Shell extras from reference/styles.css (not yet in plan section 4) */
+  --color-logo: #d9d9d9;
+  --color-logo-ink: #8a8a8a;
+  --color-avatar: #fce3cf;
+  --color-bell: #b8bec6;
+  --color-notify: #e5484d;
+
+  /* Tags: background and text */
+  --color-tag-fragile-bg: #fbebd3;
+  --color-tag-fragile-ink: #c98a2e;
+  --color-tag-exposed-bg: #fbe1df;
+  --color-tag-exposed-ink: #c24a3f;
+  --color-tag-surveyed-bg: #e3f1e8;
+  --color-tag-surveyed-ink: #3e8a60;
+  --color-tag-estimated-bg: #ececea;
+  --color-tag-estimated-ink: #7a7a72;
+  --color-tag-topic-bg: #e4e9f4;
+  --color-tag-topic-ink: #44558a;
+  --color-tag-high-bg: #eaf4ee;
+  --color-tag-high-ink: #3e7f5e;
+  --color-tag-moderate-bg: #fbf1e2;
+  --color-tag-moderate-ink: #b48434;
+  --color-tag-low-bg: #f1f1f0;
+  --color-tag-low-ink: #7c7f84;
+
+  /* Map scale: fragile members, five steps light to dark */
+  --color-map-fragile-1: #fde7d8;
+  --color-map-fragile-2: #f9c3a3;
+  --color-map-fragile-3: #f29a73;
+  --color-map-fragile-4: #e0684a;
+  --color-map-fragile-5: #b23a2e;
+
+  /* Map scale: member count, five steps light to dark */
+  --color-map-count-1: #e6e5f6;
+  --color-map-count-2: #c3c3ea;
+  --color-map-count-3: #9a9cd8;
+  --color-map-count-4: #6e73c0;
+  --color-map-count-5: #4a4f9c;
+
+  /* Map: areas with no members */
+  --color-map-empty: #e6e6ea;
+
+  /* Fonts (the variables come from next/font in app/layout.tsx) */
+  --font-head: var(--font-lexend), system-ui, sans-serif;
+  --font-body: var(--font-inter), system-ui, sans-serif;
+  --font-mono: var(--font-space-mono), ui-monospace, monospace;
+
+  /* Corner radius */
+  --radius-menu: 40px;
+  --radius-tab: 26px;
+  --radius-stat: 36px;
+  --radius-list: 40px;
+  --radius-search: 10px;
+  --radius-control: 3px;
+  --radius-map: 16px;
+
+  /* Shadow */
+  --shadow-stat: 6px 8px 14px var(--color-peach-shadow);
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--color-bg);
+  color: var(--color-ink);
+  font: 15px/1.5 var(--font-body);
+}
+
+@layer base {
+  /* Visible focus ring everywhere. Components can override the color. */
+  :focus-visible {
+    outline: 2px solid var(--color-violet-ink);
+    outline-offset: 2px;
+  }
+
+  button {
+    cursor: pointer;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
 }
