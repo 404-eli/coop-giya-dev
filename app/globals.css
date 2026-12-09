@@ -44,6 +44,10 @@
   --color-bell: #b8bec6;
   --color-notify: #e5484d;
 
+  /* Component extras from reference/styles.css (not yet in plan section 4) */
+  --color-stat-label: #555d57;
+  --color-faint: #9aa0a6;
+
   /* Tags: background and text */
   --color-tag-fragile-bg: #fbebd3;
   --color-tag-fragile-ink: #c98a2e;
