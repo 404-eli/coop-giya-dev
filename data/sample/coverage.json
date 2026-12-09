@@ -1,0 +1,13 @@
+{
+  "sample": true,
+  "note": "SAMPLE DATA. Made up for the front-end prototype. Values copied from reference/app.js.",
+  "data": [
+    { "barangay": "Tibungco", "members": 684, "surveyedPct": 41 },
+    { "barangay": "Mandug", "members": 512, "surveyedPct": 36 },
+    { "barangay": "Bangkas Heights", "members": 598, "surveyedPct": 33 },
+    { "barangay": "Cabantian", "members": 743, "surveyedPct": 29 },
+    { "barangay": "Waan", "members": 461, "surveyedPct": 22 },
+    { "barangay": "Katipunan", "members": 702, "surveyedPct": 11 },
+    { "barangay": "Salvacion", "members": 612, "surveyedPct": 8 }
+  ]
+}

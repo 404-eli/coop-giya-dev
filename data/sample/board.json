@@ -1,0 +1,41 @@
+{
+  "sample": true,
+  "note": "SAMPLE DATA. Made up for the front-end prototype. Values copied from reference/app.js.",
+  "data": [
+    {
+      "id": "m1", "name": "Marilou Bantayan", "occupation": "Fisherfolk", "barangay": "Tibungco",
+      "tags": ["Fragile", "Exposed", "Surveyed"],
+      "scoreParts": { "dayToDay": 41, "resilience": 28, "goals": 55, "confidence": 47 },
+      "scoreChange": -11, "lastSurveyDate": "2026-03-14",
+      "reasonShort": "Deposits shrank three months running. Two loan top-ups in the same period."
+    },
+    {
+      "id": "m2", "name": "Precy Ramos", "occupation": "Sari-sari store", "barangay": "Waan",
+      "tags": ["Fragile", "Estimated"],
+      "scoreParts": { "dayToDay": 44, "resilience": 30, "goals": 50, "confidence": 38 },
+      "scoreChange": -12, "lastSurveyDate": "2025-11-30",
+      "reasonShort": "No survey in 8 months. Score estimated from transaction pattern. Confidence is low."
+    },
+    {
+      "id": "m3", "name": "Danilo Ceniza", "occupation": "Banana farmworker", "barangay": "Katipunan",
+      "tags": ["Fragile", "Exposed", "Estimated"],
+      "scoreParts": { "dayToDay": 22, "resilience": 35, "goals": 40, "confidence": 30 },
+      "scoreChange": -9, "lastSurveyDate": "2025-10-07",
+      "reasonShort": "Wage deposits stopped in April. No withdrawal pattern since. Possible income loss."
+    },
+    {
+      "id": "m4", "name": "Editha Solano", "occupation": "Market vendor", "barangay": "Bangkas Heights",
+      "tags": ["Exposed", "Surveyed"],
+      "scoreParts": { "dayToDay": 62, "resilience": 48, "goals": 58, "confidence": 60 },
+      "scoreChange": -3, "lastSurveyDate": "2026-01-21",
+      "reasonShort": "Steady, but supplier prices rise ahead of a forecast dry spell."
+    },
+    {
+      "id": "m5", "name": "Luz Amparo", "occupation": "Fisherfolk", "barangay": "Salvacion",
+      "tags": ["Fragile", "Exposed", "Estimated"],
+      "scoreParts": { "dayToDay": 40, "resilience": 18, "goals": 45, "confidence": 35 },
+      "scoreChange": -8, "lastSurveyDate": "2025-09-18",
+      "reasonShort": "Savings drawn to zero twice this year. Estimated score. No recent survey."
+    }
+  ]
+}

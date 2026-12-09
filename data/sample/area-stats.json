@@ -1,0 +1,276 @@
+{
+  "sample": true,
+  "note": "SAMPLE DATA. Made up for the front-end prototype with the formula in reference/app.js. Region totals add up every city in the region. Province rows cover Region XI only. City rows cover Davao del Norte and Davao del Sur only.",
+  "data": [
+    {
+      "psgc": 100000000,
+      "level": "region",
+      "members": 0,
+      "fragile": 0
+    },
+    {
+      "psgc": 200000000,
+      "level": "region",
+      "members": 0,
+      "fragile": 0
+    },
+    {
+      "psgc": 300000000,
+      "level": "region",
+      "members": 0,
+      "fragile": 0
+    },
+    {
+      "psgc": 400000000,
+      "level": "region",
+      "members": 0,
+      "fragile": 0
+    },
+    {
+      "psgc": 500000000,
+      "level": "region",
+      "members": 0,
+      "fragile": 0
+    },
+    {
+      "psgc": 600000000,
+      "level": "region",
+      "members": 0,
+      "fragile": 0
+    },
+    {
+      "psgc": 700000000,
+      "level": "region",
+      "members": 0,
+      "fragile": 0
+    },
+    {
+      "psgc": 800000000,
+      "level": "region",
+      "members": 0,
+      "fragile": 0
+    },
+    {
+      "psgc": 900000000,
+      "level": "region",
+      "members": 2436,
+      "fragile": 266
+    },
+    {
+      "psgc": 1000000000,
+      "level": "region",
+      "members": 17478,
+      "fragile": 2846
+    },
+    {
+      "psgc": 1100000000,
+      "level": "region",
+      "members": 131567,
+      "fragile": 18890
+    },
+    {
+      "psgc": 1200000000,
+      "level": "region",
+      "members": 15195,
+      "fragile": 2389
+    },
+    {
+      "psgc": 1300000000,
+      "level": "region",
+      "members": 0,
+      "fragile": 0
+    },
+    {
+      "psgc": 1400000000,
+      "level": "region",
+      "members": 0,
+      "fragile": 0
+    },
+    {
+      "psgc": 1600000000,
+      "level": "region",
+      "members": 9408,
+      "fragile": 1433
+    },
+    {
+      "psgc": 1700000000,
+      "level": "region",
+      "members": 0,
+      "fragile": 0
+    },
+    {
+      "psgc": 1800000000,
+      "level": "region",
+      "members": 0,
+      "fragile": 0
+    },
+    {
+      "psgc": 1900000000,
+      "level": "region",
+      "members": 3576,
+      "fragile": 541
+    },
+    {
+      "psgc": 1102300000,
+      "level": "province",
+      "members": 57698,
+      "fragile": 7091
+    },
+    {
+      "psgc": 1102400000,
+      "level": "province",
+      "members": 33852,
+      "fragile": 5083
+    },
+    {
+      "psgc": 1102500000,
+      "level": "province",
+      "members": 16360,
+      "fragile": 3027
+    },
+    {
+      "psgc": 1108200000,
+      "level": "province",
+      "members": 17357,
+      "fragile": 2872
+    },
+    {
+      "psgc": 1108600000,
+      "level": "province",
+      "members": 6300,
+      "fragile": 817
+    },
+    {
+      "psgc": 1102401000,
+      "level": "city",
+      "members": 2033,
+      "fragile": 478
+    },
+    {
+      "psgc": 1102403000,
+      "level": "city",
+      "members": 1524,
+      "fragile": 194
+    },
+    {
+      "psgc": 1102404000,
+      "level": "city",
+      "members": 2259,
+      "fragile": 221
+    },
+    {
+      "psgc": 1102406000,
+      "level": "city",
+      "members": 993,
+      "fragile": 265
+    },
+    {
+      "psgc": 1102407000,
+      "level": "city",
+      "members": 1694,
+      "fragile": 169
+    },
+    {
+      "psgc": 1102408000,
+      "level": "city",
+      "members": 1999,
+      "fragile": 182
+    },
+    {
+      "psgc": 1102410000,
+      "level": "city",
+      "members": 1163,
+      "fragile": 96
+    },
+    {
+      "psgc": 1102411000,
+      "level": "city",
+      "members": 275,
+      "fragile": 21
+    },
+    {
+      "psgc": 1102412000,
+      "level": "city",
+      "members": 2662,
+      "fragile": 518
+    },
+    {
+      "psgc": 1102414000,
+      "level": "city",
+      "members": 850,
+      "fragile": 157
+    },
+    {
+      "psgc": 1130700000,
+      "level": "city",
+      "members": 18400,
+      "fragile": 2782
+    },
+    {
+      "psgc": 1102301000,
+      "level": "city",
+      "members": 5146,
+      "fragile": 479
+    },
+    {
+      "psgc": 1102303000,
+      "level": "city",
+      "members": 4690,
+      "fragile": 570
+    },
+    {
+      "psgc": 1102305000,
+      "level": "city",
+      "members": 1121,
+      "fragile": 283
+    },
+    {
+      "psgc": 1102314000,
+      "level": "city",
+      "members": 1607,
+      "fragile": 280
+    },
+    {
+      "psgc": 1102315000,
+      "level": "city",
+      "members": 9100,
+      "fragile": 1262
+    },
+    {
+      "psgc": 1102317000,
+      "level": "city",
+      "members": 2437,
+      "fragile": 185
+    },
+    {
+      "psgc": 1102318000,
+      "level": "city",
+      "members": 2339,
+      "fragile": 434
+    },
+    {
+      "psgc": 1102319000,
+      "level": "city",
+      "members": 22600,
+      "fragile": 2120
+    },
+    {
+      "psgc": 1102322000,
+      "level": "city",
+      "members": 3899,
+      "fragile": 301
+    },
+    {
+      "psgc": 1102323000,
+      "level": "city",
+      "members": 1099,
+      "fragile": 237
+    },
+    {
+      "psgc": 1102324000,
+      "level": "city",
+      "members": 3660,
+      "fragile": 940
+    }
+  ]
+}

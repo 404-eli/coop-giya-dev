@@ -1,0 +1,34 @@
+{
+  "sample": true,
+  "note": "SAMPLE DATA. Made up for the front-end prototype. Values copied from reference/app.js. Recommendation dates are year and month only.",
+  "data": {
+    "id": "m3",
+    "name": "Danilo Ceniza",
+    "occupation": "Banana farmworker",
+    "barangay": "Katipunan",
+    "tags": [
+      "Fragile",
+      "Exposed",
+      "Estimated"
+    ],
+    "scoreParts": {
+      "dayToDay": 22,
+      "resilience": 35,
+      "goals": 40,
+      "confidence": 30
+    },
+    "scoreChange": -9,
+    "lastSurveyDate": "2025-10-07",
+    "reasonShort": "Wage deposits stopped in April. No withdrawal pattern since. Possible income loss.",
+    "transactionSummary": "Wage deposits stopped in April. No withdrawal pattern since. Possible income loss.",
+    "surveyNote": "Last answers from October 2025. He asked for help yesterday about lost work.",
+    "recommendations": [
+      {
+        "date": "2026-01",
+        "productName": "Livelihood loan referral",
+        "outcomeText": "Not started",
+        "outcomeStatus": "bad"
+      }
+    ]
+  }
+}

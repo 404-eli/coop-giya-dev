@@ -1,0 +1,14 @@
+{
+  "sample": true,
+  "note": "SAMPLE DATA. Made up for the front-end prototype. Values copied from reference/app.js.",
+  "data": {
+    "fragileCount": 612,
+    "fragileChange": "▲ 38 since May",
+    "surveyedPct": 31,
+    "surveyedChange": "▲ 6 pts since May",
+    "helpCount": 23,
+    "helpUnanswered": 9,
+    "healthyCount": 700,
+    "healthyChange": "▲ 6 pts since May"
+  }
+}

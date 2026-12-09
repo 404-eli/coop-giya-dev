@@ -1,0 +1,326 @@
+// Run with: npm run check:data
+//
+// Calls every function in lib/data and checks the results against lib/types.ts at
+// run time: exact field names (nothing extra, nothing missing), value types, allowed
+// words, and links between files. TypeScript checks the call signatures at build time.
+
+import { spawnSync } from "node:child_process";
+import { readFileSync, readdirSync } from "node:fs";
+import { join } from "node:path";
+
+import * as live from "../lib/data/live";
+import * as sample from "../lib/data/sample";
+import type {
+  AreaStat,
+  Branch,
+  CoverageRow,
+  DidItWorkSummary,
+  HelpRequest,
+  MemberDetail,
+  MemberRow,
+  ProductResult,
+  Stats,
+} from "../lib/types";
+
+// Compile-time: live.ts must offer exactly what sample.ts offers.
+const liveMatchesSample: typeof sample = live;
+void liveMatchesSample;
+
+const root = join(__dirname, "..");
+const failures: string[] = [];
+let passed = 0;
+
+function check(name: string, ok: boolean, detail = "") {
+  if (ok) {
+    passed++;
+    console.log(`  ok    ${name}`);
+  } else {
+    failures.push(name);
+    console.log(`  FAIL  ${name}${detail ? `: ${detail}` : ""}`);
+  }
+}
+
+// ---------- tiny validators: each returns a list of problems ----------
+
+type Obj = Record<string, unknown>;
+const isObj = (x: unknown): x is Obj => typeof x === "object" && x !== null && !Array.isArray(x);
+const isStr = (x: unknown): x is string => typeof x === "string";
+const isNum = (x: unknown): x is number => typeof x === "number" && Number.isFinite(x);
+const isInt = (x: unknown): x is number => Number.isInteger(x);
+const isIsoDate = (x: unknown) => isStr(x) && /^\d{4}-\d{2}-\d{2}$/.test(x) && !Number.isNaN(Date.parse(x));
+const isIsoTime = (x: unknown) => isStr(x) && /^\d{4}-\d{2}-\d{2}T/.test(x) && !Number.isNaN(Date.parse(x));
+
+/** The object must have exactly these keys: nothing renamed, added, or missing. */
+function keys(o: unknown, expected: string[], path: string, errs: string[], optional: string[] = []) {
+  if (!isObj(o)) return void errs.push(`${path} is not an object`);
+  for (const k of expected) if (!(k in o)) errs.push(`${path}.${k} is missing`);
+  for (const k of Object.keys(o))
+    if (!expected.includes(k) && !optional.includes(k)) errs.push(`${path}.${k} is not in the type`);
+}
+
+function field(o: unknown, k: string, test: (x: unknown) => boolean, what: string, path: string, errs: string[]) {
+  if (isObj(o) && k in o && !test(o[k])) errs.push(`${path}.${k} should be ${what}, got ${JSON.stringify(o[k])}`);
+}
+
+const oneOf = (...values: string[]) => (x: unknown) => isStr(x) && values.includes(x);
+const score = (x: unknown) => isNum(x) && x >= 0 && x <= 100;
+
+function vStats(x: unknown, p = "Stats"): string[] {
+  const e: string[] = [];
+  keys(x, ["fragileCount", "fragileChange", "surveyedPct", "surveyedChange", "helpCount", "helpUnanswered", "healthyCount", "healthyChange"], p, e);
+  for (const k of ["fragileCount", "surveyedPct", "helpCount", "helpUnanswered", "healthyCount"]) field(x, k, isNum, "a number", p, e);
+  for (const k of ["fragileChange", "surveyedChange", "healthyChange"]) field(x, k, isStr, "a string", p, e);
+  return e;
+}
+
+const ROW_KEYS = ["id", "name", "occupation", "barangay", "tags", "scoreParts", "scoreChange", "lastSurveyDate", "reasonShort"];
+
+function vRow(x: unknown, p = "MemberRow", extra: string[] = []): string[] {
+  const e: string[] = [];
+  keys(x, [...ROW_KEYS, ...extra], p, e);
+  for (const k of ["id", "name", "occupation", "barangay", "reasonShort"]) field(x, k, isStr, "a string", p, e);
+  field(x, "scoreChange", isNum, "a number", p, e);
+  field(x, "lastSurveyDate", (v) => v === null || isIsoDate(v), "null or an ISO date", p, e);
+  if (isObj(x)) {
+    const tags = x.tags;
+    if (!Array.isArray(tags) || !tags.every(oneOf("Fragile", "Exposed", "Surveyed", "Estimated")) || new Set(tags).size !== tags.length)
+      e.push(`${p}.tags should be a list of unique Fragile, Exposed, Surveyed, or Estimated`);
+    keys(x.scoreParts, ["dayToDay", "resilience", "goals", "confidence"], `${p}.scoreParts`, e);
+    for (const k of ["dayToDay", "resilience", "goals", "confidence"]) field(x.scoreParts, k, score, "a number from 0 to 100", `${p}.scoreParts`, e);
+  }
+  return e;
+}
+
+function vDetail(x: unknown, p = "MemberDetail"): string[] {
+  const e = vRow(x, p, ["transactionSummary", "surveyNote", "recommendations"]);
+  field(x, "transactionSummary", isStr, "a string", p, e);
+  field(x, "surveyNote", isStr, "a string", p, e);
+  const recs = isObj(x) ? x.recommendations : undefined;
+  if (!Array.isArray(recs)) e.push(`${p}.recommendations should be a list`);
+  else
+    recs.forEach((r, i) => {
+      const rp = `${p}.recommendations[${i}]`;
+      keys(r, ["date", "productName", "outcomeText", "outcomeStatus"], rp, e);
+      for (const k of ["date", "productName", "outcomeText"]) field(r, k, isStr, "a string", rp, e);
+      field(r, "outcomeStatus", oneOf("good", "bad", "pending"), "good, bad, or pending", rp, e);
+    });
+  return e;
+}
+
+function vHelp(x: unknown, p = "HelpRequest"): string[] {
+  const e: string[] = [];
+  keys(x, ["id", "memberId", "name", "barangay", "topic", "message", "createdAt", "status"], p, e);
+  for (const k of ["id", "memberId", "name", "barangay", "topic", "message"]) field(x, k, isStr, "a string", p, e);
+  field(x, "createdAt", isIsoTime, "an ISO date and time", p, e);
+  field(x, "status", oneOf("unanswered", "answered"), "unanswered or answered", p, e);
+  return e;
+}
+
+function vProduct(x: unknown, p = "ProductResult"): string[] {
+  const e: string[] = [];
+  keys(x, ["id", "name", "type", "holders", "effectMatched", "effectRaw", "confidence", "trend", "note"], p, e, ["flagged"]);
+  for (const k of ["id", "name", "type", "note"]) field(x, k, isStr, "a string", p, e);
+  for (const k of ["holders", "effectMatched", "effectRaw"]) field(x, k, isNum, "a number", p, e);
+  field(x, "confidence", oneOf("High", "Moderate", "Low"), "High, Moderate, or Low", p, e);
+  if (isObj(x)) {
+    keys(x.trend, ["takers", "matched", "months"], `${p}.trend`, e);
+    if (isObj(x.trend)) {
+      const { takers, matched, months } = x.trend;
+      if (
+        !Array.isArray(takers) || !Array.isArray(matched) || !Array.isArray(months) ||
+        !takers.every(isNum) || !matched.every(isNum) || !months.every(isStr)
+      ) e.push(`${p}.trend lists have the wrong item types`);
+      else if (takers.length !== matched.length || takers.length !== months.length) e.push(`${p}.trend lists have different lengths`);
+    }
+    if ("flagged" in x && x.flagged !== undefined) {
+      keys(x.flagged, ["text", "date", "referredTo"], `${p}.flagged`, e);
+      field(x.flagged, "text", isStr, "a string", `${p}.flagged`, e);
+      field(x.flagged, "date", isIsoDate, "an ISO date", `${p}.flagged`, e);
+      field(x.flagged, "referredTo", isStr, "a string", `${p}.flagged`, e);
+    }
+  }
+  return e;
+}
+
+function vSummary(x: unknown, p = "DidItWorkSummary"): string[] {
+  const e: string[] = [];
+  const ks = ["membersOnPositive", "membersOnPositivePct", "avgLift", "avgLiftChange", "lossesAvoided", "productsDragging"];
+  keys(x, ks, p, e);
+  for (const k of ks) field(x, k, isNum, "a number", p, e);
+  return e;
+}
+
+function vCoverage(x: unknown, p = "CoverageRow"): string[] {
+  const e: string[] = [];
+  keys(x, ["barangay", "members", "surveyedPct"], p, e);
+  field(x, "barangay", isStr, "a string", p, e);
+  field(x, "members", isInt, "a whole number", p, e);
+  field(x, "surveyedPct", score, "a number from 0 to 100", p, e);
+  return e;
+}
+
+function vArea(x: unknown, p = "AreaStat"): string[] {
+  const e: string[] = [];
+  keys(x, ["psgc", "level", "members", "fragile"], p, e);
+  field(x, "psgc", isInt, "a whole number", p, e);
+  field(x, "level", oneOf("region", "province", "city"), "region, province, or city", p, e);
+  field(x, "members", isInt, "a whole number", p, e);
+  field(x, "fragile", isInt, "a whole number", p, e);
+  if (isObj(x) && isNum(x.members) && isNum(x.fragile) && x.fragile > x.members) e.push(`${p}.fragile is more than members`);
+  return e;
+}
+
+function vBranch(x: unknown, p = "Branch"): string[] {
+  const e: string[] = [];
+  keys(x, ["name", "cityPsgc"], p, e);
+  field(x, "name", isStr, "a string", p, e);
+  field(x, "cityPsgc", isInt, "a whole number", p, e);
+  return e;
+}
+
+const each = (list: unknown, v: (x: unknown, p: string) => string[], name: string): string[] =>
+  Array.isArray(list) ? list.flatMap((x, i) => v(x, `${name}[${i}]`)) : [`${name} should be a list`];
+
+const report = (name: string, errs: string[]) => check(name, errs.length === 0, errs.slice(0, 4).join("; "));
+
+const timed = async <T>(fn: () => Promise<T>) => {
+  const t0 = performance.now();
+  const value = await fn();
+  return { value, ms: performance.now() - t0 };
+};
+
+// ---------- the checks ----------
+
+async function main() {
+  const json = (path: string) => JSON.parse(readFileSync(join(root, path), "utf8"));
+
+  console.log("\nSample files are marked as sample data");
+  const sampleFiles = [
+    ...readdirSync(join(root, "data/sample")).filter((f) => f.endsWith(".json")).map((f) => `data/sample/${f}`),
+    ...readdirSync(join(root, "data/sample/members")).filter((f) => f.endsWith(".json")).map((f) => `data/sample/members/${f}`),
+  ];
+  const unmarked = sampleFiles.filter((f) => {
+    const j = json(f);
+    return j.sample !== true || !isStr(j.note) || !j.note.startsWith("SAMPLE DATA");
+  });
+  check(`all ${sampleFiles.length} files have "sample": true and a SAMPLE DATA note`, unmarked.length === 0, unmarked.join(", "));
+
+  console.log("\nEvery function returns what its type says, after the 300 ms delay");
+  const a = await timed(() => sample.getStats());
+  const stats: Stats = a.value;
+  report("getStats: Stats", vStats(stats));
+
+  const b = await timed(() => sample.getBoard());
+  const board: MemberRow[] = b.value;
+  report("getBoard: MemberRow[]", each(board, vRow, "board"));
+  check("getBoard: not empty, ids are unique", board.length > 0 && new Set(board.map((r) => r.id)).size === board.length);
+
+  const details: MemberDetail[] = [];
+  for (const row of board) {
+    const d = await sample.getMember(row.id);
+    if (d) details.push(d);
+  }
+  report("getMember: MemberDetail for every board row", [
+    ...(details.length === board.length ? [] : [`only ${details.length} of ${board.length} members found`]),
+    ...each(details, vDetail, "member"),
+  ]);
+  const rowMismatch = details.filter((d) => {
+    const row = board.find((r) => r.id === d.id);
+    return !row || JSON.stringify(ROW_KEYS.map((k) => (row as unknown as Obj)[k])) !== JSON.stringify(ROW_KEYS.map((k) => (d as unknown as Obj)[k]));
+  });
+  check("getMember: row fields match the board row", rowMismatch.length === 0, rowMismatch.map((d) => d.id).join(", "));
+  const c = await timed(() => sample.getMember("nobody"));
+  check("getMember: unknown id gives null", c.value === null);
+  check("getMember: ids like __proto__ give null", (await sample.getMember("__proto__")) === null);
+
+  const d = await timed(() => sample.getHelpRequests());
+  const help: HelpRequest[] = d.value;
+  report("getHelpRequests: HelpRequest[]", each(help, vHelp, "help"));
+  const newest = Math.max(...help.map((h) => Date.parse(h.createdAt)));
+  const hoursAgo = (Date.now() - newest) / 3_600_000;
+  check("getHelpRequests: newest request reads about 2 hours ago", Math.abs(hoursAgo - 2) < 0.05, `${hoursAgo.toFixed(2)} hours`);
+  const unknownMembers = help.filter((h) => !board.some((r) => r.id === h.memberId)).map((h) => h.memberId);
+  console.log(`  note  ${unknownMembers.length} help requests name members who are not on the board (${unknownMembers.join(", ")}); getMember gives null for them`);
+
+  const e = await timed(() => sample.getDidItWork());
+  const didItWork: { summary: DidItWorkSummary; products: ProductResult[] } = e.value;
+  report("getDidItWork: summary and products", [...vSummary(didItWork.summary), ...each(didItWork.products, vProduct, "products")]);
+  check("getDidItWork: one product is flagged", didItWork.products.filter((p) => p.flagged).length === didItWork.summary.productsDragging);
+
+  const f = await timed(() => sample.getCoverage());
+  const coverage: CoverageRow[] = f.value;
+  report("getCoverage: CoverageRow[]", each(coverage, vCoverage, "coverage"));
+
+  const g = await timed(() => sample.getAreaStats());
+  const areas: AreaStat[] = g.value;
+  report("getAreaStats: AreaStat[]", each(areas, vArea, "areas"));
+
+  const h = await timed(() => sample.getBranches());
+  const branches: Branch[] = h.value;
+  report("getBranches: Branch[]", each(branches, vBranch, "branches"));
+
+  const slow = [a, b, c, d, e, f, g, h].filter((t) => t.ms < 290);
+  check("every function waits about 300 ms", slow.length === 0, slow.map((t) => `${t.ms.toFixed(0)} ms`).join(", "));
+
+  console.log("\nCopies are separate");
+  const first = await sample.getStats();
+  first.fragileCount = -1;
+  check("changing a result does not change the next one", (await sample.getStats()).fragileCount === stats.fragileCount);
+
+  console.log("\nArea stats line up with the boundary files");
+  const feature = (level: string) => json(`public/geo/${level}.json`).features as { properties: Record<string, number | string> }[];
+  const regions = feature("regions"), provinces = feature("provinces"), cities = feature("cities");
+  const codes = (level: AreaStat["level"]) => areas.filter((a) => a.level === level).map((a) => a.psgc);
+  const sameSet = (x: number[], y: number[]) => x.length === y.length && new Set(x).size === x.length && x.every((v) => y.includes(v));
+  check("rows exist for every region", sameSet(codes("region"), regions.map((r) => r.properties.c as number)));
+  const regionXI = 1100000000, davaoDelNorte = 1102300000, davaoDelSur = 1102400000;
+  check("rows exist for every province of Region XI", sameSet(codes("province"), provinces.filter((p) => p.properties.r === regionXI).map((p) => p.properties.c as number)));
+  check("rows exist for every city of Davao del Norte and Davao del Sur", sameSet(codes("city"), cities.filter((c) => c.properties.p === davaoDelNorte || c.properties.p === davaoDelSur).map((c) => c.properties.c as number)));
+  const sum = (list: AreaStat[]) => list.reduce((t, a) => ({ members: t.members + a.members, fragile: t.fragile + a.fragile }), { members: 0, fragile: 0 });
+  const region = areas.find((a) => a.psgc === regionXI)!;
+  const provinceTotal = sum(areas.filter((a) => a.level === "province"));
+  check("Region XI total equals its provinces added up", region.members === provinceTotal.members && region.fragile === provinceTotal.fragile);
+  const dds = areas.find((a) => a.psgc === davaoDelSur)!;
+  const ddsCities = sum(areas.filter((a) => a.level === "city" && cities.find((c) => c.properties.c === a.psgc)?.properties.p === davaoDelSur));
+  check("Davao del Sur total equals its cities added up", dds.members === ddsCities.members && dds.fragile === ddsCities.fragile);
+  check("every branch sits in a city that has a row", branches.every((br) => areas.some((a) => a.level === "city" && a.psgc === br.cityPsgc)));
+  check("boundary files are GeoJSON with 18, 88, and 1642 features", regions.length === 18 && provinces.length === 88 && cities.length === 1642);
+
+  console.log("\nlive.ts throws \"Not connected yet.\"");
+  const liveCalls: [string, () => Promise<unknown>][] = [
+    ["getStats", () => live.getStats()],
+    ["getBoard", () => live.getBoard()],
+    ["getMember", () => live.getMember("m1")],
+    ["getHelpRequests", () => live.getHelpRequests()],
+    ["getDidItWork", () => live.getDidItWork()],
+    ["getCoverage", () => live.getCoverage()],
+    ["getAreaStats", () => live.getAreaStats()],
+    ["getBranches", () => live.getBranches()],
+  ];
+  for (const [name, call] of liveCalls) {
+    const message = await call().then(() => "did not throw", (err: unknown) => (err instanceof Error ? err.message : String(err)));
+    check(`live.${name}`, message === "Not connected yet.", message);
+  }
+
+  console.log("\nlib/data/index.ts follows the switch");
+  const asLive = process.argv.includes("--live-index");
+  const index = await import("../lib/data/index");
+  const names = ["getStats", "getBoard", "getMember", "getHelpRequests", "getDidItWork", "getCoverage", "getAreaStats", "getBranches"] as const;
+  check("exports all 8 functions", names.every((n) => typeof index[n] === "function"));
+  if (asLive) {
+    check("NEXT_PUBLIC_USE_SAMPLE_DATA=false uses live", !index.usingSampleData && (await index.getStats().then(() => "ok", (er: Error) => er.message)) === "Not connected yet.");
+  } else {
+    check("default uses sample data", index.usingSampleData && JSON.stringify(await index.getStats()) === JSON.stringify(stats));
+    const child = spawnSync(process.execPath, [...process.execArgv, process.argv[1], "--live-index"], {
+      env: { ...process.env, NEXT_PUBLIC_USE_SAMPLE_DATA: "false" },
+      encoding: "utf8",
+    });
+    const lines = (child.stdout || "").split("\n").filter((l) => l.includes("NEXT_PUBLIC_USE_SAMPLE_DATA=false"));
+    check("NEXT_PUBLIC_USE_SAMPLE_DATA=false uses live", lines.some((l) => l.includes("  ok  ")), (child.stderr || lines.join("")).slice(0, 200));
+  }
+
+  console.log(`\n${passed} passed, ${failures.length} failed`);
+  process.exit(failures.length ? 1 : 0);
+}
+
+main();

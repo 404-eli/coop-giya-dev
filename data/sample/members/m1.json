@@ -1,0 +1,46 @@
+{
+  "sample": true,
+  "note": "SAMPLE DATA. Made up for the front-end prototype. Values copied from reference/app.js. Recommendation dates are year and month only.",
+  "data": {
+    "id": "m1",
+    "name": "Marilou Bantayan",
+    "occupation": "Fisherfolk",
+    "barangay": "Tibungco",
+    "tags": [
+      "Fragile",
+      "Exposed",
+      "Surveyed"
+    ],
+    "scoreParts": {
+      "dayToDay": 41,
+      "resilience": 28,
+      "goals": 55,
+      "confidence": 47
+    },
+    "scoreChange": -11,
+    "lastSurveyDate": "2026-03-14",
+    "reasonShort": "Deposits shrank three months running. Two loan top-ups in the same period.",
+    "transactionSummary": "Deposits shrank three months running. Two loan top-ups in the same period.",
+    "surveyNote": "Answers on file from 14 March. Anything older than 90 days is the model's guess. Say so out loud before quoting a number to her.",
+    "recommendations": [
+      {
+        "date": "2026-03",
+        "productName": "Emergency Share Savings, ₱50/wk",
+        "outcomeText": "Not started. Amount too high",
+        "outcomeStatus": "bad"
+      },
+      {
+        "date": "2025-11",
+        "productName": "Debt counselling",
+        "outcomeText": "Attended twice",
+        "outcomeStatus": "good"
+      },
+      {
+        "date": "2025-06",
+        "productName": "Daily savings",
+        "outcomeText": "Declined",
+        "outcomeStatus": "bad"
+      }
+    ]
+  }
+}

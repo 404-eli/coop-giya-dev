@@ -1,0 +1,33 @@
+{
+  "sample": true,
+  "note": "SAMPLE DATA. Made up for the front-end prototype. Values copied from reference/app.js. Recommendation dates are year and month only.",
+  "data": {
+    "id": "m2",
+    "name": "Precy Ramos",
+    "occupation": "Sari-sari store",
+    "barangay": "Waan",
+    "tags": [
+      "Fragile",
+      "Estimated"
+    ],
+    "scoreParts": {
+      "dayToDay": 44,
+      "resilience": 30,
+      "goals": 50,
+      "confidence": 38
+    },
+    "scoreChange": -12,
+    "lastSurveyDate": "2025-11-30",
+    "reasonShort": "No survey in 8 months. Score estimated from transaction pattern. Confidence is low.",
+    "transactionSummary": "No survey in 8 months. Score estimated from transaction pattern. Confidence is low.",
+    "surveyNote": "No answers in 8 months. Every figure here is the model's guess. Ask the three survey questions on her next visit.",
+    "recommendations": [
+      {
+        "date": "2026-02",
+        "productName": "Loan restructuring",
+        "outcomeText": "Discussed, no decision yet",
+        "outcomeStatus": "bad"
+      }
+    ]
+  }
+}

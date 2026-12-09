@@ -1,0 +1,33 @@
+{
+  "sample": true,
+  "note": "SAMPLE DATA. Made up for the front-end prototype. Values copied from reference/app.js. Recommendation dates are year and month only.",
+  "data": {
+    "id": "m4",
+    "name": "Editha Solano",
+    "occupation": "Market vendor",
+    "barangay": "Bangkas Heights",
+    "tags": [
+      "Exposed",
+      "Surveyed"
+    ],
+    "scoreParts": {
+      "dayToDay": 62,
+      "resilience": 48,
+      "goals": 58,
+      "confidence": 60
+    },
+    "scoreChange": -3,
+    "lastSurveyDate": "2026-01-21",
+    "reasonShort": "Steady, but supplier prices rise ahead of a forecast dry spell.",
+    "transactionSummary": "Steady, but supplier prices rise ahead of a forecast dry spell.",
+    "surveyNote": "Answers on file from 21 January.",
+    "recommendations": [
+      {
+        "date": "2026-01",
+        "productName": "Daily savings",
+        "outcomeText": "Taken, saving weekly",
+        "outcomeStatus": "good"
+      }
+    ]
+  }
+}

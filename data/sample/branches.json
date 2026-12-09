@@ -1,0 +1,9 @@
+{
+  "sample": true,
+  "note": "SAMPLE DATA. Made up for the front-end prototype. Values copied from reference/app.js.",
+  "data": [
+    { "name": "Mintal Branch 1", "cityPsgc": 1130700000 },
+    { "name": "Tagum Main", "cityPsgc": 1102319000 },
+    { "name": "Panabo Branch", "cityPsgc": 1102315000 }
+  ]
+}
