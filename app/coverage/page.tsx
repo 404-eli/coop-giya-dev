@@ -1,5 +1,21 @@
-import PageTitle from "@/components/layout/PageTitle";
+import { connection } from "next/server";
 
-export default function CoveragePage() {
-  return <PageTitle title="Coverage" />;
+import CoverageList from "@/components/coverage/CoverageList";
+import BranchStats from "@/components/layout/BranchStats";
+import PageTitle from "@/components/layout/PageTitle";
+import { getCoverage, getStats } from "@/lib/data";
+
+export default async function CoveragePage() {
+  // Wait for a real request, so the data loads behind loading.tsx the way live data will.
+  await connection();
+
+  const [stats, rows] = await Promise.all([getStats(), getCoverage()]);
+
+  return (
+    <>
+      <PageTitle title="Coverage" />
+      <BranchStats stats={stats} />
+      <CoverageList rows={rows} />
+    </>
+  );
 }
