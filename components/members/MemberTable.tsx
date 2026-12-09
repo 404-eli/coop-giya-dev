@@ -1,0 +1,135 @@
+"use client";
+
+// Client component: it holds the search text and which member's panel is open.
+// Rows keep the order they arrive in. The ranking comes from the data.
+
+import { useRef, useState } from "react";
+
+import { formatChange, formatDate, isBlank } from "@/lib/format";
+import type { MemberRow } from "@/lib/types";
+
+import EmptyState from "../ui/EmptyState";
+import ListCard from "../ui/ListCard";
+import SearchBar from "../ui/SearchBar";
+import Tag from "../ui/Tag";
+import MemberDrawer from "./MemberDrawer";
+import ScoreShape from "./ScoreShape";
+
+type MemberTableProps = {
+  rows: MemberRow[];
+  subtitle: string;
+};
+
+const TH =
+  "px-[10px] py-3 text-left font-mono text-[10.5px] font-normal tracking-[0.14em] whitespace-nowrap text-muted uppercase border-b border-rule";
+// No font size here. Each cell sets its own, so two sizes never compete on one cell.
+const TD = "border-b border-rule px-[10px] py-4 align-top group-last/row:border-b-0";
+const HIDE_NARROW = "max-[900px]:hidden";
+
+export default function MemberTable({ rows, subtitle }: MemberTableProps) {
+  const [query, setQuery] = useState("");
+  const [openId, setOpenId] = useState<string | null>(null);
+  const openerRef = useRef<HTMLElement | null>(null);
+
+  // Keep each member's place in the ranking, even when the search hides others.
+  const needle = query.trim().toLowerCase();
+  const visible = rows
+    .map((row, i) => ({ row, rank: i + 1 }))
+    .filter(({ row }) =>
+      needle === "" ? true : `${row.name} ${row.occupation} ${row.barangay}`.toLowerCase().includes(needle),
+    );
+
+  function open(id: string, opener: HTMLElement) {
+    openerRef.current = opener;
+    setOpenId(id);
+  }
+
+  function close() {
+    setOpenId(null);
+    openerRef.current?.focus(); // back to the row that opened the panel
+  }
+
+  return (
+    <>
+      <SearchBar
+        aria-label="Search members"
+        value={query}
+        onChange={(event) => setQuery(event.target.value)}
+      />
+
+      <ListCard title="Ranked by need" subtitle={subtitle}>
+        {rows.length === 0 ? (
+          <EmptyState message="No members to show yet" />
+        ) : visible.length === 0 ? (
+          <EmptyState message="No members match your search" />
+        ) : (
+          <table className="w-full border-collapse">
+            <thead>
+              <tr>
+                <th scope="col" className={`${TH} w-14 pl-[22px]`}>#</th>
+                <th scope="col" className={TH}>Member</th>
+                <th scope="col" className={TH}>Shape</th>
+                <th scope="col" className={`${TH} ${HIDE_NARROW}`}>Why they&apos;re here</th>
+                <th scope="col" className={TH}>Change</th>
+                <th scope="col" className={`${TH} ${HIDE_NARROW}`}>Last survey</th>
+              </tr>
+            </thead>
+            <tbody>
+              {visible.map(({ row, rank }) => (
+                <tr
+                  key={row.id}
+                  tabIndex={0}
+                  onClick={(event) => open(row.id, event.currentTarget)}
+                  onKeyDown={(event) => {
+                    if (event.key === "Enter" || event.key === " ") {
+                      event.preventDefault();
+                      open(row.id, event.currentTarget);
+                    }
+                  }}
+                  className="group/row cursor-pointer hover:bg-bg/60 focus-visible:-outline-offset-2"
+                >
+                  <td className={`${TD} w-14 pt-[18px] pl-[22px] font-mono text-[13px] text-muted`}>
+                    {String(rank).padStart(2, "0")}
+                  </td>
+                  <td className={`${TD} text-[14px]`}>
+                    <div className="text-[16px] font-semibold text-ink">{row.name}</div>
+                    <div className="mt-0.5 mb-1.5 text-[13.5px] text-muted">
+                      {row.occupation} · {row.barangay}
+                    </div>
+                    {row.tags.map((tag) => (
+                      <Tag key={tag} label={tag} />
+                    ))}
+                  </td>
+                  <td className={`${TD} text-[14px]`}>
+                    <ScoreShape parts={row.scoreParts} />
+                  </td>
+                  <td className={`${TD} ${HIDE_NARROW} pt-[18px] text-[14px]`}>
+                    {isBlank(row.reasonShort) ? (
+                      <span className="text-muted">Explanation not ready yet</span>
+                    ) : (
+                      row.reasonShort
+                    )}
+                  </td>
+                  <td
+                    className={`${TD} pt-[18px] font-mono text-[15px] ${
+                      row.scoreChange < 0 ? "text-bad" : row.scoreChange > 0 ? "text-good" : "text-muted"
+                    }`}
+                  >
+                    {formatChange(row.scoreChange)}
+                  </td>
+                  <td
+                    className={`${TD} ${HIDE_NARROW} pt-[18px] font-mono text-[12.5px] whitespace-nowrap text-muted`}
+                  >
+                    {row.lastSurveyDate ? formatDate(row.lastSurveyDate) : "No survey on file"}
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        )}
+      </ListCard>
+
+      {openId && <MemberDrawer key={openId} memberId={openId} onClose={close} />}
+    </>
+  );
+}

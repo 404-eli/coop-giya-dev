@@ -99,6 +99,7 @@
 
   /* Shadow */
   --shadow-stat: 6px 8px 14px var(--color-peach-shadow);
+  --shadow-drawer: -10px 0 30px rgba(20, 20, 40, 0.08); /* member panel, from reference/styles.css */
 }
 
 body {
