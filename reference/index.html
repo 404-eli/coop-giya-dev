@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FinHealth Branch Dashboard</title>
+  <meta name="claude:search" content="An HTML and CSS prototype of a cooperative branch dashboard that tracks member financial health. Staff use a violet side menu to move between a Home map of the Philippines, a FinHealth Board of members needing attention with a member side panel, help requests, a Did it Work product results page, and a survey coverage page. The map zooms to any region, province, or city and switches between fragile-member share and member counts. White rounded cards with a soft peach shadow and pastel tags.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lexend:wght@400;500&family=Space+Mono:wght@400;700&display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app">
+
+  <!-- Side menu -->
+  <aside class="side">
+    <div class="logo">Logo</div>
+    <nav class="nav" id="nav" aria-label="Main"></nav>
+  </aside>
+
+  <div>
+    <!-- Header -->
+    <header class="header">
+      <h1>Good Morning, Mintal Branch 1</h1>
+      <div class="branch">
+        <div class="avatar" aria-hidden="true">🍔</div>
+        <select aria-label="Branch"><option>Mintal Branch 1</option><option>Tagum Main</option><option>Panabo Branch</option></select>
+        <button class="bell" aria-label="Notifications"><svg viewBox="0 0 24 24"><path d="M12 22a2.5 2.5 0 0 0 2.4-2h-4.8A2.5 2.5 0 0 0 12 22zm7-6V11a7 7 0 0 0-5.5-6.8V3a1.5 1.5 0 0 0-3 0v1.2A7 7 0 0 0 5 11v5l-2 2v1h18v-1z"/></svg></button>
+      </div>
+    </header>
+
+    <!-- Each page is drawn here by app.js -->
+    <main id="view"></main>
+  </div>
+</div>
+
+<!-- Member side panel (FinHealth Board) -->
+<div class="scrim" id="scrim" hidden></div>
+<aside class="drawer" id="drawer" hidden aria-label="Member details"></aside>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script src="ph-map-data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
