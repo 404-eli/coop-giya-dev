@@ -1,19 +1,77 @@
 {
   "sample": true,
-  "note": "SAMPLE DATA. Made up for the front-end prototype. Values copied from reference/app.js. createdAt is relative to asOf: the sample layer shifts every timestamp so the first request always reads about 2 hours ago.",
+  "note": "SAMPLE DATA. Made up for the front-end prototype. The first four requests are copied from reference/app.js. The last three (answered) were added so the Unanswered and All filters can be tried. createdAt is relative to asOf: the sample layer shifts every timestamp so the first request always reads about 2 hours ago.",
   "asOf": "2026-07-24T02:00:00Z",
   "data": [
-    { "id": "h1", "memberId": "m5", "name": "Luz Amparo", "barangay": "Salvacion", "topic": "Outside debt",
+    {
+      "id": "h1",
+      "memberId": "m5",
+      "name": "Luz Amparo",
+      "barangay": "Salvacion",
+      "topic": "Outside debt",
       "message": "Nagkuha ko ug utang sa gawas para sa tuition. Dili nako kaya bayran tanan.",
-      "createdAt": "2026-07-24T00:00:00Z", "status": "unanswered" },
-    { "id": "h2", "memberId": "m3", "name": "Danilo Ceniza", "barangay": "Katipunan", "topic": "Lost income",
+      "createdAt": "2026-07-24T00:00:00Z",
+      "status": "unanswered"
+    },
+    {
+      "id": "h2",
+      "memberId": "m3",
+      "name": "Danilo Ceniza",
+      "barangay": "Katipunan",
+      "topic": "Lost income",
       "message": "Wala na koy trabaho sukad Abril. Unsa akong pwede buhaton?",
-      "createdAt": "2026-07-23T02:00:00Z", "status": "unanswered" },
-    { "id": "h3", "memberId": "m6", "name": "Marites Quinto", "barangay": "Cabantian", "topic": "Benefits",
+      "createdAt": "2026-07-23T02:00:00Z",
+      "status": "unanswered"
+    },
+    {
+      "id": "h3",
+      "memberId": "m6",
+      "name": "Marites Quinto",
+      "barangay": "Cabantian",
+      "topic": "Benefits",
       "message": "Asked what the crop insurance covers before she files.",
-      "createdAt": "2026-07-22T02:00:00Z", "status": "unanswered" },
-    { "id": "h4", "memberId": "m7", "name": "Roland Espina", "barangay": "Tibungco", "topic": "Product change",
+      "createdAt": "2026-07-22T02:00:00Z",
+      "status": "unanswered"
+    },
+    {
+      "id": "h4",
+      "memberId": "m7",
+      "name": "Roland Espina",
+      "barangay": "Tibungco",
+      "topic": "Product change",
       "message": "Wants to lower his weekly savings deduction instead of stopping it.",
-      "createdAt": "2026-07-21T02:00:00Z", "status": "unanswered" }
+      "createdAt": "2026-07-21T02:00:00Z",
+      "status": "unanswered"
+    },
+    {
+      "id": "h5",
+      "memberId": "m4",
+      "name": "Editha Solano",
+      "barangay": "Bangkas Heights",
+      "topic": "Benefits",
+      "message": "Asked which documents are needed to claim the hospital benefit.",
+      "createdAt": "2026-07-18T02:00:00Z",
+      "status": "answered"
+    },
+    {
+      "id": "h6",
+      "memberId": "m1",
+      "name": "Marilou Bantayan",
+      "barangay": "Tibungco",
+      "topic": "Product change",
+      "message": "Wants to move her weekly savings to a different day because of the fishing schedule.",
+      "createdAt": "2026-07-14T02:00:00Z",
+      "status": "answered"
+    },
+    {
+      "id": "h7",
+      "memberId": "m2",
+      "name": "Precy Ramos",
+      "barangay": "Waan",
+      "topic": "Outside debt",
+      "message": "Asked if the coop can lend enough to pay off a supplier before more interest adds up.",
+      "createdAt": "2026-07-09T02:00:00Z",
+      "status": "answered"
+    }
   ]
 }

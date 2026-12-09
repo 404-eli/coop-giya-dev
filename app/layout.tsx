@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Inter, Lexend, Space_Mono } from "next/font/google";
 import Header from "@/components/layout/Header";
+import SampleDataNote from "@/components/layout/SampleDataNote";
 import Sidebar from "@/components/layout/Sidebar";
 import "./globals.css";
 
@@ -38,6 +39,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
             <Header />
             <main className="max-w-[1400px] pt-[26px] pr-12 pb-[60px] pl-[60px] max-[900px]:px-5">
               {children}
+              <SampleDataNote />
             </main>
           </div>
         </div>

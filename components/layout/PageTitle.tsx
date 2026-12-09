@@ -10,7 +10,7 @@ export default function PageTitle({ title, subtitle }: PageTitleProps) {
         {title}
       </h2>
       {subtitle ? (
-        <p className="mt-1.5 mb-0 font-head text-[13.5px] tracking-[0.01em] text-violet-ink">
+        <p className="mt-1.5 mb-0 font-head text-[13.5px] leading-[normal] tracking-[0.01em] text-violet-ink">
           {subtitle}
         </p>
       ) : null}

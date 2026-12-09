@@ -9,6 +9,7 @@ import { readFileSync, readdirSync } from "node:fs";
 import { join } from "node:path";
 
 import * as live from "../lib/data/live";
+import { formatTimeAgo } from "../lib/format";
 import * as sample from "../lib/data/sample";
 import type {
   AreaStat,
@@ -239,6 +240,8 @@ async function main() {
   const newest = Math.max(...help.map((h) => Date.parse(h.createdAt)));
   const hoursAgo = (Date.now() - newest) / 3_600_000;
   check("getHelpRequests: newest request reads about 2 hours ago", Math.abs(hoursAgo - 2) < 0.05, `${hoursAgo.toFixed(2)} hours`);
+  check("getHelpRequests: has both unanswered and answered requests, so both filters can be tried",
+    help.some((h) => h.status === "unanswered") && help.some((h) => h.status === "answered"));
   const unknownMembers = help.filter((h) => !board.some((r) => r.id === h.memberId)).map((h) => h.memberId);
   console.log(`  note  ${unknownMembers.length} help requests name members who are not on the board (${unknownMembers.join(", ")}); getMember gives null for them`);
 
@@ -261,6 +264,20 @@ async function main() {
 
   const slow = [a, b, c, d, e, f, g, h].filter((t) => t.ms < 290);
   check("every function waits about 300 ms", slow.length === 0, slow.map((t) => `${t.ms.toFixed(0)} ms`).join(", "));
+
+  console.log("\nformatTimeAgo");
+  const t0 = Date.parse("2026-07-24T12:00:00Z");
+  const ago = (ms: number) => formatTimeAgo(new Date(t0 - ms).toISOString(), t0);
+  const MIN = 60_000, HR = 60 * MIN, DAY = 24 * HR;
+  const cases: [string, number, string][] = [
+    ["30 seconds", 30_000, "Just now"], ["1 minute", MIN, "1 minute ago"], ["59 minutes", 59 * MIN, "59 minutes ago"],
+    ["1 hour", HR, "1 hour ago"], ["2 hours", 2 * HR, "2 hours ago"], ["23 hours 59 minutes", DAY - MIN, "23 hours ago"],
+    ["24 hours", DAY, "Yesterday"], ["47 hours", 47 * HR, "Yesterday"], ["48 hours", 2 * DAY, "2 days ago"],
+    ["3 days", 3 * DAY, "3 days ago"], ["6 days", 6 * DAY, "6 days ago"], ["7 days", 7 * DAY, "17 Jul 2026"],
+    ["in the future", -HR, "Just now"],
+  ];
+  for (const [name, ms, expected] of cases) check(`${name} gives "${expected}"`, ago(ms) === expected, ago(ms));
+  check("a bad date comes back unchanged", formatTimeAgo("not a date", t0) === "not a date");
 
   console.log("\nCopies are separate");
   const first = await sample.getStats();
