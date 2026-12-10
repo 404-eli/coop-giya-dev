@@ -35,6 +35,7 @@
   --color-peach-shadow: rgba(244, 160, 128, 0.35);
   --color-alert-bg: #f7e0dc;
   --color-alert-ink: #a33a2d;
+  --color-alert-border: #e8b4aa;
   --color-branch-dot: #f08a5d;
 
   /* Shell extras from reference/styles.css (not yet in plan section 4) */

@@ -66,7 +66,7 @@ export default function MemberTable({ rows, subtitle }: MemberTableProps) {
           <table className="w-full border-collapse">
             <thead>
               <tr>
-                <th scope="col" className={`${TH} w-14 pl-[22px]`}>#</th>
+                <th scope="col" className={`${TH} w-14`}>#</th>
                 <th scope="col" className={TH}>Member</th>
                 <th scope="col" className={TH}>Shape</th>
                 <th scope="col" className={`${TH} ${HIDE_NARROW}`}>Why they&apos;re here</th>

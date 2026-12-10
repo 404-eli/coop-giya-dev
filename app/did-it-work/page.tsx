@@ -1,5 +1,24 @@
-import PageTitle from "@/components/layout/PageTitle";
+import { connection } from "next/server";
 
-export default function DidItWorkPage() {
-  return <PageTitle title="Did it work?" />;
+import PageTitle from "@/components/layout/PageTitle";
+import ProductTable from "@/components/results/ProductTable";
+import ResultsStats from "@/components/results/ResultsStats";
+import { getDidItWork } from "@/lib/data";
+
+export default async function DidItWorkPage() {
+  // Wait for a real request, so the data loads behind loading.tsx the way live data will.
+  await connection();
+
+  const { summary, products } = await getDidItWork();
+
+  return (
+    <>
+      <PageTitle
+        title="Did it work?"
+        subtitle="Members who got a recommendation 3 or 6 months ago, against members who didn't."
+      />
+      <ResultsStats summary={summary} />
+      <ProductTable products={products} />
+    </>
+  );
 }

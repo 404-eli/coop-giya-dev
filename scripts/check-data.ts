@@ -9,7 +9,7 @@ import { readFileSync, readdirSync } from "node:fs";
 import { join } from "node:path";
 
 import * as live from "../lib/data/live";
-import { formatTimeAgo } from "../lib/format";
+import { formatPesoShort, formatPoints, formatTimeAgo } from "../lib/format";
 import * as sample from "../lib/data/sample";
 import type {
   AreaStat,
@@ -278,6 +278,12 @@ async function main() {
   ];
   for (const [name, ms, expected] of cases) check(`${name} gives "${expected}"`, ago(ms) === expected, ago(ms));
   check("a bad date comes back unchanged", formatTimeAgo("not a date", t0) === "not a date");
+
+  console.log("\nformatPoints and formatPesoShort");
+  const pts: [number, string][] = [[6.8, "+6.8"], [-4.6, "−4.6"], [0, "0.0"], [9.1, "+9.1"], [0.4, "+0.4"], [2, "+2.0"]];
+  for (const [n, expected] of pts) check(`formatPoints(${n}) gives "${expected}"`, formatPoints(n) === expected, formatPoints(n));
+  const pesos: [number, string][] = [[2_400_000, "₱2.4M"], [3_000_000, "₱3M"], [18_500, "₱18.5K"], [950, "₱950"]];
+  for (const [n, expected] of pesos) check(`formatPesoShort(${n}) gives "${expected}"`, formatPesoShort(n) === expected, formatPesoShort(n));
 
   console.log("\nCopies are separate");
   const first = await sample.getStats();

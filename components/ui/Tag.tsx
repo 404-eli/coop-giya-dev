@@ -45,7 +45,7 @@ export default function Tag({ label, kind }: TagProps) {
   if (CONFIDENCE.includes(resolved)) {
     return (
       <span
-        className={`inline-flex items-center gap-2 rounded-full px-3.5 py-1.5 font-mono text-[11px] tracking-[0.1em] uppercase before:size-[9px] before:rounded-full before:bg-current before:content-[''] ${COLORS[resolved]}`}
+        className={`inline-flex items-center gap-2 rounded-full px-3.5 py-1.5 font-mono text-[11px] leading-[normal] tracking-[0.1em] uppercase before:size-[9px] before:rounded-full before:bg-current before:content-[''] ${COLORS[resolved]}`}
       >
         {label}
       </span>
