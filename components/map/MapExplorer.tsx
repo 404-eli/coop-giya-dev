@@ -118,7 +118,7 @@ export default function MapExplorer({ areaStats, branches }: MapExplorerProps) {
         </div>
       </ListCard>
 
-      <p className="mt-[18px] mb-0 text-[12px] text-faint">
+      <p className="mt-[18px] mb-0 text-[12px] text-muted">
         Boundaries: NAMRIA and PSA, through OCHA COD-AB (CC BY-IGO), PSGC 3Q 2026.
       </p>
     </>

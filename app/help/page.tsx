@@ -1,9 +1,12 @@
+import type { Metadata } from "next";
 import { connection } from "next/server";
 
 import HelpRequestList from "@/components/help/HelpRequestList";
 import BranchStats from "@/components/layout/BranchStats";
 import PageTitle from "@/components/layout/PageTitle";
 import { getHelpRequests, getStats } from "@/lib/data";
+
+export const metadata: Metadata = { title: "Asked for Help" };
 
 export default async function HelpPage() {
   // Wait for a real request, so the data loads behind loading.tsx the way live data will.

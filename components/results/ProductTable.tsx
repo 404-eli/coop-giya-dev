@@ -19,7 +19,7 @@ type ProductTableProps = {
 };
 
 const TH =
-  "px-[10px] py-3 text-left font-mono text-[10.5px] font-normal tracking-[0.14em] whitespace-nowrap text-muted uppercase border-b border-rule";
+  "px-[10px] py-3 text-left font-mono text-[10.5px] font-normal tracking-[0.14em] whitespace-nowrap text-muted uppercase border-b border-rule max-[560px]:whitespace-normal";
 // No font size here. Each cell sets its own, so two sizes never compete on one cell.
 const TD = "border-b border-rule px-[10px] py-4 align-top group-last/row:border-b-0";
 const HIDE_NARROW = "max-[900px]:hidden";
@@ -62,7 +62,7 @@ export default function ProductTable({ products }: ProductTableProps) {
           <table className="w-full border-collapse">
             <thead>
               <tr>
-                <th scope="col" className={`${TH} w-14`}>#</th>
+                <th scope="col" className={`${TH} w-14 max-[560px]:w-9`}>#</th>
                 <th scope="col" className={TH}>Product</th>
                 <th scope="col" className={TH}>Effect vs matched</th>
                 <th scope="col" className={`${TH} ${HIDE_NARROW}`}>Confidence</th>
@@ -72,7 +72,7 @@ export default function ProductTable({ products }: ProductTableProps) {
             <tbody>
               {visible.map(({ product, rank }) => (
                 <tr key={product.id} className="group/row">
-                  <td className={`${TD} w-14 pt-[18px] pl-[22px] font-mono text-[13px] text-muted`}>
+                  <td className={`${TD} w-14 pt-[18px] pl-[22px] font-mono text-[13px] text-muted max-[560px]:w-9 max-[560px]:pl-3`}>
                     {String(rank).padStart(2, "0")}
                   </td>
                   <td className={`${TD} text-[14px]`}>

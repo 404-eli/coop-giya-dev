@@ -1,9 +1,12 @@
+import type { Metadata } from "next";
 import { connection } from "next/server";
 
 import PageTitle from "@/components/layout/PageTitle";
 import ProductTable from "@/components/results/ProductTable";
 import ResultsStats from "@/components/results/ResultsStats";
 import { getDidItWork } from "@/lib/data";
+
+export const metadata: Metadata = { title: "Did it Work" };
 
 export default async function DidItWorkPage() {
   // Wait for a real request, so the data loads behind loading.tsx the way live data will.

@@ -24,11 +24,10 @@ export default function MapSummary({ info, mode, onSelect, cityChosen }: MapSumm
   return (
     <aside
       aria-label="Area summary"
-      // The panel scrolls when the list is long, so keyboard users must be able to reach it.
-      tabIndex={0}
+      // Not a Tab stop of its own: the rows inside are buttons, and focusing one scrolls it into view.
       className="max-h-[520px] overflow-y-auto border-l border-rule bg-card px-[22px] py-5 max-[1200px]:max-h-none max-[1200px]:border-t max-[1200px]:border-l-0"
     >
-      <h3 className="m-0 mb-0.5 text-[17px] leading-[normal] font-semibold">{info.areaName}</h3>
+      <h4 className="m-0 mb-0.5 text-[17px] leading-[normal] font-semibold">{info.areaName}</h4>
       <div className="mb-4 text-[13px] text-muted">All Tagum Coop branches combined</div>
 
       <div className="mb-[18px] grid grid-cols-2 gap-3">
@@ -58,7 +57,7 @@ export default function MapSummary({ info, mode, onSelect, cityChosen }: MapSumm
                   <button
                     type="button"
                     onClick={() => onSelect(info.level, area.code)}
-                    className="group flex min-h-11 w-full items-center justify-between gap-2.5 border-0 bg-transparent py-[9px] text-left text-[13.5px]"
+                    className="group flex min-h-11 w-full focus-visible:outline-offset-[-3px] items-center justify-between gap-2.5 border-0 bg-transparent py-[9px] text-left text-[13.5px]"
                   >
                     <span className="group-hover:text-violet-ink group-hover:underline">{area.name}</span>
                     <span className="font-mono text-[12.5px] whitespace-nowrap text-muted">

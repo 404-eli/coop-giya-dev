@@ -124,6 +124,9 @@ export default function PhilippinesMap({ info, view, branches, onSelect }: Phili
     const area = byCode.get(props.c);
     layer.bindTooltip(tooltipFor(props.n, area?.figure ?? null), { className: "map-tip", sticky: true });
     layer.on("click", () => onSelect(info.level, props.c));
+    // Outlines are for the mouse. Keyboard users have the dropdowns, trail, and summary list,
+    // so the outlines stay out of the Tab order instead of adding dozens of unnamed stops.
+    layer.on("add", () => (layer as Path).getElement()?.setAttribute("tabindex", "-1"));
     // The chosen city's outline should not be hidden under its neighbors' borders.
     if (props.c === view.city) layer.on("add", () => (layer as Path).bringToFront());
   };
@@ -171,6 +174,7 @@ export default function PhilippinesMap({ info, view, branches, onSelect }: Phili
               key={branch.key}
               center={branch.position}
               radius={6}
+              eventHandlers={{ add: (e) => (e.target as Path).getElement()?.setAttribute("tabindex", "-1") }}
               pathOptions={{
                 fillColor: token("--color-branch-dot"),
                 color: token("--color-card"),

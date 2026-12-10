@@ -145,6 +145,12 @@ body {
   background: var(--color-map-bg);
 }
 
+/* The map box itself takes focus for arrow-key panning. Its card clips an outside ring, so draw it inside. */
+.leaflet-container.map-surface:focus-visible {
+  outline: 2px solid var(--color-violet-ink);
+  outline-offset: -3px;
+}
+
 .leaflet-container.map-surface path.map-area:hover {
   fill-opacity: 0.82;
 }

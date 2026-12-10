@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import { connection } from "next/server";
 
 import BranchStats from "@/components/layout/BranchStats";
@@ -5,6 +6,8 @@ import PageTitle from "@/components/layout/PageTitle";
 import MemberTable from "@/components/members/MemberTable";
 import { getBoard, getStats } from "@/lib/data";
 import { formatNumber } from "@/lib/format";
+
+export const metadata: Metadata = { title: "FinHealth Board" };
 
 export default async function BoardPage() {
   // Wait for a real request, so the data loads behind loading.tsx the way live data will.
