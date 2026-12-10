@@ -84,6 +84,10 @@
   /* Map: areas with no members */
   --color-map-empty: #e6e6ea;
 
+  /* Map extras from reference/styles.css (not yet in plan section 4) */
+  --color-map-bg: #f3f3f8; /* the water behind the areas */
+  --color-map-faint: #ececf0; /* areas outside the current view */
+
   /* Fonts (the variables come from next/font in app/layout.tsx) */
   --font-head: var(--font-lexend), system-ui, sans-serif;
   --font-body: var(--font-inter), system-ui, sans-serif;
@@ -101,6 +105,7 @@
   /* Shadow */
   --shadow-stat: 6px 8px 14px var(--color-peach-shadow);
   --shadow-drawer: -10px 0 30px rgba(20, 20, 40, 0.08); /* member panel, from reference/styles.css */
+  --shadow-tip: 0 4px 16px rgba(30, 30, 60, 0.12); /* map hover label, from reference/styles.css */
 }
 
 body {
@@ -128,4 +133,35 @@ body {
     animation: none !important;
     transition: none !important;
   }
+}
+
+/*
+ * Map (Home). Leaflet's own stylesheet is not in a cascade layer, so these rules are
+ * not either, and each one has two or more classes to win over it. Values and
+ * colors come from the Map part of reference/styles.css.
+ */
+.leaflet-container.map-surface {
+  font: inherit;
+  background: var(--color-map-bg);
+}
+
+.leaflet-container.map-surface path.map-area:hover {
+  fill-opacity: 0.82;
+}
+
+/* Zoom buttons: 44 px for touch (the prototype's are 30 px). */
+.leaflet-container.map-surface .leaflet-bar a {
+  width: 44px;
+  height: 44px;
+  line-height: 44px;
+}
+
+.leaflet-tooltip.map-tip {
+  background: var(--color-card);
+  color: var(--color-ink);
+  border: 1px solid var(--color-rule);
+  border-radius: 8px;
+  box-shadow: var(--shadow-tip);
+  font-size: 13px;
+  padding: 6px 10px;
 }

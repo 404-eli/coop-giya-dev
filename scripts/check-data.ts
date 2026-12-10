@@ -11,6 +11,17 @@ import { join } from "node:path";
 import * as live from "../lib/data/live";
 import { formatPesoShort, formatPoints, formatTimeAgo } from "../lib/format";
 import * as sample from "../lib/data/sample";
+import type { Geo } from "../lib/geo";
+import {
+  branchMarkers,
+  describeMap,
+  fragileShare,
+  indexFigures,
+  INITIAL_VIEW,
+  mapReducer,
+  stepFor,
+  type MapView,
+} from "../lib/map";
 import type {
   AreaStat,
   Branch,
@@ -308,6 +319,73 @@ async function main() {
   check("Davao del Sur total equals its cities added up", dds.members === ddsCities.members && dds.fragile === ddsCities.fragile);
   check("every branch sits in a city that has a row", branches.every((br) => areas.some((a) => a.level === "city" && a.psgc === br.cityPsgc)));
   check("boundary files are GeoJSON with 18, 88, and 1642 features", regions.length === 18 && provinces.length === 88 && cities.length === 1642);
+
+  console.log("\nMap logic (lib/map.ts)");
+  const geo = { regions, provinces, cities } as unknown as Geo;
+  const figures = indexFigures(areas);
+  const V = (over: Partial<MapView> = {}): MapView => ({ ...INITIAL_VIEW, ...over });
+  const davaoCity = 1130700000;
+
+  // View changes
+  let v = mapReducer(INITIAL_VIEW, { type: "select", level: "region", code: regionXI });
+  check("choosing a region clears province and city", v.region === regionXI && v.province === 0 && v.city === 0);
+  v = mapReducer(v, { type: "select", level: "province", code: davaoDelSur });
+  v = mapReducer(v, { type: "select", level: "city", code: davaoCity });
+  check("choosing down the levels keeps each choice", v.region === regionXI && v.province === davaoDelSur && v.city === davaoCity);
+  check("trail depth 2 drops the city", JSON.stringify(mapReducer(v, { type: "trail", depth: 2 })) === JSON.stringify({ ...v, city: 0 }));
+  check("trail depth 1 drops province and city", JSON.stringify(mapReducer(v, { type: "trail", depth: 1 })) === JSON.stringify({ ...v, province: 0, city: 0 }));
+  check("trail depth 0 goes back to the whole country", JSON.stringify(mapReducer(v, { type: "trail", depth: 0 })) === JSON.stringify({ ...v, region: 0, province: 0, city: 0 }));
+  check("Our branches jumps to Region XI and clears below", JSON.stringify(mapReducer(v, { type: "jump", to: "branches" })) === JSON.stringify({ ...v, region: regionXI, province: 0, city: 0 }));
+  check("Whole country clears everything", mapReducer(v, { type: "jump", to: "country" }).region === 0);
+  check("switching the shading keeps the area", JSON.stringify(mapReducer(v, { type: "mode", mode: "members" })) === JSON.stringify({ ...v, mode: "members" }));
+  check("changing the region from the dropdown to All clears the rest", JSON.stringify(mapReducer(v, { type: "select", level: "region", code: 0 })) === JSON.stringify({ ...v, region: 0, province: 0, city: 0 }));
+
+  // Levels
+  const country = describeMap(geo, figures, V());
+  check("whole country draws the 18 regions, with no faint areas", country.level === "region" && country.shown.length === 18 && country.context.length === 0);
+  const regionSum = areas.filter((a) => a.level === "region").reduce((t, a) => ({ members: t.members + a.members, fragile: t.fragile + a.fragile }), { members: 0, fragile: 0 });
+  check("whole-country total is the regions added up", country.total?.members === regionSum.members && country.total?.fragile === regionSum.fragile && country.areaName === "Philippines");
+  const r11 = describeMap(geo, figures, V({ region: regionXI }));
+  check("a region draws its 5 provinces, with the other 17 regions faint", r11.level === "province" && r11.shown.length === 5 && r11.context.length === 17, `${r11.shown.length}/${r11.context.length}`);
+  check("Region XI total matches its row", r11.total?.members === region.members && r11.areaName === "Region XI (Davao Region)");
+  const dds11 = describeMap(geo, figures, V({ region: regionXI, province: davaoDelSur }));
+  const ddsCityCount = cities.filter((c) => c.properties.p === davaoDelSur).length;
+  check("a province draws its cities, with its sister provinces faint", dds11.level === "city" && dds11.shown.length === ddsCityCount && dds11.context.length === 4, `${dds11.shown.length}/${dds11.context.length}`);
+  const cityView = describeMap(geo, figures, V({ region: regionXI, province: davaoDelSur, city: davaoCity }));
+  check("a chosen city names itself, has its own total, and lists nothing below", cityView.areaName === "City of Davao" && cityView.total?.members === 18400 && cityView.ranked.length === 0);
+  check("a chosen city zooms to its own box, not the whole province", JSON.stringify(cityView.bounds) !== JSON.stringify(dds11.bounds) && cityView.bounds![0][0] >= dds11.bounds![0][0] && cityView.bounds![1][0] <= dds11.bounds![1][0]);
+  const r12 = describeMap(geo, figures, V({ region: 1200000000 }));
+  check("a region with no province rows says there is no breakdown, and its total still shows", !r12.hasFigures && r12.ranked.length === 0 && (r12.total?.members ?? 0) > 0);
+  check("areas without rows get no color step", r12.shown.every((a) => a.figure === null && a.step === null));
+
+  // Shading
+  const fr = describeMap(geo, figures, V());
+  check("fragile cuts are fixed at 10, 13, 16, 19", JSON.stringify(fr.scale.cuts) === "[10,13,16,19]");
+  check("fragile labels read like the prototype", fr.scale.labels.join("|") === "under 10%|10 to 13%|13 to 16%|16 to 19%|over 19%", fr.scale.labels.join("|"));
+  check("fragile step 0 under 10, step 1 at 10, step 4 at 19 and over", [9.99, 10, 12.99, 13, 16, 18.99, 19, 40].map((x) => stepFor(fr.scale, x)).join() === "0,1,1,2,3,3,4,4");
+  check("every shown area with members has a step, and the rest have none", fr.shown.every((a) => (a.figure && a.figure.members > 0) === (a.step !== null)));
+  const mc = describeMap(geo, figures, V({ mode: "members" }));
+  const counts = areas.filter((a) => a.level === "region" && a.members > 0).map((a) => a.members).sort((x, y) => x - y);
+  const q = (t: number) => counts[Math.min(counts.length - 1, Math.floor(t * counts.length))];
+  check("member-count cuts are quintiles of the areas shown", JSON.stringify(mc.scale.cuts) === JSON.stringify([q(0.2), q(0.4), q(0.6), q(0.8)]), JSON.stringify(mc.scale.cuts));
+  check("member-count scale spreads across all five steps", new Set(mc.shown.filter((a) => a.step !== null).map((a) => a.step)).size === 5);
+  check("the biggest area is the darkest step, the smallest the lightest", mc.shown.find((a) => a.figure?.members === counts[counts.length - 1])?.step === 4 && mc.shown.find((a) => a.figure?.members === counts[0])?.step === 0);
+  check("each scale has five token colors", fr.scale.colors.length === 5 && mc.scale.colors.length === 5 && [...fr.scale.colors, ...mc.scale.colors].every((c) => /^--color-map-(fragile|count)-[1-5]$/.test(c)));
+  check("member-count areas shown are re-cut per view (Region XI view differs from country)", JSON.stringify(describeMap(geo, figures, V({ mode: "members", region: regionXI })).scale.cuts) !== JSON.stringify(mc.scale.cuts));
+
+  // Summary list
+  const top = fr.ranked;
+  check("summary lists at most 8 areas, only those with members", top.length <= 8 && top.every((t) => t.figure.members > 0));
+  check("fragile view ranks by fragile share, highest first", top.every((t, i) => i === 0 || fragileShare(top[i - 1].figure) >= fragileShare(t.figure)));
+  check("member-count view ranks by members, highest first", mc.ranked.every((t, i) => i === 0 || mc.ranked[i - 1].figure.members >= t.figure.members));
+  check("Region XI lists its provinces that have members", r11.ranked.length >= 2 && r11.ranked.every((t) => provinces.find((p) => p.properties.c === t.code)?.properties.r === regionXI));
+
+  // Branch markers
+  const markers = branchMarkers(geo, branches);
+  check("one marker per branch, inside the Philippines", markers.length === 3 && markers.every((m) => m.position[0] > 4 && m.position[0] < 22 && m.position[1] > 116 && m.position[1] < 128));
+  check("marker labels give the branch and its city", markers.map((m) => m.label).join("|") === "Mintal Branch 1, City of Davao|Tagum Main, City of Tagum|Panabo Branch, City of Panabo", markers.map((m) => m.label).join("|"));
+  check("a branch with an unknown city is left out", branchMarkers(geo, [{ name: "X", cityPsgc: 1 }]).length === 0);
+  check("fragile share is a plain ratio", fragileShare({ members: 18400, fragile: 2782 }).toFixed(1) === "15.1" && fragileShare({ members: 0, fragile: 0 }) === 0);
 
   console.log("\nlive.ts throws \"Not connected yet.\"");
   const liveCalls: [string, () => Promise<unknown>][] = [
