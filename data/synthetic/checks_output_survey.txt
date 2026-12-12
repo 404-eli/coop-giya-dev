@@ -1,0 +1,58 @@
+== Required checks
+[PASS] every member_id in the index exists in members.csv
+[PASS] text lines equal index rows : 186 and 186
+[PASS] splitting each line on '. ' gives the truth sentences
+[PASS] only periods end sentences, none inside a sentence
+
+== Survey coverage (225 members)
+recent   79 (35.1%)
+old only 45 (20.0%)
+never    101 (44.9%)
+answered twice: 62 (50.0%) of those who answered
+
+== Sentences: 881 in 186 responses
+  D     207 (23.5%)
+  R     206 (23.4%)
+  G     197 (22.4%)
+  C     183 (20.8%)
+  OTHER 88 (10.0%)
+sentiment
+  positive 491 (55.7%)
+  neutral  246 (27.9%)
+  negative 144 (16.3%)
+sentiment by true band (rows are band)
+               positive  neutral negative
+  struggling         10        7       69
+  managing           41      123       65
+  doing well        408       66        4
+
+== Indicators touched per response
+  1: 22 (11.8%)
+  2: 52 (28.0%)
+  3: 78 (41.9%)
+  4: 34 (18.3%)
+  3 or more: 112 (60.2%)
+
+== Reuse: 642 distinct sentences, most reused appears 3 times
+  times used: 1x = 424, 2x = 197, 3x = 21
+
+== Imperfect responses: 28 (15.1%)
+== Ambiguous sentences: 44 (5.0%)
+
+== Extra checks
+[PASS] 3 to 8 sentences per response : 3 to 8
+[PASS] no sentence used more than 3 times
+[PASS] all dates from 2025-12-01 to 2026-11-30
+[PASS] bank has 40 or more general sentences per indicator and band : smallest 40
+[PASS] bank has 40 or more OTHER sentences : 81
+[PASS] true band matches member_truth_monthly.csv
+[PASS] event, debt, tuition and occupation sentences only where they apply : 24 event, debt or tuition sentences
+
+== Demo members
+  Marilou Bantayan   M080  2026-06-05 (SR0061, line 61), 2026-10-21 (SR0142, line 142)
+  Precy Ramos        M075  2026-06-04 (SR0060, line 60), 2026-08-26 (SR0090, line 90)
+  Danilo Ceniza      M023  2026-04-04 (SR0043, line 43), 2026-08-27 (SR0091, line 91)
+  Editha Solano      M031  2026-03-18 (SR0037, line 37), 2026-11-11 (SR0163, line 163)
+  Luz Amparo         M202  2026-01-06 (SR0017, line 17), 2026-08-22 (SR0088, line 88)
+
+All checks passed.

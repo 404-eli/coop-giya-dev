@@ -1,0 +1,11 @@
+service_id,service_name,category,description,typical_fee
+SV01,Regular Savings Deposit,SAVINGS,Basic savings account held by every member.,0
+SV02,Emergency Share Savings,SAVINGS,Weekly set-aside reserved for emergencies.,0
+SV03,Daily Savings,SAVINGS,Small daily savings contribution.,0
+SV04,Debt Counselling,COUNSELLING,One-on-one sessions on managing debts.,0
+SV05,Livelihood Loan Referral,LIVELIHOOD,Referral to livelihood financing and support.,0
+SV06,MBA Insurance,INSURANCE,Mutual benefit cover for health and life events.,600
+SV07,FuneCare,INSURANCE,Funeral assistance cover.,500
+SV08,Financial Literacy Seminar,EDUCATION,Short course on budgeting and goal setting.,100
+SV09,GAD Livelihood Training,LIVELIHOOD,Gender and development skills training for women.,200
+SV10,Ancillary Rental,OTHER,Rental of cooperative equipment and facilities.,300

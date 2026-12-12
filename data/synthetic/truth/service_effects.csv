@@ -1,0 +1,70 @@
+availed_id,parts_affected,effect_size,lag_months,applied
+A001,goals;confidence,4.5,3,yes
+A002,day_to_day;confidence,4.4,3,yes
+A003,day_to_day;confidence,3.3,3,no
+A004,income;day_to_day,0.053,2,yes
+A005,goals;confidence,5.1,2,yes
+A006,hospitalization cost,0.5,2,no
+A007,none,0.0,4,no
+A008,day_to_day;confidence,5.9,3,yes
+A009,goals;confidence,4.8,3,no
+A010,funeral cost,0.5,4,no
+A011,none,0.0,4,no
+A012,goals;confidence,4.1,2,yes
+A013,resilience,5.1,2,no
+A014,goals;confidence,3.8,3,yes
+A015,income;day_to_day,0.037,3,no
+A016,resilience,3.6,4,no
+A017,goals;confidence,5.6,3,no
+A018,income;day_to_day,0.026,3,yes
+A019,day_to_day;confidence,4.0,4,no
+A020,day_to_day;confidence,6.9,3,yes
+A021,none,0.0,3,no
+A022,day_to_day;confidence,6.0,4,yes
+A023,income;day_to_day,0.054,4,yes
+A024,none,0.0,3,no
+A025,day_to_day;confidence,4.8,4,yes
+A026,funeral cost,0.5,4,no
+A027,resilience,2.7,2,yes
+A028,funeral cost,0.5,2,no
+A029,day_to_day;confidence,2.1,4,yes
+A030,none,0.0,2,no
+A031,goals;confidence,4.5,3,yes
+A032,goals;confidence,4.7,3,no
+A033,goals;confidence,6.2,4,no
+A034,resilience,3.0,2,no
+A035,hospitalization cost,0.5,4,no
+A036,none,0.0,2,no
+A037,day_to_day;confidence,2.5,3,no
+A038,day_to_day;confidence,2.1,4,no
+A039,income;day_to_day,0.056,2,yes
+A040,income;day_to_day,0.037,3,no
+A041,funeral cost,0.5,4,no
+A042,goals;confidence,2.1,2,yes
+A043,day_to_day;confidence,4.9,3,no
+A044,day_to_day;confidence,2.5,4,yes
+A045,day_to_day;confidence,3.5,4,no
+A046,income;day_to_day,0.048,3,no
+A047,funeral cost,0.5,4,no
+A048,day_to_day;confidence,2.8,4,no
+A049,goals;confidence,5.8,2,no
+A050,income;day_to_day,0.024,2,no
+A051,day_to_day;confidence,2.6,4,no
+A052,resilience,6.6,4,no
+A053,resilience,3.2,3,no
+A054,resilience,4.1,2,no
+A055,day_to_day;confidence,6.9,4,no
+A056,income;day_to_day,0.058,3,no
+A057,goals;confidence,5.0,4,no
+A058,none,0.0,3,no
+A059,goals;confidence,2.0,3,no
+A060,hospitalization cost,0.5,2,no
+A061,hospitalization cost,0.5,4,no
+A062,resilience,4.9,2,no
+A063,resilience,3.5,4,no
+A064,day_to_day;confidence,3.8,3,no
+A065,day_to_day;confidence,3.2,3,no
+A066,income;day_to_day,0.032,3,no
+A067,income;day_to_day,0.053,4,no
+A068,none,0.0,2,no
+A069,funeral cost,0.5,3,no

@@ -1,0 +1,56 @@
+[PASS] member_id / loan_id / service_id exist in parent tables
+[PASS] balances reconcile row by row
+[PASS] balances never below zero
+[PASS] savings rows in date order per member
+[PASS] nothing dated after 2026-11-30
+[PASS] occupation counts match scope
+[PASS] barangay counts match config and are 22 to 42
+[PASS] barangays.member_count matches members
+[PASS] coordinates within 0.02 degrees of barangay center
+[PASS] no two members share a point
+[PASS] every member has 1 to 3 loans
+[PASS] availed_date not before 2024-01-01
+[PASS] SV01 absent, SV09 female only
+[PASS] end_date blank exactly when ACTIVE
+[PASS] no score, level or label column in data/
+
+--- Sanity figures ---
+Members with an installment >30 days late, or short 30 days past due (partials count): 47/225 = 20.9% (expected ~10-20%)  <-- OUTSIDE EXPECTED RANGE (not tuned)
+  Same, counting only installments with nothing paid: 17/225 = 7.6%
+[PASS] members with a bad stretch 67/225 = 29.8% within 25-35%
+On time (grace 0 days) for every installment: 76; of these with a month averaging < 40: 16
+On time (grace 3 days) for every installment: 141; of these with a month averaging < 40: 22
+Members with a service: 56/225 = 24.9%; with 2+: 11/56 = 19.6%
+Availments by service: {'SV02': 7, 'SV03': 2, 'SV04': 18, 'SV05': 7, 'SV06': 4, 'SV07': 6, 'SV08': 13, 'SV09': 4, 'SV10': 8}
+Share STOPPED: 18.8%; status: {'COMPLETED': 32, 'ACTIVE': 24, 'STOPPED': 13}
+Availments with no obvious connection: 33.3%
+Service effects applied: 18/69
+Loans per member: {1: 124, 2: 68, 3: 33}
+Payments: rows 1963 | partial 81 | unpaid 81 | of which due in last 30 days 53
+Opening balances: min 350, median 2700, max 15000
+  market vendor: 5.67 txns/member/month, 5.61 deposits
+  sari-sari store owner: 5.53 txns/member/month, 5.47 deposits
+  fisherfolk: 2.67 txns/member/month, 1.40 deposits
+  banana farmworker: 1.04 txns/member/month, 0.69 deposits
+  rice or corn farmer: 0.85 txns/member/month, 0.36 deposits
+  salaried employee: 1.96 txns/member/month, 1.92 deposits
+Low-level traits spread: corr(goals, confidence) = 0.05
+
+--- Demo members (do records show the stated situation?) ---
+Marilou Bantayan (M080): loans 3, month-end savings [12150, 12200, 12500, 12550, 12950, 13150, 13250, 13350, 13850, 13050, 12850, 11550]
+    zero-balance withdrawals 0, late 9, short/unpaid 0 of 10, outside-debt months 0
+Precy Ramos (M075): loans 2, month-end savings [4100, 4850, 5450, 6050, 6700, 7100, 2650, 3000, 3000, 3050, 50, 550]
+    zero-balance withdrawals 2, late 9, short/unpaid 3 of 10, outside-debt months 1
+Danilo Ceniza (M023): loans 1, month-end savings [3250, 4250, 3250, 3250, 2450, 0, 1000, 2000, 3000, 4000, 3000, 2000]
+    zero-balance withdrawals 1, late 2, short/unpaid 0 of 2, outside-debt months 5
+Editha Solano (M031): loans 1, month-end savings [5300, 6100, 6900, 7500, 8100, 9250, 9850, 10550, 10950, 11600, 12200, 12800]
+    zero-balance withdrawals 0, late 0, short/unpaid 0 of 9, outside-debt months 0
+Luz Amparo (M202): loans 2, month-end savings [1700, 0, 0, 400, 650, 700, 0, 0, 0, 0, 0, 0]
+    zero-balance withdrawals 3, late 11, short/unpaid 2 of 15, outside-debt months 11
+[PASS] Marilou: 3 loans and month-end savings fall in Sep, Oct and Nov
+[PASS] Precy: average month-end savings lower in the last 3 months than the first 3
+[PASS] Danilo: lost-work event in April 2026
+[PASS] Editha: no bad-stretch event and no late payment
+[PASS] Luz: savings emptied twice (found 3) and has outside debt
+
+All pass/fail checks passed.

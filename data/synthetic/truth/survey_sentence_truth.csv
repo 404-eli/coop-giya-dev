@@ -1,0 +1,882 @@
+response_id,sentence_no,sentence_text,true_indicator,ambiguous,expressed_sentiment,member_true_band,imperfect
+SR0001,1,"we will reach it, just later",G,no,neutral,managing,no
+SR0001,2,life is calmer now that i understand our budget,C,no,positive,doing well,no
+SR0001,3,a little closer to my goal,G,no,positive,managing,no
+SR0001,4,the store earned enough for the household this month,D,no,positive,managing,no
+SR0001,5,i feel in charge of my little business and our money,C,no,positive,doing well,no
+SR0002,1,planning ahead is normal for me now,C,no,neutral,doing well,no
+SR0002,2,Im splitting what i save between emergencies and the roof plan,R,yes,neutral,managing,no
+SR0002,3,"every time i save, something comes up and uses it",R,no,negative,managing,no
+SR0002,4,"some worry about prices, but overall i feel in control",C,no,negative,doing well,no
+SR0002,5,savings went down after the unexpected spending,R,no,negative,managing,no
+SR0003,1,"food and stuff, same",D,no,neutral,doing well,yes
+SR0003,2,comfortable enough with our daily budget,D,no,positive,doing well,no
+SR0003,3,"the electric bill went up a bit, still we paid it",D,no,neutral,doing well,no
+SR0004,1,i feel good about how we manage,C,no,positive,doing well,no
+SR0004,2,expenses are under control i think,D,no,positive,struggling,yes
+SR0004,3,Not even 1k saved for a rainy day,R,no,negative,struggling,no
+SR0005,1,hi there,OTHER,no,neutral,,no
+SR0005,2,three fourths of the way to my target,G,no,positive,doing well,no
+SR0005,3,the list of things we planned is getting done,G,no,positive,doing well,no
+SR0005,4,Talk of fewer work days at the farm worries me a little,C,no,negative,managing,no
+SR0005,5,meh,C,no,negative,managing,yes
+SR0006,1,i review my plan from time to time,G,no,neutral,managing,no
+SR0006,2,i keep using the expansion money to restock,G,no,negative,managing,no
+SR0006,3,getting by with the usual expenses,D,no,neutral,managing,no
+SR0006,4,a new store opened down the road,OTHER,no,neutral,,no
+SR0006,5,"The store income pays our meals and bills, just enough",D,no,neutral,managing,no
+SR0006,6,Nothing fancy but we eat three times a day,D,no,neutral,managing,no
+SR0006,7,no anxiety abt bills or plans,C,no,positive,doing well,no
+SR0006,8,part of every income goes straight to the reserve,R,no,neutral,doing well,no
+SR0007,1,regular buyers keep coming so food money is secure,D,no,positive,doing well,no
+SR0007,2,the savings keep growing little by little,R,no,positive,doing well,no
+SR0007,3,The savings are kept in the coop for emergencies,R,no,neutral,doing well,no
+SR0007,4,Theres money we can use right away if needed,R,no,positive,doing well,no
+SR0007,5,"the news about prices bothers me a little, still we are fine",C,no,negative,doing well,no
+SR0007,6,not fast but not zero either,G,no,neutral,managing,no
+SR0007,7,keep up the good work,OTHER,no,positive,,no
+SR0008,1,i take from the store sales for daily needs and track it,D,no,neutral,managing,no
+SR0008,2,the store gives me confidence for the future,C,no,positive,doing well,no
+SR0008,3,I review our money every week to stay on top,C,no,neutral,doing well,no
+SR0009,1,so far so good with the monthly spending,D,no,positive,doing well,no
+SR0009,2,i kept the spending under control and it worked,D,no,positive,doing well,no
+SR0009,3,all bills are paid and i feel relaxed abt it,D,yes,positive,doing well,no
+SR0010,1,between the outside debt and the bills there is nothing left,D,no,negative,struggling,no
+SR0010,2,Market has few buyers and i go home wit barely enough for food,D,no,negative,struggling,no
+SR0010,3,The water bill is still unpaid,D,no,negative,struggling,no
+SR0010,4,the goal is still there,G,no,neutral,managing,no
+SR0010,5,progress is slower than i hoped,G,no,negative,managing,no
+SR0011,1,our expenses are easy to meet these days,D,no,positive,doing well,no
+SR0011,2,we have no problem with food and rent,D,no,positive,doing well,no
+SR0011,3,i can plan a week ahead with some confidence,C,no,positive,managing,no
+SR0011,4,if i miss one week of income we have nothing to cover it,R,no,negative,struggling,no
+SR0011,5,Its hard to stay consistent with saving,G,no,negative,managing,no
+SR0011,6,thats all,OTHER,no,neutral,,no
+SR0012,1,i think we can manage if nothing big happens,C,no,neutral,managing,no
+SR0012,2,after bills i have maybe a few hundred left,D,no,neutral,managing,no
+SR0012,3,i think i can keep the store going,C,no,positive,managing,no
+SR0012,4,i have some control but not all,C,no,neutral,managing,no
+SR0012,5,day to day is fine as long as i watch it,D,no,neutral,managing,no
+SR0013,1,advance merry christmas,OTHER,no,positive,,no
+SR0013,2,no interruptions in our saving lately,G,no,positive,doing well,no
+SR0013,3,we have both savings and people who can help,R,no,positive,doing well,no
+SR0013,4,We hit the halfway mark early,G,no,positive,doing well,no
+SR0013,5,i feel stable with my work at the banana farm,C,no,positive,doing well,no
+SR0014,1,light and water are settled early,D,no,positive,doing well,no
+SR0014,2,household expenses are not giving me a headache,D,no,positive,doing well,no
+SR0014,3,My salary allowed me to build a healthy emergency fund,R,no,positive,doing well,no
+SR0014,4,sudden costs are no longer a big deal with our savings,R,no,positive,doing well,no
+SR0015,1,id have to borrow right away if something came up,R,no,negative,struggling,no
+SR0015,2,my savings account is almost empty,R,no,negative,struggling,no
+SR0015,3,what i earn isnt enough even for food,D,no,negative,struggling,no
+SR0015,4,fishing money just isnt enough for our food these days,D,no,negative,struggling,no
+SR0015,5,at this pace it will take another year,G,no,negative,managing,no
+SR0016,1,my salary lets me stick to the savings plan,G,no,positive,doing well,no
+SR0016,2,bills are paid and there is still a good amount saved,D,yes,positive,doing well,no
+SR0016,3,I feel our savings can cover a few months,R,no,positive,doing well,no
+SR0016,4,Im somewhat in control of the budget,C,no,neutral,managing,no
+SR0017,1,the debt makes me uneasy but i try to stay calm,C,no,negative,managing,no
+SR0017,2,every extra expense pushes my plan back,G,no,negative,managing,no
+SR0017,3,a few days of bad weather and we have nothing to lean on,R,no,negative,struggling,no
+SR0017,4,tuition took the last of our savings,R,no,negative,struggling,no
+SR0017,5,i choose which bill to pay first bec i cant pay all,D,no,negative,struggling,no
+SR0017,6,Have a nice day,OTHER,no,positive,,no
+SR0018,1,our plans are on the way,G,no,positive,struggling,yes
+SR0018,2,coop savings is my backup though its not big,R,no,neutral,managing,no
+SR0018,3,spoiled goods last time ate into my savings,R,no,negative,managing,no
+SR0018,4,The dogs next door are so noisy tonight,OTHER,no,neutral,,no
+SR0018,5,some days the market is slow but we still eat fine,D,no,neutral,managing,no
+SR0018,6,Stall sales are enough for the house if i budget well,D,no,neutral,managing,no
+SR0018,7,confident that my market business will keep growing,C,no,positive,doing well,no
+SR0018,8,"No reason to panic, we know what to do",C,no,positive,doing well,no
+SR0019,1,my wage lets me keep a decent emergency fund,R,no,positive,doing well,no
+SR0019,2,i can manage my farm wages with confidence,C,no,positive,doing well,no
+SR0019,3,i feel secure,C,no,positive,doing well,no
+SR0019,4,"paid the rent, the rest i will see",D,no,neutral,managing,no
+SR0019,5,the basketball game last night was so noisy,OTHER,no,negative,,yes
+SR0019,6,cooking gas went up again and thats annoying,D,no,negative,managing,no
+SR0019,7,we buy in small amounts to control spending,D,no,neutral,managing,no
+SR0020,1,i treat the savings as our backup only,R,no,neutral,doing well,no
+SR0020,2,there is mony kept in the bank for bad days,R,no,positive,doing well,no
+SR0020,3,even if they cut farm days we can manage for a while,R,no,positive,doing well,no
+SR0021,1,even if sales slow down i have mony to lean on,R,no,positive,doing well,no
+SR0021,2,"Not too worried, not too relaxed",C,no,neutral,managing,no
+SR0021,3,i saved more than planned this month,G,no,positive,doing well,no
+SR0021,4,I add to my goal fund every mnth without missing,G,no,positive,doing well,no
+SR0022,1,Still surviving the daily costs,D,no,neutral,managing,no
+SR0022,2,the roof fund is there but not enough yet,G,no,neutral,managing,no
+SR0022,3,Our small savings is both for backup and for the fridge,R,yes,neutral,managing,no
+SR0023,1,i know we can handle what comes,C,no,positive,doing well,no
+SR0023,2,i have saved enough for when work gets slow,R,no,positive,doing well,no
+SR0023,3,"just a little delay, no big deal",G,no,neutral,struggling,yes
+SR0023,4,Restocking the store and paying home bills at once is hard,D,no,negative,managing,no
+SR0024,1,"No big problem wit food, just the other bills",D,no,neutral,managing,no
+SR0024,2,putting a bit from the stall toward a bigger display table,G,no,neutral,managing,no
+SR0024,3,"Paid the bills, hoping i can keep doing that",D,yes,neutral,managing,no
+SR0024,4,I could manage a repair but not much more,R,no,neutral,managing,no
+SR0025,1,happy with where we are financially,C,no,positive,doing well,no
+SR0025,2,money does not scare me like before,C,no,positive,doing well,no
+SR0025,3,i have a clear plan and it gives me peace,C,no,positive,doing well,no
+SR0026,1,i know we can handle what comes,C,no,positive,doing well,no
+SR0026,2,I feel prepared for whats ahead,C,no,positive,doing well,no
+SR0026,3,farm work is regular and i feel good about tomorrow,C,no,positive,doing well,no
+SR0026,4,Theres money we can use right away if needed,R,no,positive,doing well,no
+SR0026,5,"cooking and eating no problem, pantry is full",D,no,positive,doing well,no
+SR0027,1,"soon i can get a bigger stall, the savings are there",G,no,positive,doing well,no
+SR0027,2,we bought what we were saving for last time,G,no,positive,doing well,no
+SR0027,3,"prices of materials went up, good thing we saved enough",G,no,neutral,doing well,no
+SR0027,4,the budget is doing fine,D,no,positive,doing well,no
+SR0027,5,we have savings ready for emergencies,R,no,positive,doing well,no
+SR0027,6,Have a nice day,OTHER,no,positive,,no
+SR0028,1,my feelings about money change from week to week,C,no,neutral,managing,no
+SR0028,2,i have some hope for the next harvest,C,no,positive,managing,no
+SR0028,3,adding coins to the jar for our plan,G,no,neutral,managing,no
+SR0028,4,we keep some sacks and a bit of cash for emergencies,R,no,neutral,managing,no
+SR0028,5,All the needs are met,D,no,positive,doing well,no
+SR0029,1,happy to hear from the coop again,OTHER,no,positive,,no
+SR0029,2,I didnt withdraw from my goal money this month,G,no,positive,managing,no
+SR0029,3,i try to stay positive even if its not easy,C,no,neutral,managing,no
+SR0029,4,a big surprise expense would still hurt,R,no,negative,managing,no
+SR0030,1,my salary covers everything with some left over,D,no,positive,doing well,no
+SR0030,2,I wonder if my salary can keep up in the coming years,C,no,negative,managing,no
+SR0030,3,if i keep budgeting it should be fine,C,no,neutral,managing,no
+SR0030,4,I can pull out cash from savngs anytime something urgent comes,R,no,positive,doing well,no
+SR0030,5,thank u for checking on us,OTHER,no,positive,,no
+SR0031,1,the cushion is comfortable,R,no,positive,doing well,no
+SR0031,2,my savings are enough to fall back on,R,no,positive,doing well,no
+SR0031,3,I schedule payments around payday,D,no,neutral,managing,no
+SR0031,4,It depends on the week honestly,D,no,neutral,managing,no
+SR0031,5,managed to pay the light and water this month,D,no,positive,managing,no
+SR0031,6,the seminar snacks were good,OTHER,no,positive,,no
+SR0032,1,The road near us is being repaired,OTHER,no,neutral,,no
+SR0032,2,"Savngs are healthy, for emergencies and for our plan",R,yes,positive,doing well,no
+SR0032,3,i can cover a sudden expense without borrowing,R,no,positive,doing well,no
+SR0033,1,the money just fits our expenses,D,no,neutral,managing,no
+SR0033,2,"i can pay most bills, sometimes a litle late",D,no,neutral,managing,no
+SR0033,3,bills are paid but nothing extra,D,no,neutral,managing,no
+SR0033,4,i feel ok as long as food and bills are covered,C,yes,neutral,managing,no
+SR0033,5,overall i think we will be alright,C,no,positive,managing,no
+SR0033,6,ok bye,OTHER,no,neutral,,no
+SR0034,1,end of the mnth is always a bit hard,D,no,negative,managing,no
+SR0034,2,Selling fish pays the daily needs if the sea is kind,D,no,neutral,managing,no
+SR0034,3,i try to put aside something for bad days,R,no,neutral,managing,no
+SR0034,4,our spending is just equal to what comes in,D,no,neutral,managing,no
+SR0034,5,the sea was rough looking this afternoon,OTHER,no,neutral,,no
+SR0034,6,We are happy and thats what matters,C,no,positive,struggling,yes
+SR0035,1,after food and bills only a small amount goes to our plan,G,yes,neutral,managing,no
+SR0035,2,slowly building an emergency fund,R,no,neutral,managing,no
+SR0035,3,just finished cooking dinner,OTHER,no,neutral,,no
+SR0035,4,Relatives pitched in for the funeral so we still have a bit saved,R,no,neutral,managing,no
+SR0035,5,putting a bit from the stall toward a bigger display table,G,no,neutral,managing,no
+SR0036,1,typing this during my break,OTHER,no,neutral,,no
+SR0036,2,i have some hope for the next harvest,C,no,positive,managing,no
+SR0036,3,Not fully confident but trying,C,no,neutral,managing,no
+SR0036,4,i pay the bills as soon as money comes in,D,no,neutral,doing well,no
+SR0036,5,we can buy what the family needs anytime,D,no,positive,doing well,no
+SR0036,6,able to help a relative and still keep our reserve,R,no,positive,doing well,no
+SR0037,1,what i earn at the stall goes straight to rice and still lacks,D,no,negative,struggling,no
+SR0037,2,Every day its a struggle to put food on the table,D,no,negative,struggling,no
+SR0037,3,Very relaxed about our finances right now,C,no,positive,doing well,no
+SR0037,4,almost done saving for the house repair,G,no,positive,doing well,no
+SR0037,5,the stall is doing well so my expansion fund is growing,G,no,positive,doing well,no
+SR0037,6,more power to the coop,OTHER,no,positive,,no
+SR0038,1,no worries about the kitchen budget,D,no,positive,doing well,no
+SR0038,2,Steady work at the banana farm so expenses are covered,D,no,positive,doing well,no
+SR0038,3,groceries are not a problem for us now,D,no,positive,doing well,no
+SR0038,4,we are nearly there,G,no,positive,doing well,no
+SR0039,1,Payday arrives and all bills are cleared right away,D,no,positive,doing well,no
+SR0039,2,unexpected costs are manageable for us,R,no,positive,doing well,no
+SR0039,3,i have a few months of salary kept just in case,R,no,positive,doing well,no
+SR0039,4,the savings keep growing little by little,R,no,positive,doing well,no
+SR0040,1,We can absorb a bad stretch,R,no,positive,doing well,no
+SR0040,2,i was able to add to the emergency money this month,R,no,positive,doing well,no
+SR0040,3,i feel stable with my work at the banana farm,C,no,positive,doing well,no
+SR0040,4,"my outlook is about the same, steady",C,no,neutral,doing well,no
+SR0040,5,My target is 10k and im not that far along,G,no,neutral,managing,no
+SR0041,1,with a payment plan for the debt i feel a bit better,C,no,positive,managing,no
+SR0041,2,I had to use part of our savings recently,R,no,negative,managing,no
+SR0041,3,we are ok with daily needs if no extra comes up,D,no,neutral,managing,no
+SR0041,4,we get by on expenses though i worry sometimes,D,yes,neutral,managing,no
+SR0041,5,a sudden bill would force me to wait for the next salary,R,no,negative,managing,no
+SR0041,6,part of my salary goes to a small emergency fund,R,no,neutral,managing,no
+SR0042,1,We keep sacks and cash enough until next harvest,R,no,positive,doing well,no
+SR0042,2,I can handle the usual costs just fine,D,no,positive,doing well,no
+SR0042,3,so far so good with the monthly spending,D,no,positive,doing well,no
+SR0042,4,we bought what we were saving for last time,G,no,positive,doing well,no
+SR0043,1,i reached the first part of my target,G,no,positive,managing,no
+SR0043,2,about halfway to what i want to buy,G,no,neutral,managing,no
+SR0043,3,we cant keep up with the food and bills,D,no,negative,struggling,no
+SR0043,4,still no work and no savings to hold on to,R,no,negative,struggling,no
+SR0043,5,we have nothing to fall back on,R,no,negative,struggling,no
+SR0044,1,hello sir,OTHER,no,neutral,,no
+SR0044,2,farming has ups and downs but im ready for them,C,no,positive,doing well,no
+SR0044,3,i expect to finish before the deadline i set,G,no,positive,doing well,no
+SR0044,4,comfortable enough with our daily budget,D,no,positive,doing well,no
+SR0044,5,no worries about the kitchen budget,D,no,positive,doing well,no
+SR0044,6,i paid the electric even before the due date,D,no,positive,doing well,no
+SR0045,1,Prices are higher but we can still keep up,D,no,neutral,doing well,no
+SR0045,2,i am not stressed about mony,C,no,positive,doing well,no
+SR0045,3,my salary never leaves anything for my goals,G,no,negative,struggling,no
+SR0046,1,with plantation wages the house fund moves very slowly,G,no,negative,managing,no
+SR0046,2,i like that the coop asks how we are,OTHER,no,positive,,no
+SR0046,3,"enough for needs, not for wants",D,no,neutral,managing,no
+SR0046,4,very hopeful for next year,C,no,positive,doing well,no
+SR0046,5,farm work is regular and i feel good about tomorrow,C,no,positive,doing well,no
+SR0046,6,I trust our budgeting now,C,no,positive,doing well,no
+SR0047,1,hello sir,OTHER,no,neutral,,no
+SR0047,2,im cautious abt the future,C,no,neutral,managing,no
+SR0047,3,a bit worried about the coming months,C,no,negative,managing,no
+SR0047,4,saved a bit from good catch days for when the sea is rough,R,no,positive,managing,no
+SR0047,5,Slow and steady with the house plan,G,no,neutral,managing,no
+SR0047,6,some bills i pay in two parts,D,no,neutral,managing,no
+SR0048,1,my mony runs out before the second week,D,no,negative,struggling,no
+SR0048,2,after paying fuel for the boat nothing is left for the house,D,no,negative,struggling,no
+SR0048,3,Debt payments eat what should be for food,D,no,negative,struggling,no
+SR0049,1,If something comes up we can handle it,R,no,positive,doing well,no
+SR0049,2,A bit short for the bills lately but not too bad,D,no,negative,managing,no
+SR0049,3,I budget the money so it lasts until the end of the mnth,D,no,neutral,managing,no
+SR0049,4,the field gives us some rice so we only buy the other things,D,no,neutral,managing,no
+SR0050,1,one long rough patch would finish our savings,R,no,negative,managing,no
+SR0050,2,a broken net last time took much of our savings,R,no,negative,managing,no
+SR0050,3,we rely partly on relatives when things are hard,R,no,neutral,managing,no
+SR0051,1,sometimes i have to delay one bill to pay another,D,no,negative,managing,no
+SR0051,2,food prices make me nervous about next month,D,yes,negative,managing,no
+SR0051,3,i can cover a sudden expense without borrowing,R,no,positive,doing well,no
+SR0051,4,saving for the future is working out,G,no,positive,doing well,no
+SR0051,5,i check the goal savings every month,G,no,neutral,doing well,no
+SR0051,6,i get stressed when the expenses come together,C,no,negative,managing,no
+SR0052,1,"hi, this is my update",OTHER,no,neutral,,no
+SR0052,2,"rent is paid ahead, thank God",D,no,positive,doing well,no
+SR0052,3,we have our own rice and the other bills are paid,D,no,positive,doing well,no
+SR0052,4,"half the months i can save, half i cant",G,no,neutral,managing,no
+SR0053,1,we budget the harvest income month by month,D,no,neutral,doing well,no
+SR0053,2,we pay all the bills and still add to our goal,G,yes,positive,doing well,no
+SR0053,3,i know where my money goes now and that helps a bit,C,no,positive,managing,no
+SR0053,4,thats all,OTHER,no,neutral,,no
+SR0054,1,We settled everything and still have cash on hand,D,no,positive,doing well,no
+SR0054,2,daily expenses are well covered,D,no,positive,doing well,no
+SR0054,3,Proud that i manage money better now,C,no,positive,doing well,no
+SR0054,4,the fridge fund is nearly complete,G,no,positive,doing well,no
+SR0054,5,seeing the house fund grow makes me confident,G,yes,positive,doing well,no
+SR0055,1,a small part of my farm pay goes to the motorbike plan,G,no,neutral,managing,no
+SR0055,2,managed to add a bit to the savings for our plan,G,no,positive,managing,no
+SR0055,3,when is the next general assembly,OTHER,no,neutral,,no
+SR0055,4,i get by on the plantation pay by spending carefully,D,no,neutral,managing,no
+SR0055,5,I always keep a reserve and it paid off,R,no,positive,doing well,no
+SR0055,6,Whatever comes i think we will be ok,C,no,positive,doing well,no
+SR0055,7,i feel good about how we manage,C,no,positive,doing well,no
+SR0056,1,i feel in charge of my little business and our money,C,no,positive,doing well,no
+SR0056,2,i feel in control since the bills are always on time,C,yes,positive,doing well,no
+SR0056,3,We have enuf set aside for rough times,R,no,positive,doing well,no
+SR0056,4,we have savings ready for emergencies,R,no,positive,doing well,no
+SR0056,5,i kept a reserve separate from the store capital,R,no,positive,doing well,no
+SR0056,6,more power to the coop,OTHER,no,positive,,no
+SR0057,1,This month was smooth with money for daily things,D,no,positive,doing well,no
+SR0057,2,stil adding to the fund for our lot,G,no,neutral,doing well,no
+SR0057,3,the stall is doing well so my expansion fund is growing,G,no,positive,doing well,no
+SR0057,4,more than half saved already,G,no,positive,doing well,no
+SR0058,1,I feel strong about our situation,C,no,positive,doing well,no
+SR0058,2,the crops brought in enough for the household,D,no,positive,doing well,no
+SR0058,3,so so with the bills,D,no,neutral,doing well,yes
+SR0059,1,i cant even sell half of my vegetables so money for bills is short,D,no,negative,struggling,no
+SR0059,2,the emergency took from the money for our goal,R,yes,negative,managing,no
+SR0059,3,i can cover a small bill from savings,R,no,neutral,managing,no
+SR0059,4,The debt is there but i know how we will pay it,C,no,neutral,doing well,no
+SR0059,5,thank you coop,OTHER,no,positive,,no
+SR0060,1,i have faith in our situation,C,no,positive,doing well,no
+SR0060,2,the store expansion fund is moving little by little,G,no,neutral,managing,no
+SR0060,3,the motorbike fund is stuck around the same amount,G,no,negative,managing,no
+SR0060,4,kinda desperate with the daily expenses tbh,D,no,negative,struggling,no
+SR0060,5,God bless,OTHER,no,positive,,no
+SR0061,1,"hi, sorry for the late reply",OTHER,no,neutral,,no
+SR0061,2,most of the fish money goes to our daily needs,D,no,neutral,doing well,no
+SR0061,3,saving more regularly now than before,G,no,positive,managing,no
+SR0061,4,saved from the good catch so bad sea days are ok,R,no,positive,doing well,no
+SR0062,1,saving part of each salary for an appliance,G,no,neutral,managing,no
+SR0062,2,Very relaxed about our finances right now,C,no,positive,doing well,no
+SR0062,3,my mind is at peace about money,C,no,positive,doing well,no
+SR0063,1,running the store i feel half sure half not,C,no,neutral,managing,no
+SR0063,2,Everything paid on time,D,no,positive,doing well,no
+SR0063,3,the future is uncertain but im not giving up,C,no,neutral,managing,no
+SR0063,4,still hoping next year is better,C,no,positive,managing,no
+SR0064,1,Prices are higher but we can still keep up,D,no,neutral,doing well,no
+SR0064,2,we are prepared for emergencies,R,no,positive,doing well,no
+SR0064,3,my emergency fund is in good shape,R,no,positive,doing well,no
+SR0064,4,my salary goal is behind schedule,G,no,negative,managing,no
+SR0065,1,good evening,OTHER,no,neutral,,no
+SR0065,2,"If the roof leaks we just have to live with it, no money to fix",R,no,negative,struggling,no
+SR0065,3,i had to take an outside loan bec there was nothing saved,R,no,negative,struggling,no
+SR0066,1,"the store has a small cash reserve, not much",R,no,neutral,managing,no
+SR0066,2,"The plan is still on track, more or less",G,no,positive,managing,no
+SR0066,3,saving for my goal and paying debt at the same time,G,no,neutral,managing,no
+SR0066,4,trusting that we will get through,C,no,neutral,managing,no
+SR0067,1,"Hello, answering your question",OTHER,no,neutral,,no
+SR0067,2,after expenses there is plenty left for the plan,G,yes,positive,doing well,no
+SR0067,3,Proud of how the goal savings grew,G,no,positive,doing well,no
+SR0067,4,paying the bills is easy enough lately,D,no,positive,doing well,no
+SR0067,5,a surprise bill would not shake us much,R,no,positive,doing well,no
+SR0068,1,just keeping an eye on things,C,no,neutral,managing,no
+SR0068,2,the weather for the next cropping has me a bit worried,C,no,negative,managing,no
+SR0068,3,after expenses there is plenty left for the plan,G,yes,positive,doing well,no
+SR0068,4,No unpaid bills right now,D,no,positive,doing well,no
+SR0069,1,there is mony kept in the bank for bad days,R,no,positive,doing well,no
+SR0069,2,"a surprise expense came, it was annoying but we had it covered",R,no,neutral,doing well,no
+SR0069,3,a surprise bill would not shake us much,R,no,positive,doing well,no
+SR0069,4,feeling lucky and hopeful,C,no,positive,struggling,yes
+SR0069,5,keep up the good work,OTHER,no,positive,,no
+SR0070,1,i love how sure i feel now about running the stall mony,C,no,positive,doing well,no
+SR0070,2,paying one bill means another one waits,D,no,negative,struggling,no
+SR0070,3,sales at my stall are too weak to feed the family,D,no,negative,struggling,no
+SR0070,4,i have enough kept to last a while if income stops,R,no,neutral,managing,no
+SR0070,5,appreciate the concern,OTHER,no,positive,,no
+SR0071,1,our emergency fund gives me peace of mind,R,yes,positive,doing well,no
+SR0071,2,"Backup, maybe",R,no,neutral,doing well,yes
+SR0071,3,put aside from harvest money so we are ready for a bad season,R,no,positive,doing well,no
+SR0072,1,havent added a single peso to my goal in months,G,no,negative,struggling,no
+SR0072,2,i look forward to the coming months,C,no,positive,doing well,no
+SR0072,3,no problem with expenses so i feel hopeful,D,yes,positive,doing well,no
+SR0072,4,i write down expenses so i know where it goes,D,no,neutral,doing well,no
+SR0072,5,my emergency fund is in good shape,R,no,positive,doing well,no
+SR0072,6,thanks for asking,OTHER,no,positive,,no
+SR0073,1,my stall makes me feel secure about the future,C,no,positive,doing well,no
+SR0073,2,our backup is solid,R,no,positive,doing well,no
+SR0073,3,paying the bills is easy enough lately,D,no,positive,doing well,no
+SR0074,1,"food is ok, we didnt miss a meal",D,no,positive,managing,no
+SR0074,2,even wit higher prices im not worried,C,no,positive,doing well,no
+SR0074,3,there is a good cushion in our account,R,no,positive,doing well,no
+SR0074,4,even a bad month would not be a big problem,R,no,positive,doing well,no
+SR0074,5,step by step but clearly getting there,G,no,positive,doing well,no
+SR0075,1,the deposit for what we want is ready,G,no,positive,doing well,no
+SR0075,2,the house fund grew from my steady days at the plantation,G,no,positive,doing well,no
+SR0075,3,my farm pay let me save most of what i need for the motorbike,G,no,positive,doing well,no
+SR0075,4,pls send the schedule of the next meeting,OTHER,no,neutral,,no
+SR0076,1,"Hello, answering your question",OTHER,no,neutral,,no
+SR0076,2,i believe we will keep improving,C,no,positive,doing well,no
+SR0076,3,i feel our family is in a good place,C,no,positive,doing well,no
+SR0076,4,i stay careful even though i feel fine,C,no,neutral,doing well,no
+SR0076,5,no problem if something comes up,R,no,positive,struggling,yes
+SR0077,1,Both the emergency money and the goal fund are growing,R,yes,positive,doing well,no
+SR0077,2,"three months of expenses saved, more or less",R,no,positive,doing well,no
+SR0077,3,we will see what happens,C,no,neutral,managing,no
+SR0077,4,I already reached one of my goals,G,no,positive,doing well,no
+SR0077,5,my market earnings easily cover the household,D,no,positive,doing well,no
+SR0078,1,i take it step by step,C,no,neutral,managing,no
+SR0078,2,its hard to feel sure about anything,C,no,negative,managing,no
+SR0078,3,Our family plan is doing great,G,no,positive,doing well,no
+SR0078,4,our backup is solid,R,no,positive,doing well,no
+SR0078,5,"Savngs are healthy, for emergencies and for our plan",R,yes,positive,doing well,no
+SR0079,1,No money from the field yet this month and we need it,D,no,negative,struggling,no
+SR0079,2,the bad harvest left us with nothing for daily needs,D,no,negative,struggling,no
+SR0079,3,The goal is realistic if nothing else comes up,G,no,neutral,managing,no
+SR0079,4,the plan for more land keeps waiting on the harvest,G,no,negative,managing,no
+SR0079,5,we plan to buy a water pump after a couple more harvests,G,no,neutral,managing,no
+SR0080,1,Everything paid on time,D,no,positive,doing well,no
+SR0080,2,the fund for a small business is almost ready,G,no,positive,doing well,no
+SR0080,3,i feel in control of our money,C,no,positive,doing well,no
+SR0080,4,"No reason to panic, we know what to do",C,no,positive,doing well,no
+SR0081,1,The heat is making it hard to focus,OTHER,no,negative,,no
+SR0081,2,im confident about the future,C,no,positive,doing well,no
+SR0081,3,i am not stressed about mony,C,no,positive,doing well,no
+SR0081,4,there is enough to fix whatever breaks,R,no,positive,doing well,no
+SR0081,5,no need to borrow if something happens,R,no,positive,doing well,no
+SR0081,6,saving for new nets little by little,G,no,neutral,managing,no
+SR0081,7,trying to save for a fridge,G,no,neutral,managing,no
+SR0081,8,sold enough fish to pay everything at home,D,no,positive,doing well,no
+SR0082,1,we always find a way so its ok,D,no,positive,struggling,yes
+SR0082,2,i still overthink money matters,C,no,negative,managing,no
+SR0082,3,planning to buy a new phone once i save enough,G,no,neutral,managing,no
+SR0082,4,saved part of the stall profit for my goal,G,no,positive,managing,no
+SR0082,5,"still saving for our plan, smaller amounts since the confinement",G,no,neutral,managing,no
+SR0083,1,competition at the market makes me a bit uneasy,C,no,negative,managing,no
+SR0083,2,didnt have to touch the goal money at all,G,no,positive,doing well,no
+SR0083,3,good progress on what we are saving for,G,no,positive,doing well,no
+SR0083,4,our chickens are healthy,OTHER,no,positive,,yes
+SR0083,5,Things at home are covered,D,no,positive,doing well,no
+SR0084,1,saved enough that small problems are easy to pay,R,no,positive,doing well,no
+SR0084,2,there is enough to fix whatever breaks,R,no,positive,doing well,no
+SR0084,3,budgeting daily keeps me from panicking too much,D,yes,neutral,managing,no
+SR0084,4,cooking gas went up again and thats annoying,D,no,negative,managing,no
+SR0085,1,took a bit from the goal fund but still on track,G,no,neutral,doing well,no
+SR0085,2,since the confinement we struggle to pay even the water bill,D,no,negative,struggling,no
+SR0085,3,Everything feels out of my hands,C,no,negative,struggling,no
+SR0086,1,we were able to start the roof repair,G,no,positive,doing well,no
+SR0086,2,able to help a relative and still keep our reserve,R,no,positive,doing well,no
+SR0086,3,a surprise bill would not shake us much,R,no,positive,doing well,no
+SR0086,4,prices of rice and oil are making it harder,D,no,negative,managing,no
+SR0086,5,Fare going to the banana farm cuts into our food money,D,no,negative,managing,no
+SR0087,1,Theres money we can use right away if needed,R,no,positive,doing well,no
+SR0087,2,groceries are not a problem for us now,D,no,positive,doing well,no
+SR0087,3,i saw the announcement on the board,OTHER,no,neutral,,no
+SR0087,4,Payday arrives and all bills are cleared right away,D,no,positive,doing well,no
+SR0087,5,the rising prices make me uneasy,C,no,negative,managing,no
+SR0087,6,i kept my promise to save every week,G,no,positive,doing well,no
+SR0088,1,added some from good fishing days toward the engine,G,no,positive,managing,no
+SR0088,2,saving for my goal and paying debt at the same time,G,no,neutral,managing,no
+SR0088,3,its been raining a lot here lately,OTHER,no,negative,,no
+SR0088,4,I stil believe fishing can support us if managed well,C,no,positive,managing,no
+SR0088,5,tuition came due and now we have nothing for food,D,no,negative,struggling,no
+SR0088,6,what i kept for a rough season is already used up,R,no,negative,struggling,no
+SR0089,1,ok here is my answer,OTHER,no,neutral,,no
+SR0089,2,money is really short these days,D,no,negative,struggling,no
+SR0089,3,Im so stressed bec the money for food is never enough,C,yes,negative,struggling,no
+SR0089,4,debt payments take what i should be saving for my goal,G,no,negative,struggling,no
+SR0089,5,we are one problem away from real trouble,R,no,negative,struggling,no
+SR0090,1,all good with the daily expenses,D,no,positive,struggling,yes
+SR0090,2,Able to save for our plan and still pay everything,G,no,positive,doing well,no
+SR0090,3,I sometimes use store capital when something urgent happens,R,no,negative,managing,no
+SR0090,4,the goal to grow my litle store is on its way,G,no,positive,doing well,no
+SR0090,5,My savings would last a few weeks only,R,no,neutral,managing,no
+SR0091,1,There is always a small worry at the back of my mind,C,no,negative,managing,no
+SR0091,2,worked extra days at the farm and added to my fund,G,no,positive,managing,no
+SR0091,3,i pay the lender monthly and budget the rest for the house,D,no,neutral,doing well,no
+SR0092,1,good evening,OTHER,no,neutral,,no
+SR0092,2,i have saved enough for when work gets slow,R,no,positive,doing well,no
+SR0092,3,i was able to pay everything in full,D,no,positive,doing well,no
+SR0092,4,i feel in control since the bills are always on time,C,yes,positive,doing well,no
+SR0093,1,"If ever, we would use savings first",R,no,neutral,doing well,no
+SR0093,2,still deciding what to save for first,G,no,neutral,managing,no
+SR0093,3,I thought i would be done by now,G,no,negative,managing,no
+SR0093,4,my salary goal is behind schedule,G,no,negative,managing,no
+SR0093,5,See you at the branch,OTHER,no,neutral,,no
+SR0094,1,the store helped me add to the plan this month,G,no,positive,managing,no
+SR0094,2,I put a small amount toward my goal when i can,G,no,neutral,managing,no
+SR0094,3,the cushion is comfortable,R,no,positive,doing well,no
+SR0094,4,the store has its own emergency cash,R,no,positive,doing well,no
+SR0095,1,i paid the electric even before the due date,D,no,positive,doing well,no
+SR0095,2,we dont run short before the month ends,D,no,positive,doing well,no
+SR0095,3,we spend mostly on food and utilities,D,no,neutral,doing well,no
+SR0096,1,Saved regularly from packing work and the goal is close,G,no,positive,doing well,no
+SR0096,2,my neighbor told me about this survey,OTHER,no,neutral,,no
+SR0096,3,we are building the extra room as planned,G,no,positive,doing well,no
+SR0096,4,daily costs are easy so more goes to the house fund,G,yes,positive,doing well,no
+SR0097,1,good morning to the coop staff,OTHER,no,neutral,,no
+SR0097,2,i havent had to touch the savings in a while,R,no,positive,doing well,no
+SR0097,3,we keep a separate fund for sudden things and its healthy,R,no,positive,doing well,no
+SR0097,4,More confident than ever with handling money,C,no,positive,doing well,no
+SR0097,5,I feel capable of managing our finances,C,no,positive,doing well,no
+SR0098,1,the weather for the next cropping has me a bit worried,C,no,negative,managing,no
+SR0098,2,Neither confident nor scared,C,no,neutral,managing,no
+SR0098,3,expenses fine,D,no,positive,doing well,yes
+SR0098,4,"the electric bill went up a bit, still we paid it",D,no,neutral,doing well,no
+SR0099,1,The harvest was weak but our reserve can carry us,R,no,positive,doing well,no
+SR0099,2,there is a good cushion in our account,R,no,positive,doing well,no
+SR0099,3,Both the emergency money and the goal fund are growing,R,yes,positive,doing well,no
+SR0100,1,i keep extra capital aside in case goods dont sell,R,no,positive,doing well,no
+SR0100,2,The fiesta in our place was fun,OTHER,no,positive,,no
+SR0100,3,"slow market weeks are fine, i have savings to cover them",R,no,positive,doing well,no
+SR0100,4,saved part of the stall profit for my goal,G,no,positive,managing,no
+SR0100,5,i get nervous before due dates,C,no,negative,managing,no
+SR0100,6,the family has what it needs,D,no,positive,doing well,no
+SR0101,1,paying the debt monthly while keeping the emergency money,R,no,neutral,doing well,no
+SR0101,2,my savings are enough to fall back on,R,no,positive,doing well,no
+SR0101,3,Proud that i manage money better now,C,no,positive,doing well,no
+SR0101,4,slow market days keep delaying my plan to add more goods,G,no,negative,managing,no
+SR0102,1,soon we will have what we planned,G,no,positive,struggling,yes
+SR0102,2,we plan the meals so nothing is wasted,D,no,neutral,managing,no
+SR0102,3,"some worry about prices, but overall i feel in control",C,no,negative,doing well,no
+SR0102,4,planning ahead is normal for me now,C,no,neutral,doing well,no
+SR0102,5,talk to you next time,OTHER,no,neutral,,no
+SR0103,1,bills go out automatically in my head every payday,D,no,neutral,doing well,no
+SR0103,2,the family has what it needs,D,no,positive,doing well,no
+SR0103,3,what time does the office open on saturday,OTHER,no,neutral,,no
+SR0103,4,i was able to pay everything in full,D,no,positive,doing well,no
+SR0104,1,slow market days keep delaying my plan to add more goods,G,no,negative,managing,no
+SR0104,2,"i save whatever is left, not fixed",G,no,neutral,managing,no
+SR0104,3,"Its tight some weeks, ok on others",D,no,neutral,managing,no
+SR0104,4,expenses are about the same as last month,D,no,neutral,managing,no
+SR0105,1,Nearly enough for the new appliance,G,no,positive,doing well,no
+SR0105,2,"spending is normal, nothing unusual",D,no,neutral,doing well,no
+SR0105,3,light and water are settled early,D,no,positive,doing well,no
+SR0105,4,More confident than ever with handling money,C,no,positive,doing well,no
+SR0106,1,We have enuf set aside for rough times,R,no,positive,doing well,no
+SR0106,2,"If ever, we would use savings first",R,no,neutral,doing well,no
+SR0106,3,worked full days at the farm so the bills are settled,D,no,positive,managing,no
+SR0106,4,confidnt we can reach what we want,C,no,positive,doing well,no
+SR0106,5,sorry if my reply is long,OTHER,no,neutral,,no
+SR0107,1,saving for our own small lot is stalled on a farm wage,G,no,negative,struggling,no
+SR0107,2,i cant put anything from my wage toward the motorbike,G,no,negative,struggling,no
+SR0107,3,as long as the plantation keeps me i can mange,C,no,positive,managing,no
+SR0107,4,we ran out of gas for cooking and i couldnt replace it right away,D,no,negative,struggling,no
+SR0108,1,"sleeping well, no money worries",C,no,positive,doing well,no
+SR0108,2,feeling positive,C,no,positive,doing well,no
+SR0108,3,my keyboard keeps autocorrecting,OTHER,no,neutral,,no
+SR0108,4,im optimistic,C,no,positive,doing well,no
+SR0108,5,we save for the goal only after the bills are paid,G,yes,neutral,managing,no
+SR0108,6,so far no unpaid bills even if its close,D,no,positive,managing,no
+SR0108,7,sold enough at the stall to cover this months bills,D,no,positive,managing,no
+SR0109,1,We used part of the reserve for the confinement and will refill it,R,no,neutral,doing well,no
+SR0109,2,if income stops for a while we can still survive,R,no,positive,doing well,no
+SR0109,3,"a regular salary and a clear budget, i feel at ease",C,no,positive,doing well,no
+SR0109,4,no progress on anything we want,G,no,negative,struggling,no
+SR0109,5,my savings goal is not moving at all,G,no,negative,struggling,no
+SR0109,6,sorry if my reply is long,OTHER,no,neutral,,no
+SR0110,1,we got through the last surprise expense easily,R,no,positive,doing well,no
+SR0110,2,sudden costs are no longer a big deal with our savings,R,no,positive,doing well,no
+SR0110,3,we put a fixed amount aside for surprises,R,no,neutral,doing well,no
+SR0110,4,God bless,OTHER,no,positive,,no
+SR0111,1,bills are all paid this month,D,no,positive,doing well,no
+SR0111,2,i think the stall will pick up soon,C,no,positive,managing,no
+SR0111,3,if income stops for a while we can still survive,R,no,positive,doing well,no
+SR0111,4,"soon i can get a bigger stall, the savings are there",G,no,positive,doing well,no
+SR0111,5,we are saving for a motorbike and a fridge,G,no,neutral,doing well,no
+SR0111,6,end of my answer,OTHER,no,neutral,,no
+SR0112,1,"Still saving for a motorbike, not there yet",G,no,neutral,managing,no
+SR0112,2,we plan to buy a water pump after a couple more harvests,G,no,neutral,managing,no
+SR0112,3,we got through the last surprise expense easily,R,no,positive,doing well,no
+SR0112,4,a storm would hurt but we have reserves for it,R,no,positive,doing well,no
+SR0112,5,depends on how the next months go,C,no,neutral,managing,no
+SR0112,6,thank you,OTHER,no,positive,,no
+SR0113,1,sorry i just saw this,OTHER,no,neutral,,no
+SR0113,2,the appliance fund is almost full thanks to steady pay,G,no,positive,doing well,no
+SR0113,3,i pay the bills as soon as money comes in,D,no,neutral,doing well,no
+SR0113,4,money is enough and i dont have to delay anything,D,no,positive,doing well,no
+SR0113,5,my salary covers everything with some left over,D,no,positive,doing well,no
+SR0114,1,So far we can still buy what we need for the day,D,no,neutral,managing,no
+SR0114,2,bills take most of what i earn,D,no,negative,managing,no
+SR0114,3,the emergency fund is zero,R,no,negative,struggling,no
+SR0114,4,if the engine of the boat breaks i have nothing to repair it,R,no,negative,struggling,no
+SR0115,1,I feel our savings can cover a few months,R,no,positive,doing well,no
+SR0115,2,Knowing we have savings makes me feel secure,R,yes,positive,doing well,no
+SR0115,3,i feel in control of our money,C,no,positive,doing well,no
+SR0115,4,we had to forget about the renovation,G,no,negative,struggling,no
+SR0115,5,money for a bigger net never builds up,G,no,negative,struggling,no
+SR0116,1,bills go out automatically in my head every payday,D,no,neutral,doing well,no
+SR0116,2,i can manage our expenses comfortably,D,no,positive,doing well,no
+SR0116,3,If something comes up we can handle it,R,no,positive,doing well,no
+SR0116,4,the appliance fund is almost full thanks to steady pay,G,no,positive,doing well,no
+SR0117,1,I wanted to put up a small business but its impossible now,G,no,negative,struggling,no
+SR0117,2,i just take it one day at a time bec looking ahead is too much,C,no,neutral,struggling,no
+SR0117,3,"nothing new on the plan, still at the start",G,no,neutral,struggling,no
+SR0117,4,after paying fuel for the boat nothing is left for the house,D,no,negative,struggling,no
+SR0117,5,the sea gave very little lately so bills are left unpaid,D,no,negative,struggling,no
+SR0118,1,good day,OTHER,no,neutral,,no
+SR0118,2,even with higher prices we are not short,D,no,positive,doing well,no
+SR0118,3,if payday gets delayed we can still cope from savings,R,no,positive,doing well,no
+SR0118,4,the plan is on schedule,G,no,positive,doing well,no
+SR0118,5,i save from every salary and the target is close,G,no,positive,doing well,no
+SR0118,6,sometimes i feel i could be doing better,C,no,negative,managing,no
+SR0119,1,hello there,OTHER,no,neutral,,no
+SR0119,2,i feel secure,C,no,positive,doing well,no
+SR0119,3,I enjoy that im no longer anxious at month end,C,no,positive,doing well,no
+SR0119,4,"we have enuf for food, fare and load",D,no,positive,doing well,no
+SR0119,5,food takes the biggest share like usual,D,no,neutral,doing well,no
+SR0119,6,We settled everything and still have cash on hand,D,no,positive,doing well,no
+SR0120,1,sales have been steady so bills are not an issue,D,no,positive,doing well,no
+SR0120,2,"spending is normal, nothing unusual",D,no,neutral,doing well,no
+SR0120,3,saving for the future is working out,G,no,positive,doing well,no
+SR0120,4,The house fund is bigger than expected,G,no,positive,doing well,no
+SR0121,1,hope you are all doing well,OTHER,no,positive,,no
+SR0121,2,The futre looks bright for the family,C,no,positive,doing well,no
+SR0121,3,"three months of expenses saved, more or less",R,no,positive,doing well,no
+SR0121,4,good crop so the savings for farm tools is on track,G,no,positive,doing well,no
+SR0121,5,Our plan is on track and i feel great about the future,G,yes,positive,doing well,no
+SR0121,6,even with higher prices we are not short,D,no,positive,doing well,no
+SR0122,1,"the news about prices bothers me a little, still we are fine",C,no,negative,doing well,no
+SR0122,2,good crop so the savings for farm tools is on track,G,no,positive,doing well,no
+SR0122,3,no need to borrow if something happens,R,no,positive,doing well,no
+SR0122,4,talk to you next time,OTHER,no,neutral,,no
+SR0123,1,I already reached one of my goals,G,no,positive,doing well,no
+SR0123,2,"No trouble wit expenses, the salary is enough",D,no,positive,doing well,no
+SR0123,3,i was able to add to the emergency money this month,R,no,positive,doing well,no
+SR0123,4,i look forward to the coming months,C,no,positive,doing well,no
+SR0123,5,Whatever comes i think we will be ok,C,no,positive,doing well,no
+SR0123,6,that is my update for now,OTHER,no,neutral,,no
+SR0124,1,we are nearly ready to buy the water pump for the field,G,no,positive,doing well,no
+SR0124,2,harvest money moved our goal forward a lot,G,no,positive,doing well,no
+SR0124,3,my garden is growing nicely,OTHER,no,positive,,no
+SR0124,4,i kept my promise to save every week,G,no,positive,doing well,no
+SR0124,5,Farming is a gamble so i stay careful,C,no,neutral,managing,no
+SR0125,1,My savings goal is going really well,G,no,positive,doing well,no
+SR0125,2,traffic going to the branch was terrible,OTHER,no,negative,,no
+SR0125,3,i saved more than planned this month,G,no,positive,doing well,no
+SR0125,4,Knowing we have savings makes me feel secure,R,yes,positive,doing well,no
+SR0125,5,i have a clear plan and it gives me peace,C,no,positive,doing well,no
+SR0126,1,the fund for a small business is almost ready,G,no,positive,doing well,no
+SR0126,2,my plan is moving faster now,G,no,positive,doing well,no
+SR0126,3,the store has its own emergency cash,R,no,positive,doing well,no
+SR0126,4,we have both savings and people who can help,R,no,positive,doing well,no
+SR0126,5,there is even a little left after expenses,D,no,positive,doing well,no
+SR0126,6,ok bye,OTHER,no,neutral,,no
+SR0127,1,"hi, sorry for the late reply",OTHER,no,neutral,,no
+SR0127,2,the store has its own emergency cash,R,no,positive,doing well,no
+SR0127,3,household expenses are not giving me a headache,D,no,positive,doing well,no
+SR0127,4,we are nearly there,G,no,positive,doing well,no
+SR0128,1,We still get by ok with food and bills,D,no,positive,managing,no
+SR0128,2,I was able to buy the groceries without much problem,D,no,positive,managing,no
+SR0128,3,We can cover the basics but i count every peso,D,no,neutral,managing,no
+SR0128,4,i kept a reserve separate from the store capital,R,no,positive,doing well,no
+SR0128,5,i cant open the link from the other day,OTHER,no,negative,,yes
+SR0129,1,im calm bec the household budget is never short now,C,yes,positive,doing well,no
+SR0129,2,i am on top of our expenses and plans,C,no,positive,doing well,no
+SR0129,3,money is enough and i dont have to delay anything,D,no,positive,doing well,no
+SR0129,4,the store pays for our food and utilities as usual,D,no,neutral,doing well,no
+SR0129,5,"savings, a little something",R,no,neutral,doing well,yes
+SR0130,1,the boat repair fund grows slowly bec catch is up and down,G,no,negative,managing,no
+SR0130,2,saving for new nets little by little,G,no,neutral,managing,no
+SR0130,3,I took some from the goal fund so it went down,G,no,negative,managing,no
+SR0131,1,happy with where we are financially,C,no,positive,doing well,no
+SR0131,2,no money stress since food and utilities are easy,C,yes,positive,doing well,no
+SR0131,3,my job makes me feel stable and positive,C,no,positive,doing well,no
+SR0132,1,hope you are all doing well,OTHER,no,positive,,no
+SR0132,2,even if sales slow down i have mony to lean on,R,no,positive,doing well,no
+SR0132,3,our emergency fund gives me peace of mind,R,yes,positive,doing well,no
+SR0133,1,Nothing much to say about the bills,D,no,neutral,struggling,yes
+SR0133,2,"i feel ok some days, worried on others",C,no,neutral,managing,no
+SR0133,3,i believe it will slowly improve,C,no,positive,managing,no
+SR0133,4,I feel average about where we are,C,no,neutral,managing,no
+SR0134,1,happy with how much we saved for our plan,G,no,positive,doing well,no
+SR0134,2,"its nothing, realy",C,no,neutral,struggling,yes
+SR0134,3,So close to buying the motorbike,G,no,positive,doing well,no
+SR0134,4,we are nearly ready to buy the water pump for the field,G,no,positive,doing well,no
+SR0134,5,good harvest money so we are comfortable with expenses,D,no,positive,doing well,no
+SR0135,1,"repairs are no issue, we have mony kept for that",R,no,positive,doing well,no
+SR0135,2,the savings keep growing little by little,R,no,positive,doing well,no
+SR0135,3,we save for the goal only after the bills are paid,G,yes,neutral,managing,no
+SR0135,4,thank u for checking on us,OTHER,no,positive,,no
+SR0136,1,my net and engine fund is ready if something breaks,R,no,positive,doing well,no
+SR0136,2,I can make decisions about money without fear,C,no,positive,doing well,no
+SR0136,3,I know how to manage through the fishing seasons now,C,no,positive,doing well,no
+SR0136,4,life is calmer now that i understand our budget,C,no,positive,doing well,no
+SR0136,5,"food and rent are covered, barely any left",D,no,neutral,managing,no
+SR0137,1,the guard at the branch is always friendly,OTHER,no,positive,,no
+SR0137,2,we are ahead of our target,G,no,positive,doing well,no
+SR0137,3,i am confident bec we are ready for surprises,R,yes,positive,doing well,no
+SR0137,4,its harder to budget now than last year,D,no,negative,managing,no
+SR0137,5,i believe we will keep improving,C,no,positive,doing well,no
+SR0137,6,confident that my market business will keep growing,C,no,positive,doing well,no
+SR0138,1,saving small amounts weekly,G,no,neutral,managing,no
+SR0138,2,The house plan moves slowly bec expenses come first,G,yes,negative,managing,no
+SR0138,3,i treat the savings as our backup only,R,no,neutral,doing well,no
+SR0138,4,i think we are moving in the right direction,C,no,positive,managing,no
+SR0138,5,"some things are under control, some are not",C,no,neutral,managing,no
+SR0139,1,we are prepared for emergencies,R,no,positive,doing well,no
+SR0139,2,We can absorb a bad stretch,R,no,positive,doing well,no
+SR0139,3,we have both savings and people who can help,R,no,positive,doing well,no
+SR0139,4,the goal got delayed by other expenses,G,no,negative,managing,no
+SR0139,5,appreciate the concern,OTHER,no,positive,,no
+SR0140,1,My salary allowed me to build a healthy emergency fund,R,no,positive,doing well,no
+SR0140,2,My reserve is bigger than last year,R,no,positive,doing well,no
+SR0140,3,so so,C,no,neutral,doing well,yes
+SR0140,4,we are on the right track and i know it,C,no,positive,doing well,no
+SR0140,5,"sleeping well, no money worries",C,no,positive,doing well,no
+SR0141,1,good day to everyone at the branch,OTHER,no,positive,,no
+SR0141,2,the goal is on track even with other expenses,G,no,positive,doing well,no
+SR0141,3,my salary lets me stick to the savings plan,G,no,positive,doing well,no
+SR0141,4,Something for the future,G,no,neutral,doing well,yes
+SR0141,5,i stay careful even though i feel fine,C,no,neutral,doing well,no
+SR0142,1,the boat repair fund grows slowly bec catch is up and down,G,no,negative,managing,no
+SR0142,2,some mornings i come home with almost no fish to sell or eat,D,no,negative,struggling,no
+SR0142,3,fishing money just isnt enough for our food these days,D,no,negative,struggling,no
+SR0142,4,I trust our budgeting now,C,no,positive,doing well,no
+SR0142,5,i have faith in our situation,C,no,positive,doing well,no
+SR0142,6,very hopeful for next year,C,no,positive,doing well,no
+SR0143,1,I feel i have no control over our money,C,no,negative,struggling,no
+SR0143,2,part of every income goes straight to the reserve,R,no,neutral,doing well,no
+SR0143,3,we ran out of rice money again and im losing hope,D,yes,negative,struggling,no
+SR0143,4,I feel hopeless watching the few buyers at the market,C,no,negative,struggling,no
+SR0143,5,unexpected costs are manageable for us,R,no,positive,doing well,no
+SR0143,6,that is my update for now,OTHER,no,neutral,,no
+SR0144,1,ok here is my answer,OTHER,no,neutral,,no
+SR0144,2,i know exactly how to stretch my salary and i feel good,C,no,positive,doing well,no
+SR0144,3,our safety net is strong enough now,R,no,positive,doing well,no
+SR0144,4,salary came on time so the bills got paid,D,no,positive,managing,no
+SR0144,5,we buy in small amounts to control spending,D,no,neutral,managing,no
+SR0144,6,medicines added to our expenses but food is still covered,D,no,neutral,managing,no
+SR0144,7,almost there i think,G,no,positive,struggling,yes
+SR0145,1,we have a reserve and the motorbke money is almost complete,R,yes,positive,doing well,no
+SR0145,2,im fairly ok with my farm job but unsure long term,C,no,neutral,managing,no
+SR0145,3,Money talk still makes me tense,C,no,negative,managing,no
+SR0145,4,Saved regularly from packing work and the goal is close,G,no,positive,doing well,no
+SR0145,5,more than half saved already,G,no,positive,doing well,no
+SR0146,1,Good afternoon,OTHER,no,neutral,,no
+SR0146,2,i have savings for weeks when the farm has no work,R,no,positive,doing well,no
+SR0146,3,prepaid load and fare add up fast,D,no,negative,managing,no
+SR0146,4,my mind is at peace about money,C,no,positive,doing well,no
+SR0146,5,Nearly enough for the new appliance,G,no,positive,doing well,no
+SR0147,1,we have a reserve for the months when fish are scarce,R,no,positive,doing well,no
+SR0147,2,Anyway what is this survey for,OTHER,no,neutral,,yes
+SR0147,3,no anxiety abt bills or plans,C,no,positive,doing well,no
+SR0147,4,the fund is growing but very small steps,G,no,neutral,managing,no
+SR0147,5,had to skip saving for my plan this month,G,no,negative,managing,no
+SR0148,1,"catch money covers our food, not much more",D,no,neutral,managing,no
+SR0148,2,prepaid load and fare add up fast,D,no,negative,managing,no
+SR0148,3,thanks for asking,OTHER,no,positive,,no
+SR0149,1,saved part of the stall profit for my goal,G,no,positive,managing,no
+SR0149,2,I think i lost my membership id,OTHER,no,neutral,,yes
+SR0149,3,The savings are kept in the coop for emergencies,R,no,neutral,doing well,no
+SR0149,4,my stall makes me feel secure about the future,C,no,positive,doing well,no
+SR0150,1,i kept part of daily market sales and its adding up nicely,G,no,positive,doing well,no
+SR0150,2,the emergency money stays untouched unless really needed,R,no,neutral,doing well,no
+SR0150,3,i am confident bec we are ready for surprises,R,yes,positive,doing well,no
+SR0150,4,we keep a separate fund for sudden things and its healthy,R,no,positive,doing well,no
+SR0150,5,i separate the stall money from the house money every night,D,no,neutral,doing well,no
+SR0151,1,the target is within reach,G,no,positive,doing well,no
+SR0151,2,as long as the plantation keeps me i can mange,C,no,positive,managing,no
+SR0151,3,My reserve is bigger than last year,R,no,positive,doing well,no
+SR0151,4,I always keep a reserve and it paid off,R,no,positive,doing well,no
+SR0152,1,we bought the first few materials for the repair,G,no,positive,managing,no
+SR0152,2,"I want to start a small side business, still collecting money",G,no,neutral,managing,no
+SR0152,3,many thanks,OTHER,no,positive,,no
+SR0153,1,so so feeling about our finances,C,no,neutral,managing,no
+SR0153,2,Farming is a gamble so i stay careful,C,no,neutral,managing,no
+SR0153,3,saved enough that small problems are easy to pay,R,no,positive,doing well,no
+SR0153,4,our safety net is strong enough now,R,no,positive,doing well,no
+SR0153,5,i have saved enough for when work gets slow,R,no,positive,doing well,no
+SR0154,1,"No point worrying, its normal",C,no,neutral,struggling,yes
+SR0154,2,i have a few months of salary kept just in case,R,no,positive,doing well,no
+SR0154,3,my salary covers everything with some left over,D,no,positive,doing well,no
+SR0154,4,we can pay everything and still grow our emergency money,D,yes,positive,doing well,no
+SR0155,1,sorry i just saw this,OTHER,no,neutral,,no
+SR0155,2,daily costs are easy so more goes to the house fund,G,yes,positive,doing well,no
+SR0155,3,we put a fixed amount aside for surprises,R,no,neutral,doing well,no
+SR0155,4,the stall is selling well so our bills are no problem,D,no,positive,doing well,no
+SR0155,5,we keep the same monthly budget and it holds,D,no,neutral,doing well,no
+SR0156,1,if something happens i dont know what i will do,R,no,negative,struggling,no
+SR0156,2,One broken thing and the whole month falls apart,R,no,negative,struggling,no
+SR0156,3,We have no way to cover a surprise bill,R,no,negative,struggling,no
+SR0156,4,the fund for a new net and engine is coming along great,G,no,positive,doing well,no
+SR0156,5,i have most of the money for a better boat now,G,no,positive,doing well,no
+SR0157,1,even if sales slow down i have mony to lean on,R,no,positive,doing well,no
+SR0157,2,i treat the savings as our backup only,R,no,neutral,doing well,no
+SR0157,3,The water bill surprised me a little,D,no,negative,managing,no
+SR0157,4,i keep using the expansion money to restock,G,no,negative,managing,no
+SR0157,5,only a litle progress lately,G,no,negative,managing,no
+SR0158,1,Able to save for our plan and still pay everything,G,no,positive,doing well,no
+SR0158,2,"small emergencies are ok, big ones no",R,no,neutral,managing,no
+SR0158,3,harvest money moved our goal forward a lot,G,no,positive,doing well,no
+SR0158,4,thank you coop,OTHER,no,positive,,no
+SR0159,1,my farm pay was enough for food and all the bills,D,no,positive,doing well,no
+SR0159,2,im fairly ok with my farm job but unsure long term,C,no,neutral,managing,no
+SR0159,3,daily expenses are well covered,D,no,positive,doing well,no
+SR0159,4,the plantation salary handles our daily needs fine,D,no,positive,doing well,no
+SR0159,5,See you at the branch,OTHER,no,neutral,,no
+SR0160,1,"rice, bills, transport, all ok",D,no,positive,doing well,no
+SR0160,2,"No trouble wit expenses, the salary is enough",D,no,positive,doing well,no
+SR0160,3,if payday gets delayed we can still cope from savings,R,no,positive,doing well,no
+SR0160,4,i havent had to touch the savings in a while,R,no,positive,doing well,no
+SR0160,5,i save from every salary and the target is close,G,no,positive,doing well,no
+SR0160,6,i just keep doing what works,C,no,neutral,doing well,no
+SR0160,7,"a regular salary and a clear budget, i feel at ease",C,no,positive,doing well,no
+SR0160,8,pls send the schedule of the next meeting,OTHER,no,neutral,,no
+SR0161,1,I review our money every week to stay on top,C,no,neutral,doing well,no
+SR0161,2,"my outlook is about the same, steady",C,no,neutral,doing well,no
+SR0161,3,no fear of emergencies now that we have a cushion,R,yes,positive,doing well,no
+SR0161,4,the emergency money stays untouched unless really needed,R,no,neutral,doing well,no
+SR0161,5,i cut some small things so the bills get paid,D,no,neutral,managing,no
+SR0162,1,money does not scare me like before,C,no,positive,doing well,no
+SR0162,2,i dont worry much about finances these days,C,no,positive,doing well,no
+SR0162,3,"saving for the house repair, slowly",G,no,neutral,managing,no
+SR0163,1,i love how sure i feel now about running the stall mony,C,no,positive,doing well,no
+SR0163,2,confident that my market business will keep growing,C,no,positive,doing well,no
+SR0163,3,My goal money keeps going up,G,no,positive,doing well,no
+SR0163,4,"slow market weeks are fine, i have savings to cover them",R,no,positive,doing well,no
+SR0163,5,We manage the daily expenses if we are careful,D,no,neutral,managing,no
+SR0164,1,no fear of emergencies now that we have a cushion,R,yes,positive,doing well,no
+SR0164,2,there is a good cushion in our account,R,no,positive,doing well,no
+SR0164,3,many thanks,OTHER,no,positive,,no
+SR0165,1,there is help from my children if it comes to that,R,no,neutral,managing,no
+SR0165,2,The changing weather makes me unsure about income,C,no,negative,managing,no
+SR0165,3,rice alone takes almost everything i have,D,no,negative,struggling,no
+SR0165,4,Now starting a new goal after finishing the first,G,no,positive,doing well,no
+SR0166,1,the debt is on my mind all the time and i feel trapped,C,no,negative,struggling,no
+SR0166,2,the sea is unpredictable and it scares me more now,C,no,negative,struggling,no
+SR0166,3,my motorbike fund was spent on rice and electric,G,yes,negative,struggling,no
+SR0166,4,the dream of having a motorbike feels far now,G,no,negative,struggling,no
+SR0166,5,we are too thin to take another hit,R,no,negative,struggling,no
+SR0166,6,we pay the most urgent things first,D,no,neutral,struggling,no
+SR0167,1,"Life is good, cant complain",C,no,positive,struggling,yes
+SR0167,2,transport cost went up and i feel it,D,no,negative,managing,no
+SR0167,3,we had to be careful with groceries this month,D,no,neutral,managing,no
+SR0167,4,the electric bill was higher and it squeezed us a bit,D,no,negative,managing,no
+SR0167,5,thats it from me,OTHER,no,neutral,,no
+SR0168,1,we are prepared for emergencies,R,no,positive,doing well,no
+SR0168,2,used some savings for a repair but still have plenty left,R,no,neutral,doing well,no
+SR0168,3,I add to my goal fund every mnth without missing,G,no,positive,doing well,no
+SR0168,4,i feel our family is in a good place,C,no,positive,doing well,no
+SR0168,5,I can make decisions about money without fear,C,no,positive,doing well,no
+SR0169,1,i check the goal savings every month,G,no,neutral,doing well,no
+SR0169,2,I can handle the usual costs just fine,D,no,positive,doing well,no
+SR0169,3,we are on the right track and i know it,C,no,positive,doing well,no
+SR0169,4,things are looking up for us,C,no,positive,doing well,no
+SR0169,5,"A rainy day fund is there, thankfully",R,no,positive,doing well,no
+SR0170,1,my phone battery is almost dead,OTHER,no,negative,,no
+SR0170,2,my plan is moving faster now,G,no,positive,doing well,no
+SR0170,3,stil adding to the fund for our lot,G,no,neutral,doing well,no
+SR0170,4,"repairs are no issue, we have mony kept for that",R,no,positive,doing well,no
+SR0171,1,our expenses are easy to meet these days,D,no,positive,doing well,no
+SR0171,2,Things at home are covered,D,no,positive,doing well,no
+SR0171,3,we spend mostly on food and utilities,D,no,neutral,doing well,no
+SR0171,4,a storm would hurt but we have reserves for it,R,no,positive,doing well,no
+SR0171,5,put aside from harvest money so we are ready for a bad season,R,no,positive,doing well,no
+SR0172,1,"rice, bills, transport, all ok",D,no,positive,doing well,no
+SR0172,2,"rent is paid ahead, thank God",D,no,positive,doing well,no
+SR0172,3,Nothing saved toward my plan this year,G,no,negative,struggling,no
+SR0172,4,our plans have been frozen for a long while,G,no,negative,struggling,no
+SR0172,5,a little more hopeful than before,C,no,positive,managing,no
+SR0173,1,the appliance fund is almost full thanks to steady pay,G,no,positive,doing well,no
+SR0173,2,my salary lets me stick to the savings plan,G,no,positive,doing well,no
+SR0173,3,i save from every salary and the target is close,G,no,positive,doing well,no
+SR0173,4,i can manage our expenses comfortably,D,no,positive,doing well,no
+SR0174,1,If i cant sell for a week we still have mony kept,R,no,positive,doing well,no
+SR0174,2,The stall earnings let me build a good reserve,R,no,positive,doing well,no
+SR0174,3,my stall makes me feel secure about the future,C,no,positive,doing well,no
+SR0174,4,i love how sure i feel now about running the stall mony,C,no,positive,doing well,no
+SR0175,1,The water bill surprised me a little,D,no,negative,managing,no
+SR0175,2,If i cant sell for a week we still have mony kept,R,no,positive,doing well,no
+SR0175,3,i keep extra capital aside in case goods dont sell,R,no,positive,doing well,no
+SR0175,4,The savings are kept in the coop for emergencies,R,no,neutral,doing well,no
+SR0175,5,im confident about the future,C,no,positive,doing well,no
+SR0176,1,the next goal is fixing the kitchen,G,no,neutral,doing well,no
+SR0176,2,i expect to finish before the deadline i set,G,no,positive,doing well,no
+SR0176,3,I can pay our bills from the store profit easily,D,no,positive,doing well,no
+SR0176,4,i was able to add to the emergency money this month,R,no,positive,doing well,no
+SR0176,5,family is also there if ever we need help,R,no,positive,doing well,no
+SR0177,1,hi maam,OTHER,no,neutral,,no
+SR0177,2,"some months i add, some months i skip",G,no,neutral,managing,no
+SR0177,3,"A rainy day fund is there, thankfully",R,no,positive,doing well,no
+SR0177,4,Was able to set aside 500 pesos for my goal,G,no,positive,managing,no
+SR0177,5,my emergency fund is in good shape,R,no,positive,doing well,no
+SR0178,1,confidnt we can reach what we want,C,no,positive,doing well,no
+SR0178,2,even a bad month would not be a big problem,R,no,positive,doing well,no
+SR0178,3,the house fund grew from my steady days at the plantation,G,no,positive,doing well,no
+SR0178,4,The house fund is bigger than expected,G,no,positive,doing well,no
+SR0178,5,my farm pay let me save most of what i need for the motorbike,G,no,positive,doing well,no
+SR0178,6,some bills i pay in two parts,D,no,neutral,managing,no
+SR0179,1,Busy day but i will answer,OTHER,no,neutral,,no
+SR0179,2,we used up everything we had saved,R,no,negative,struggling,no
+SR0179,3,nobody around us has money to lend a hand,R,no,negative,struggling,no
+SR0179,4,i can soon add a new shelf of goods as planned,G,no,positive,doing well,no
+SR0179,5,I owe the rent for two months already,D,no,negative,struggling,no
+SR0179,6,grateful and hopeful,C,no,positive,doing well,no
+SR0179,7,Sales are steady and i feel secure abt it,C,no,positive,doing well,no
+SR0180,1,used some savings for a repair but still have plenty left,R,no,neutral,doing well,no
+SR0180,2,"a surprise expense came, it was annoying but we had it covered",R,no,neutral,doing well,no
+SR0180,3,the next goal is fixing the kitchen,G,no,neutral,doing well,no
+SR0180,4,i can see we will finish it this year,G,no,positive,doing well,no
+SR0180,5,there is still plenty in reserve,R,no,positive,doing well,no
+SR0181,1,the deposit for what we want is ready,G,no,positive,doing well,no
+SR0181,2,i kept part of daily market sales and its adding up nicely,G,no,positive,doing well,no
+SR0181,3,Proud of how the goal savings grew,G,no,positive,doing well,no
+SR0181,4,I enjoy that im no longer anxious at month end,C,no,positive,doing well,no
+SR0181,5,The futre looks bright for the family,C,no,positive,doing well,no
+SR0182,1,"good days at sea lately, no problem with rice money",D,no,positive,doing well,no
+SR0182,2,we even had a small treat for the family last week,D,no,positive,doing well,no
+SR0182,3,saved a bit from good catch days for when the sea is rough,R,no,positive,managing,no
+SR0182,4,i keep some cash for bad fishing days but not a lot,R,no,neutral,managing,no
+SR0183,1,saving has been consistent all these months,G,no,positive,doing well,no
+SR0183,2,All the needs are met,D,no,positive,doing well,no
+SR0183,3,family is also there if ever we need help,R,no,positive,doing well,no
+SR0183,4,we are doing ok and i feel good about it,C,no,positive,doing well,no
+SR0183,5,the new office chairs at the branch are nice,OTHER,no,positive,,no
+SR0184,1,I moved some of my salary into the goal fund,G,no,positive,managing,no
+SR0184,2,we are saving for a family gathering next year,G,no,neutral,managing,no
+SR0184,3,tnx a lot,OTHER,no,positive,,no
+SR0185,1,i am learning to handle money better,C,no,neutral,managing,no
+SR0185,2,how is everyone there,OTHER,no,neutral,,yes
+SR0185,3,we eat well and still pay the bills,D,no,positive,doing well,no
+SR0185,4,there is still plenty in reserve,R,no,positive,doing well,no
+SR0185,5,I can pull out cash from savngs anytime something urgent comes,R,no,positive,doing well,no
+SR0186,1,my income is enuf for the household,D,no,positive,doing well,no
+SR0186,2,money for the day is always there,D,no,positive,doing well,no
+SR0186,3,i keep saving the same amount for my plan,G,no,neutral,doing well,no
+SR0186,4,we have a reserve and the motorbke money is almost complete,R,yes,positive,doing well,no

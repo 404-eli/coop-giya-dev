@@ -1,0 +1,226 @@
+member_id,full_name,sex,occupation,barangay,branch,join_date,latitude,longitude
+M001,Evelyn Alcantara,F,market vendor,Tibungco,Mintal Branch 1,2023-12-14,7.191619,125.654941
+M002,Alberto Tabada,M,banana farmworker,Katipunan,Mintal Branch 1,2021-09-24,7.113583,125.493962
+M003,Rowena Dalogdog,F,fisherfolk,Tibungco,Mintal Branch 1,2019-06-08,7.196889,125.640384
+M004,Rolando Echavez,M,salaried employee,Waan,Mintal Branch 1,2021-07-17,7.128131,125.573406
+M005,Efren Ocampo,M,banana farmworker,Salvacion,Mintal Branch 1,2012-04-02,7.069006,125.507246
+M006,Virgilio Bendijo,M,banana farmworker,Katipunan,Mintal Branch 1,2015-05-23,7.104935,125.492628
+M007,Arnel Lapinig,M,banana farmworker,Waan,Mintal Branch 1,2022-09-20,7.131598,125.573931
+M008,Reynaldo Panganiban,M,rice or corn farmer,Mandug,Mintal Branch 1,2020-02-20,7.171614,125.5842
+M009,Ernesto Orbeta,M,rice or corn farmer,Waan,Mintal Branch 1,2019-05-06,7.131386,125.574517
+M010,Wilson Villanueva,M,rice or corn farmer,Mandug,Mintal Branch 1,2023-08-16,7.170979,125.573919
+M011,Rosa Ocampo,F,market vendor,Bangkas Heights,Mintal Branch 1,2012-11-20,7.054738,125.488503
+M012,Grace Yap,F,market vendor,Katipunan,Mintal Branch 1,2021-11-14,7.096569,125.490406
+M013,Cristina Quijano,F,market vendor,Katipunan,Mintal Branch 1,2016-05-08,7.112104,125.491708
+M014,Reynaldo Rebollos,M,rice or corn farmer,Mandug,Mintal Branch 1,2016-04-17,7.161715,125.568613
+M015,Juan Cabahug,M,banana farmworker,Mandug,Mintal Branch 1,2013-08-28,7.163885,125.575113
+M016,Renato Cabahug,M,rice or corn farmer,Waan,Mintal Branch 1,2021-12-16,7.121202,125.577397
+M017,Vilma Cagas,F,rice or corn farmer,Katipunan,Mintal Branch 1,2019-05-02,7.109594,125.494675
+M018,Analyn Gabutan,F,market vendor,Tibungco,Mintal Branch 1,2012-01-08,7.184198,125.652565
+M019,Ariel Mendoza,M,market vendor,Mandug,Mintal Branch 1,2017-04-03,7.169101,125.567219
+M020,Rosa Dumalagan,F,sari-sari store owner,Cabantian,Mintal Branch 1,2016-12-06,7.128133,125.609839
+M021,Daisy Abellana,F,salaried employee,Salvacion,Mintal Branch 1,2014-07-20,7.085193,125.508702
+M022,Perla Tabada,F,fisherfolk,Tibungco,Mintal Branch 1,2014-10-13,7.182684,125.643888
+M023,Danilo Ceniza,M,banana farmworker,Katipunan,Mintal Branch 1,2018-07-28,7.106881,125.484145
+M024,Analyn Uy,F,sari-sari store owner,Bangkas Heights,Mintal Branch 1,2015-02-26,7.047904,125.482429
+M025,Arnel Espinosa,M,fisherfolk,Tibungco,Mintal Branch 1,2021-09-29,7.190596,125.64224
+M026,Joey Lumapas,M,banana farmworker,Waan,Mintal Branch 1,2012-05-14,7.135395,125.569003
+M027,Ariel Relampagos,M,market vendor,Bangkas Heights,Mintal Branch 1,2017-12-19,7.049218,125.499881
+M028,Jerry Pacquiao,M,rice or corn farmer,Mandug,Mintal Branch 1,2013-09-08,7.169889,125.567632
+M029,Liza Santos,F,salaried employee,Waan,Mintal Branch 1,2018-12-09,7.120591,125.577395
+M030,Rodel Tumulak,M,fisherfolk,Salvacion,Mintal Branch 1,2013-08-20,7.075897,125.511043
+M031,Editha Solano,F,market vendor,Bangkas Heights,Mintal Branch 1,2015-07-29,7.053131,125.48783
+M032,Juan Bacalso,M,banana farmworker,Mandug,Mintal Branch 1,2019-06-11,7.167565,125.578796
+M033,Joey Pelayo,M,banana farmworker,Bangkas Heights,Mintal Branch 1,2013-07-17,7.059761,125.491786
+M034,Juvy Lumapas,F,sari-sari store owner,Katipunan,Mintal Branch 1,2020-05-01,7.106044,125.49105
+M035,Daisy Enriquez,F,sari-sari store owner,Salvacion,Mintal Branch 1,2013-11-29,7.084325,125.524264
+M036,Juvy Alcantara,F,market vendor,Mandug,Mintal Branch 1,2013-01-17,7.156636,125.583685
+M037,Rhea Pelayo,F,sari-sari store owner,Bangkas Heights,Mintal Branch 1,2012-03-03,7.049368,125.489718
+M038,Renato Garcia,M,banana farmworker,Katipunan,Mintal Branch 1,2014-01-20,7.115429,125.481394
+M039,Efren Lapinig,M,banana farmworker,Waan,Mintal Branch 1,2016-12-07,7.119265,125.583394
+M040,Virgilio Sabanal,M,sari-sari store owner,Katipunan,Mintal Branch 1,2023-06-01,7.106408,125.499385
+M041,Lilibeth Lapinig,F,sari-sari store owner,Waan,Mintal Branch 1,2023-12-04,7.131636,125.583313
+M042,Allan Garcia,M,fisherfolk,Tibungco,Mintal Branch 1,2023-03-14,7.187308,125.649783
+M043,Arnel Santos,M,rice or corn farmer,Waan,Mintal Branch 1,2015-11-12,7.13462,125.582117
+M044,Evelyn Sarmiento,F,market vendor,Katipunan,Mintal Branch 1,2023-09-16,7.099312,125.492514
+M045,Melvin Magbanua,M,fisherfolk,Tibungco,Mintal Branch 1,2016-04-11,7.192404,125.655903
+M046,Ramil Tabada,M,salaried employee,Tibungco,Mintal Branch 1,2020-04-18,7.188212,125.646111
+M047,Rommel Nacua,M,fisherfolk,Salvacion,Mintal Branch 1,2020-01-31,7.079196,125.513722
+M048,Arnel Macaraeg,M,banana farmworker,Waan,Mintal Branch 1,2017-10-23,7.134091,125.581191
+M049,Melvin Quijano,M,salaried employee,Cabantian,Mintal Branch 1,2013-05-14,7.127062,125.610323
+M050,Divina Espinosa,F,market vendor,Waan,Mintal Branch 1,2021-11-01,7.12565,125.577068
+M051,Jenny Relampagos,F,salaried employee,Katipunan,Mintal Branch 1,2016-03-30,7.112923,125.493047
+M052,Lorna Ibarra,F,banana farmworker,Mandug,Mintal Branch 1,2017-11-17,7.167213,125.579807
+M053,Charito Lumapas,F,sari-sari store owner,Waan,Mintal Branch 1,2023-03-28,7.121529,125.579749
+M054,Charito Dela,F,market vendor,Bangkas Heights,Mintal Branch 1,2020-08-19,7.066302,125.492239
+M055,Wilson Sabanal,M,salaried employee,Cabantian,Mintal Branch 1,2013-08-12,7.136557,125.606619
+M056,Arnel Zamora,M,rice or corn farmer,Mandug,Mintal Branch 1,2020-03-29,7.166535,125.571674
+M057,Ronnie Relampagos,M,fisherfolk,Salvacion,Mintal Branch 1,2022-04-06,7.068781,125.511759
+M058,Cristina Espinosa,F,market vendor,Katipunan,Mintal Branch 1,2017-12-22,7.103002,125.480651
+M059,Ronnie Nacua,M,fisherfolk,Salvacion,Mintal Branch 1,2020-07-02,7.075315,125.507747
+M060,Divina Magbanua,F,fisherfolk,Tibungco,Mintal Branch 1,2019-12-22,7.186184,125.651429
+M061,Arnel Enriquez,M,salaried employee,Bangkas Heights,Mintal Branch 1,2012-08-23,7.052753,125.485472
+M062,Lorna Villanueva,F,market vendor,Katipunan,Mintal Branch 1,2018-11-05,7.103537,125.484189
+M063,Reynaldo Tumulak,M,salaried employee,Tibungco,Mintal Branch 1,2015-04-20,7.193324,125.64946
+M064,Reynaldo Abellana,M,market vendor,Waan,Mintal Branch 1,2020-07-22,7.120936,125.572797
+M065,Juvy Monteza,F,market vendor,Cabantian,Mintal Branch 1,2021-06-24,7.131408,125.613283
+M066,Jomar Yap,M,fisherfolk,Salvacion,Mintal Branch 1,2020-06-01,7.08032,125.525929
+M067,Glenda Santos,F,salaried employee,Salvacion,Mintal Branch 1,2023-01-08,7.084001,125.512297
+M068,Rolando Alcantara,M,banana farmworker,Mandug,Mintal Branch 1,2017-05-14,7.164656,125.568566
+M069,Mario Mendoza,M,rice or corn farmer,Mandug,Mintal Branch 1,2015-09-29,7.164748,125.572836
+M070,Jose Dalogdog,M,rice or corn farmer,Waan,Mintal Branch 1,2016-04-11,7.12347,125.583657
+M071,Joey Rebollos,M,salaried employee,Katipunan,Mintal Branch 1,2017-03-14,7.110227,125.499504
+M072,Boyet Echavez,M,rice or corn farmer,Waan,Mintal Branch 1,2012-03-31,7.129094,125.56893
+M073,Jocelyn Mendoza,F,banana farmworker,Tibungco,Mintal Branch 1,2013-01-27,7.182108,125.652835
+M074,Maricel Salazar,F,salaried employee,Salvacion,Mintal Branch 1,2012-06-14,7.071113,125.513219
+M075,Precy Ramos,F,sari-sari store owner,Waan,Mintal Branch 1,2014-11-18,7.12273,125.580677
+M076,Grace Monteza,F,market vendor,Cabantian,Mintal Branch 1,2023-05-01,7.137816,125.603857
+M077,Norma Sumalinog,F,salaried employee,Cabantian,Mintal Branch 1,2017-08-17,7.129773,125.617957
+M078,Rowena Bacalso,F,banana farmworker,Mandug,Mintal Branch 1,2016-02-28,7.160899,125.579901
+M079,Jose Dumalagan,M,banana farmworker,Mandug,Mintal Branch 1,2013-12-16,7.159761,125.579393
+M080,Marilou Bantayan,F,fisherfolk,Tibungco,Mintal Branch 1,2023-07-30,7.191462,125.652596
+M081,Jose Quijano,M,fisherfolk,Tibungco,Mintal Branch 1,2017-03-23,7.188186,125.638687
+M082,Joel Mendoza,M,fisherfolk,Tibungco,Mintal Branch 1,2023-11-13,7.190621,125.652386
+M083,Ramil Rebollos,M,fisherfolk,Waan,Mintal Branch 1,2023-09-13,7.121221,125.573618
+M084,Dennis Panganiban,M,rice or corn farmer,Waan,Mintal Branch 1,2022-09-05,7.129435,125.573512
+M085,Arlene Espinosa,F,market vendor,Bangkas Heights,Mintal Branch 1,2013-05-25,7.067188,125.494033
+M086,Jerry Cagas,M,salaried employee,Tibungco,Mintal Branch 1,2014-06-05,7.199827,125.65216
+M087,Maria Rebollos,F,sari-sari store owner,Cabantian,Mintal Branch 1,2012-04-20,7.12924,125.610114
+M088,Cristina Sarmiento,F,sari-sari store owner,Bangkas Heights,Mintal Branch 1,2012-02-23,7.054416,125.484011
+M089,Reynaldo Flores,M,market vendor,Cabantian,Mintal Branch 1,2019-09-02,7.14292,125.615157
+M090,Ariel Panganiban,M,banana farmworker,Katipunan,Mintal Branch 1,2013-07-28,7.097408,125.497391
+M091,Nenita Dumalagan,F,sari-sari store owner,Mandug,Mintal Branch 1,2019-06-03,7.162636,125.574715
+M092,Mylene Garcia,F,salaried employee,Tibungco,Mintal Branch 1,2020-09-24,7.196752,125.64717
+M093,Efren Villanueva,M,rice or corn farmer,Mandug,Mintal Branch 1,2020-05-21,7.163954,125.567727
+M094,Liza Flores,F,market vendor,Mandug,Mintal Branch 1,2020-08-26,7.156344,125.570866
+M095,Dennis Cagas,M,rice or corn farmer,Waan,Mintal Branch 1,2013-08-05,7.130395,125.566203
+M096,Liza Monteza,F,salaried employee,Tibungco,Mintal Branch 1,2018-12-03,7.188288,125.652741
+M097,Jocelyn Sabanal,F,market vendor,Cabantian,Mintal Branch 1,2015-07-15,7.141554,125.616132
+M098,Reynaldo Sarmiento,M,market vendor,Tibungco,Mintal Branch 1,2023-10-25,7.187862,125.645094
+M099,Juan Pelayo,M,fisherfolk,Tibungco,Mintal Branch 1,2017-07-05,7.190751,125.658162
+M100,Boyet Cagas,M,market vendor,Bangkas Heights,Mintal Branch 1,2022-02-06,7.065817,125.495832
+M101,Nenita Cabahug,F,market vendor,Katipunan,Mintal Branch 1,2023-11-21,7.104234,125.49954
+M102,Rodel Canillo,M,sari-sari store owner,Cabantian,Mintal Branch 1,2016-08-08,7.140822,125.603764
+M103,Analyn Dumalagan,F,banana farmworker,Cabantian,Mintal Branch 1,2023-08-13,7.124551,125.609058
+M104,Arnel Sarmiento,M,salaried employee,Bangkas Heights,Mintal Branch 1,2013-01-03,7.064985,125.497049
+M105,Dennis Monteza,M,rice or corn farmer,Waan,Mintal Branch 1,2021-03-31,7.124249,125.568448
+M106,Charito Alcantara,F,rice or corn farmer,Waan,Mintal Branch 1,2023-06-25,7.121826,125.582609
+M107,Efren Flores,M,banana farmworker,Mandug,Mintal Branch 1,2013-04-13,7.168996,125.569427
+M108,Josefina Flores,F,market vendor,Mandug,Mintal Branch 1,2020-02-12,7.155262,125.578341
+M109,Cristina Dumalagan,F,rice or corn farmer,Waan,Mintal Branch 1,2019-07-17,7.12848,125.581503
+M110,Maria Relampagos,F,sari-sari store owner,Katipunan,Mintal Branch 1,2018-01-11,7.096281,125.492493
+M111,Maria Monteza,F,banana farmworker,Katipunan,Mintal Branch 1,2019-09-05,7.11404,125.489273
+M112,Vilma Bacalso,F,sari-sari store owner,Waan,Mintal Branch 1,2021-10-11,7.121872,125.578798
+M113,Mario Espinosa,M,salaried employee,Tibungco,Mintal Branch 1,2016-06-23,7.190288,125.654001
+M114,Noel Cagas,M,sari-sari store owner,Bangkas Heights,Mintal Branch 1,2013-04-14,7.063951,125.493149
+M115,Rolando Enriquez,M,rice or corn farmer,Mandug,Mintal Branch 1,2015-07-11,7.159617,125.572973
+M116,Maria Pacquiao,F,rice or corn farmer,Mandug,Mintal Branch 1,2015-02-01,7.167515,125.573456
+M117,Ronnie Canillo,M,salaried employee,Salvacion,Mintal Branch 1,2018-02-12,7.078668,125.510892
+M118,Dindo Cagas,M,banana farmworker,Bangkas Heights,Mintal Branch 1,2016-07-06,7.063969,125.480791
+M119,Cristina Yap,F,rice or corn farmer,Waan,Mintal Branch 1,2021-04-12,7.121482,125.581817
+M120,Liza Relampagos,F,banana farmworker,Mandug,Mintal Branch 1,2012-10-08,7.164491,125.577302
+M121,Grace Orbeta,F,sari-sari store owner,Waan,Mintal Branch 1,2019-03-08,7.131243,125.568054
+M122,Lilibeth Panganiban,F,market vendor,Katipunan,Mintal Branch 1,2017-06-04,7.098829,125.485899
+M123,Imelda Garcia,F,market vendor,Salvacion,Mintal Branch 1,2019-08-11,7.067176,125.52519
+M124,Dennis Santos,M,fisherfolk,Salvacion,Mintal Branch 1,2012-11-05,7.067856,125.514782
+M125,Marites Rebollos,F,market vendor,Cabantian,Mintal Branch 1,2022-12-18,7.132844,125.615406
+M126,Jose Lapinig,M,rice or corn farmer,Katipunan,Mintal Branch 1,2019-05-30,7.11472,125.489427
+M127,Mario Canillo,M,market vendor,Katipunan,Mintal Branch 1,2014-06-22,7.105634,125.492703
+M128,Noel Pelayo,M,banana farmworker,Salvacion,Mintal Branch 1,2019-06-23,7.066181,125.515304
+M129,Josefina Dela,F,salaried employee,Cabantian,Mintal Branch 1,2022-10-29,7.131996,125.607247
+M130,Rosa Monteza,F,salaried employee,Cabantian,Mintal Branch 1,2021-05-25,7.124071,125.61062
+M131,Divina Salazar,F,banana farmworker,Mandug,Mintal Branch 1,2021-11-16,7.160246,125.573986
+M132,Glenda Toledo,F,market vendor,Bangkas Heights,Mintal Branch 1,2021-09-02,7.066159,125.499444
+M133,Evelyn Lumapas,F,market vendor,Tibungco,Mintal Branch 1,2015-10-24,7.186078,125.656566
+M134,Rolando Dalogdog,M,fisherfolk,Tibungco,Mintal Branch 1,2017-03-03,7.182484,125.658316
+M135,Noel Bendijo,M,salaried employee,Katipunan,Mintal Branch 1,2021-12-16,7.11251,125.48072
+M136,Lorna Pacquiao,F,salaried employee,Bangkas Heights,Mintal Branch 1,2021-01-29,7.062269,125.486969
+M137,Norma Sarmiento,F,sari-sari store owner,Mandug,Mintal Branch 1,2016-09-27,7.166365,125.574105
+M138,Merlyn Relampagos,F,market vendor,Mandug,Mintal Branch 1,2016-07-07,7.159086,125.573421
+M139,Mario Ibarra,M,salaried employee,Tibungco,Mintal Branch 1,2017-04-06,7.182974,125.651645
+M140,Cristina Sumalinog,F,market vendor,Tibungco,Mintal Branch 1,2014-12-13,7.189339,125.649069
+M141,Cristina Mendoza,F,market vendor,Cabantian,Mintal Branch 1,2016-05-10,7.125664,125.604391
+M142,Reynaldo Pelayo,M,salaried employee,Mandug,Mintal Branch 1,2022-05-12,7.165287,125.56765
+M143,Daisy Dela,F,banana farmworker,Katipunan,Mintal Branch 1,2013-11-21,7.102622,125.486728
+M144,Renato Nacua,M,fisherfolk,Katipunan,Mintal Branch 1,2021-11-06,7.104926,125.490692
+M145,Nestor Espinosa,M,salaried employee,Tibungco,Mintal Branch 1,2016-06-18,7.20014,125.651381
+M146,Arlene Flores,F,salaried employee,Katipunan,Mintal Branch 1,2018-05-08,7.109865,125.493469
+M147,Noel Panganiban,M,sari-sari store owner,Bangkas Heights,Mintal Branch 1,2013-11-08,7.060101,125.496074
+M148,Efren Jumawan,M,banana farmworker,Mandug,Mintal Branch 1,2017-07-06,7.173245,125.584907
+M149,Romeo Zamora,M,rice or corn farmer,Bangkas Heights,Mintal Branch 1,2014-04-14,7.05744,125.497225
+M150,Alberto Toledo,M,banana farmworker,Katipunan,Mintal Branch 1,2016-02-14,7.098796,125.48539
+M151,Liza Dela,F,sari-sari store owner,Cabantian,Mintal Branch 1,2013-07-03,7.129399,125.612927
+M152,Divina Sarmiento,F,rice or corn farmer,Katipunan,Mintal Branch 1,2020-07-08,7.100791,125.484039
+M153,Rodel Sarmiento,M,banana farmworker,Katipunan,Mintal Branch 1,2018-11-14,7.105575,125.49264
+M154,Aileen Dumalagan,F,sari-sari store owner,Tibungco,Mintal Branch 1,2016-06-08,7.186393,125.640631
+M155,Arnel Ibarra,M,rice or corn farmer,Waan,Mintal Branch 1,2015-06-18,7.127725,125.57597
+M156,Jomar Sabanal,M,rice or corn farmer,Katipunan,Mintal Branch 1,2013-03-28,7.114696,125.497763
+M157,Nenita Zamora,F,banana farmworker,Cabantian,Mintal Branch 1,2014-08-10,7.132888,125.608715
+M158,Noel Tabada,M,market vendor,Cabantian,Mintal Branch 1,2019-02-08,7.137642,125.60114
+M159,Norma Sabanal,F,market vendor,Salvacion,Mintal Branch 1,2021-06-12,7.07951,125.509443
+M160,Imelda Abellana,F,salaried employee,Cabantian,Mintal Branch 1,2015-11-27,7.142931,125.620562
+M161,Noel Sabanal,M,salaried employee,Cabantian,Mintal Branch 1,2018-05-28,7.130668,125.611863
+M162,Ernesto Bacalso,M,fisherfolk,Katipunan,Mintal Branch 1,2015-02-06,7.111179,125.489493
+M163,Virgilio Yap,M,banana farmworker,Mandug,Mintal Branch 1,2015-02-11,7.171218,125.579398
+M164,Ramil Salazar,M,rice or corn farmer,Katipunan,Mintal Branch 1,2023-06-24,7.096528,125.482537
+M165,Susan Cruz,F,salaried employee,Cabantian,Mintal Branch 1,2023-03-30,7.135829,125.618638
+M166,Nestor Toledo,M,salaried employee,Tibungco,Mintal Branch 1,2015-08-18,7.1994,125.652458
+M167,Rhea Lumapas,F,sari-sari store owner,Bangkas Heights,Mintal Branch 1,2020-04-06,7.06386,125.490588
+M168,Cristina Gabutan,F,market vendor,Bangkas Heights,Mintal Branch 1,2021-07-04,7.064027,125.496447
+M169,Arlene Dela,F,sari-sari store owner,Bangkas Heights,Mintal Branch 1,2022-04-07,7.050361,125.497461
+M170,Melvin Canillo,M,salaried employee,Tibungco,Mintal Branch 1,2013-01-13,7.193634,125.658234
+M171,Ernesto Nacua,M,market vendor,Tibungco,Mintal Branch 1,2013-02-22,7.185464,125.653827
+M172,Boyet Toledo,M,salaried employee,Bangkas Heights,Mintal Branch 1,2019-01-13,7.058833,125.485238
+M173,Gemma Toledo,F,salaried employee,Tibungco,Mintal Branch 1,2015-03-15,7.198566,125.655867
+M174,Rowena Nacua,F,market vendor,Katipunan,Mintal Branch 1,2016-02-18,7.097789,125.487331
+M175,Ramil Macaraeg,M,salaried employee,Mandug,Mintal Branch 1,2023-06-16,7.163689,125.569912
+M176,Juvy Relampagos,F,market vendor,Waan,Mintal Branch 1,2013-11-29,7.121203,125.571069
+M177,Aileen Pacquiao,F,market vendor,Waan,Mintal Branch 1,2015-08-30,7.124858,125.57436
+M178,Liza Bacalso,F,banana farmworker,Waan,Mintal Branch 1,2023-10-15,7.12588,125.577167
+M179,Liza Alcantara,F,market vendor,Waan,Mintal Branch 1,2013-08-23,7.118048,125.573252
+M180,Liza Ocampo,F,market vendor,Salvacion,Mintal Branch 1,2022-09-12,7.081294,125.514535
+M181,Boyet Dumalagan,M,market vendor,Salvacion,Mintal Branch 1,2023-10-21,7.078148,125.524692
+M182,Edwin Uy,M,rice or corn farmer,Waan,Mintal Branch 1,2021-01-10,7.124941,125.570384
+M183,Romeo Salazar,M,fisherfolk,Tibungco,Mintal Branch 1,2018-06-04,7.181429,125.650639
+M184,Nestor Nacua,M,fisherfolk,Tibungco,Mintal Branch 1,2012-12-03,7.18264,125.644607
+M185,Jerry Bacalso,M,banana farmworker,Waan,Mintal Branch 1,2023-08-06,7.132833,125.574249
+M186,Charito Uy,F,sari-sari store owner,Waan,Mintal Branch 1,2023-09-29,7.134172,125.584914
+M187,Efren Bendijo,M,fisherfolk,Salvacion,Mintal Branch 1,2021-03-24,7.082513,125.515925
+M188,Joel Garcia,M,rice or corn farmer,Mandug,Mintal Branch 1,2013-10-20,7.166161,125.582406
+M189,Renato Magbanua,M,fisherfolk,Tibungco,Mintal Branch 1,2021-08-29,7.184238,125.657525
+M190,Edwin Bacalso,M,rice or corn farmer,Mandug,Mintal Branch 1,2019-11-07,7.158502,125.578165
+M191,Glenda Jumawan,F,fisherfolk,Salvacion,Mintal Branch 1,2012-04-29,7.069765,125.50795
+M192,Jose Salazar,M,rice or corn farmer,Waan,Mintal Branch 1,2017-07-12,7.123699,125.572042
+M193,Susan Lumapas,F,salaried employee,Cabantian,Mintal Branch 1,2021-12-22,7.125119,125.614207
+M194,Joey Orbeta,M,banana farmworker,Katipunan,Mintal Branch 1,2019-05-22,7.107161,125.496327
+M195,Jocelyn Ocampo,F,sari-sari store owner,Katipunan,Mintal Branch 1,2022-10-23,7.109197,125.481167
+M196,Vilma Tabada,F,sari-sari store owner,Cabantian,Mintal Branch 1,2019-05-30,7.131273,125.606437
+M197,Romeo Quijano,M,fisherfolk,Salvacion,Mintal Branch 1,2023-04-20,7.077198,125.513995
+M198,Merlyn Pelayo,F,salaried employee,Cabantian,Mintal Branch 1,2012-08-31,7.137599,125.611339
+M199,Dindo Santos,M,rice or corn farmer,Katipunan,Mintal Branch 1,2017-04-17,7.099794,125.498292
+M200,Evelyn Panganiban,F,market vendor,Mandug,Mintal Branch 1,2013-06-22,7.165141,125.58492
+M201,Shiela Monteza,F,banana farmworker,Katipunan,Mintal Branch 1,2021-12-21,7.114174,125.484082
+M202,Luz Amparo,F,fisherfolk,Salvacion,Mintal Branch 1,2020-09-22,7.07571,125.522906
+M203,Grace Sarmiento,F,salaried employee,Bangkas Heights,Mintal Branch 1,2012-12-04,7.048611,125.483692
+M204,Aileen Cabahug,F,rice or corn farmer,Katipunan,Mintal Branch 1,2013-09-23,7.097621,125.485183
+M205,Juvy Echavez,F,salaried employee,Mandug,Mintal Branch 1,2016-07-10,7.15739,125.577503
+M206,Alberto Lumapas,M,fisherfolk,Tibungco,Mintal Branch 1,2016-05-01,7.196215,125.654194
+M207,Melvin Pacquiao,M,banana farmworker,Mandug,Mintal Branch 1,2021-09-20,7.153754,125.584869
+M208,Cristina Sabanal,F,salaried employee,Bangkas Heights,Mintal Branch 1,2021-11-05,7.062428,125.490076
+M209,Imelda Dalogdog,F,rice or corn farmer,Cabantian,Mintal Branch 1,2019-03-16,7.137499,125.615854
+M210,Maricel Dalogdog,F,sari-sari store owner,Tibungco,Mintal Branch 1,2022-04-12,7.187091,125.643744
+M211,Nestor Gabutan,M,market vendor,Bangkas Heights,Mintal Branch 1,2015-10-29,7.056016,125.485795
+M212,Melvin Toledo,M,fisherfolk,Tibungco,Mintal Branch 1,2013-02-27,7.18142,125.642839
+M213,Josefina Sabanal,F,market vendor,Cabantian,Mintal Branch 1,2022-02-12,7.135676,125.618152
+M214,Arlene Abellana,F,banana farmworker,Waan,Mintal Branch 1,2013-05-29,7.122074,125.575299
+M215,Jenny Lapinig,F,market vendor,Cabantian,Mintal Branch 1,2019-10-04,7.135129,125.615176
+M216,Joey Flores,M,banana farmworker,Mandug,Mintal Branch 1,2023-05-09,7.160634,125.567932
+M217,Renato Lumapas,M,fisherfolk,Salvacion,Mintal Branch 1,2013-02-20,7.068562,125.510716
+M218,Ariel Zamora,M,fisherfolk,Salvacion,Mintal Branch 1,2015-01-07,7.068822,125.512356
+M219,Merlyn Garcia,F,market vendor,Bangkas Heights,Mintal Branch 1,2013-06-29,7.058711,125.490606
+M220,Edwin Pacquiao,M,salaried employee,Cabantian,Mintal Branch 1,2015-07-25,7.137907,125.614893
+M221,Marites Bacalso,F,market vendor,Cabantian,Mintal Branch 1,2013-06-30,7.125979,125.60456
+M222,Boyet Espinosa,M,banana farmworker,Mandug,Mintal Branch 1,2013-02-19,7.170577,125.578621
+M223,Rowena Enriquez,F,sari-sari store owner,Bangkas Heights,Mintal Branch 1,2021-05-15,7.0511,125.491732
+M224,Marites Sarmiento,F,market vendor,Cabantian,Mintal Branch 1,2016-07-20,7.131149,125.611561
+M225,Juan Flores,M,salaried employee,Salvacion,Mintal Branch 1,2022-04-29,7.083347,125.51435
