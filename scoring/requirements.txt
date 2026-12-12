@@ -1,7 +1,8 @@
 pandas>=2.3.3
 jupyterlab>=4
-scikit-learn>=1.7
+scikit-learn>=1.7,<1.14
 sentence-transformers>=5
 transformers>=4.48,<5
 torch
 ipywidgets
+scipy
