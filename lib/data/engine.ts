@@ -3,7 +3,8 @@
 // Reasons and notes are fixed sentences filled in by scoring/notes.py. Help requests
 // are made up by scoring/help_requests.py. scoreChange is how the survey score moved
 // between two answers. Suggestions come from the fixed rules in scoring/suggest.py.
-// There are no staff records yet, so those stay empty.
+// Sentences are swapped for the AI rewording saved by scoring/ai_text.py, where
+// there is one. There are no staff records yet, so those stay empty.
 // Nothing here is taken from the sample files.
 
 import type {
@@ -19,6 +20,7 @@ import type {
   Stats,
 } from "@/lib/types";
 
+import aiTextFile from "@/data/engine/ai_text.json";
 import helpFile from "@/data/engine/help.json";
 import membersFile from "@/data/engine/members.json";
 import summaryFile from "@/data/engine/summary.json";
@@ -30,13 +32,26 @@ type EngineRecord = Omit<MemberDetail, "recommendations">;
 
 const records = membersFile.data as EngineRecord[];
 
+const rewrites = aiTextFile.rewrites as Record<string, string | undefined>;
+
+/** The saved rewording of a template sentence, or the sentence itself. */
+function reword(text: string): string {
+  return rewrites[text] ?? text;
+}
+
 /** The notes belong to the member panel only, so a board row leaves them out. */
 function toRow(record: EngineRecord): MemberRow {
   const row = structuredClone(record) as Partial<EngineRecord>;
   delete row.transactionSummary;
   delete row.surveyNote;
   delete row.suggestions;
-  return { ...(row as Omit<EngineRecord, "transactionSummary" | "surveyNote" | "suggestions">), scoreChange: record.scoreChange ?? null };
+  const reasonShort = reword(record.reasonShort);
+  return {
+    ...(row as Omit<EngineRecord, "transactionSummary" | "surveyNote" | "suggestions">),
+    scoreChange: record.scoreChange ?? null,
+    reasonShort,
+    ...(reasonShort !== record.reasonShort && { aiText: true }),
+  };
 }
 
 export async function getStats(): Promise<Stats | null> {
@@ -54,9 +69,12 @@ export async function getBoard(): Promise<MemberRow[]> {
 export async function getMember(id: string): Promise<MemberDetail | null> {
   const record = records.find((r) => r.id === id);
   if (!record) return null;
-  const { transactionSummary, surveyNote } = record;
+  const transactionSummary = reword(record.transactionSummary);
+  const surveyNote = reword(record.surveyNote);
+  // In the panel the mark is about the two notes shown there, not the Board reason.
+  const aiText = transactionSummary !== record.transactionSummary || surveyNote !== record.surveyNote;
   const suggestions = structuredClone(record.suggestions);
-  return { ...toRow(record), transactionSummary, surveyNote, recommendations: [], suggestions };
+  return { ...toRow(record), transactionSummary, surveyNote, recommendations: [], suggestions, aiText };
 }
 
 /** Newest first. */

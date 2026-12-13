@@ -101,7 +101,11 @@ export default function MemberTable({ rows, subtitle, title = "Ranked by need" }
       <ListCard
         title={hasScores ? "Members" : title}
         subtitle={
-          hasScores ? `${visible.length} of ${rows.length} members. Click a member to see more.` : subtitle
+          hasScores
+            ? `${visible.length} of ${rows.length} members. Click a member to see more.${
+                rows.some((row) => row.aiText) ? " Some reasons are reworded by AI from the figures." : ""
+              }`
+            : subtitle
         }
       >
         {rows.length === 0 ? (

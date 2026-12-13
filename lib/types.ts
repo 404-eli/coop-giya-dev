@@ -28,6 +28,7 @@ export type MemberRow = {
   basis?: Basis;                                                    // Derived
   limitedHistory?: boolean;                                         // Derived
   partDates?: Record<keyof ScoreParts, string | null>;              // Raw, ISO dates
+  aiText?: boolean;                                                 // true: the text shown was reworded by AI
 };
 
 export type Recommendation = {

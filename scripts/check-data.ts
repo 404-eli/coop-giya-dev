@@ -81,7 +81,7 @@ function vStats(x: unknown, p = "Stats"): string[] {
 const ROW_KEYS = ["id", "name", "occupation", "barangay", "tags", "scoreParts", "scoreChange", "lastSurveyDate", "reasonShort"];
 
 // Scoring engine fields: allowed, not required.
-const ENGINE_KEYS = ["overallScore", "creditScore", "surveyScore", "basis", "limitedHistory", "partDates"];
+const ENGINE_KEYS = ["overallScore", "creditScore", "surveyScore", "basis", "limitedHistory", "partDates", "aiText"];
 const PART_KEYS = ["dayToDay", "resilience", "goals", "confidence"];
 const orNull = (test: (x: unknown) => boolean) => (x: unknown) => x === null || test(x);
 
@@ -351,7 +351,22 @@ async function main() {
     engineBoard.every((r) => r.tags.length === 1 && r.tags[0] === bandOf(r.overallScore!)));
   check("engine: lowest overall score first",
     engineBoard.every((r, i) => i === 0 || engineBoard[i - 1].overallScore! <= r.overallScore!));
-  const noted = await Promise.all(engineBoard.map(async (r) => (await engine.getMember(r.id))!));
+  // The template checks read the export itself, so AI rewording does not affect them.
+  type Exported = MemberDetail & { basis: string; creditScore: number; surveyScore: number | null; overallScore: number };
+  const noted = JSON.parse(readFileSync(join(process.cwd(), "data", "engine", "members.json"), "utf-8")).data as Exported[];
+  const saved = JSON.parse(readFileSync(join(process.cwd(), "data", "engine", "ai_text.json"), "utf-8")).rewrites as Record<string, string>;
+  const pairs = await Promise.all(noted.map(async (r) => ({ raw: r, panel: (await engine.getMember(r.id))! })));
+  const numbers = (text: string) => (text.match(/\d[\d,]*(\.\d+)?/g) ?? []).map((n) => n.replace(/,/g, "")).join(" ");
+  check("engine AI text: each sentence shown is the template or its saved rewording",
+    pairs.every(({ raw, panel }) =>
+      (["reasonShort", "transactionSummary", "surveyNote"] as const).every((f) => panel[f] === (saved[raw[f]] ?? raw[f]))));
+  check("engine AI text: rewording keeps every number",
+    Object.entries(saved).every(([from, to]) => numbers(from) === numbers(to)));
+  check("engine AI text: rows and panels are marked exactly when their text was reworded",
+    pairs.every(({ raw, panel }) =>
+      Boolean(panel.aiText) === (panel.transactionSummary !== raw.transactionSummary || panel.surveyNote !== raw.surveyNote) &&
+      engineBoard.find((r) => r.id === raw.id)!.aiText === (engineBoard.find((r) => r.id === raw.id)!.reasonShort !== raw.reasonShort || undefined)));
+  console.log(`  note  ${Object.keys(saved).length} sentences have a saved AI rewording`);
   check("engine notes: every member has a reason that ends with the overall score",
     noted.every((d) => d.reasonShort.endsWith(`Overall ${d.overallScore}.`)));
   check("engine notes: every payment summary gives that member's score",
@@ -414,10 +429,11 @@ async function main() {
   check("engine help: newest first, one per member",
     asked.every((h, i) => i === 0 || Date.parse(asked[i - 1].createdAt) >= Date.parse(h.createdAt)) &&
     new Set(asked.map((h) => h.memberId)).size === asked.length);
+  const saysOverdue = (text: string) => /overdue/i.test(text) && !/no overdue/i.test(text);
   const reasonOf = (id: string) => engineBoard.find((r) => r.id === id)!.reasonShort;
   check("engine help: late payment and low savings requests match the member's figures",
-    asked.filter((h) => h.topic === "Late payment").every((h) => reasonOf(h.memberId).includes("overdue.")) &&
-    asked.filter((h) => h.topic === "Low savings").every((h) => reasonOf(h.memberId).includes("Savings cover under 1 month")));
+    asked.filter((h) => h.topic === "Late payment").every((h) => saysOverdue(reasonOf(h.memberId))) &&
+    asked.filter((h) => h.topic === "Low savings").every((h) => /savings cover under 1 month/i.test(reasonOf(h.memberId))));
   const moved = engineBoard.filter((r) => r.scoreChange !== null);
   check("engine survey change: whole numbers, only for surveyed members, at most 62",
     moved.length <= 62 && moved.every((r) => Number.isInteger(r.scoreChange) && r.basis !== "credit only"));
@@ -433,7 +449,7 @@ async function main() {
   check("engine suggestions: only the approved services, each with a reason",
     all.length > 0 && all.every((s) => allowed.includes(s.serviceName) && s.reason !== "" && s.fee >= 0));
   check("engine suggestions: debt counselling only when something is overdue",
-    all.filter((s) => s.serviceName === "Debt Counselling").every((s) => s.reasonShort.includes("overdue.")));
+    all.filter((s) => s.serviceName === "Debt Counselling").every((s) => saysOverdue(s.reasonShort)));
   check("engine board rows carry no suggestions", engineBoard.every((r) => !("suggestions" in r)));
   const open = asked.find((h) => h.status === "unanswered")!;
   const after = applyChanges(asked, { answered: [open.id], added: [{ ...open, id: "local-1" }] });

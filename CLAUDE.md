@@ -46,7 +46,10 @@ AGENTS.md (loaded above) came with the Next.js project. Follow it for Next.js sp
 - Buttons are at least 44 px tall.
 
 ### Out of scope: don't build
-Supabase, logins, score derivation, AI calls, or any content for the Settings, Payment, Accounts, and Help pages. If a task seems to need one of these, stop and ask.
+Supabase, logins, score derivation, AI calls from the website, or any content for the Settings, Payment, Accounts, and Help pages. If a task seems to need one of these, stop and ask.
+
+### AI-written text (agreed 13 Dec 2026)
+`python -m scoring.ai_text` rewords the template sentences ahead of time with Gemini and saves them in `data/engine/ai_text.json`. The website only reads that file. A rewording is used only if it passes the script's checks. Keys stay in `.env.local`, never in the code or with a `NEXT_PUBLIC_` name.
 
 ## Working style
 

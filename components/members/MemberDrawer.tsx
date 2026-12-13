@@ -221,6 +221,7 @@ export default function MemberDrawer({ memberId, onClose }: MemberDrawerProps) {
               ) : (
                 <p className="m-0 mb-3.5 text-[16px] leading-[1.6] text-muted">{member.surveyNote}</p>
               )}
+              {member.aiText && <p className="m-0 text-[13px] text-muted">Reworded by AI from the figures.</p>}
             </div>
 
             {member.suggestions && (
