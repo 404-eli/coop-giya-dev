@@ -18,7 +18,7 @@ export default async function BoardPage() {
         title="Members needing attention"
         subtitle={
           usingEngineData
-            ? "Listed by member id. Ranking comes later."
+            ? "Ranked by overall score, lowest first."
             : "Ranked by how far scores have fallen, not by loan size."
         }
       />
@@ -26,11 +26,11 @@ export default async function BoardPage() {
       {!stats && <div className="h-6" />}
       <MemberTable
         rows={rows}
-        title={usingEngineData ? "All members" : undefined}
+        title={usingEngineData ? "Ranked by need" : undefined}
         subtitle={
           stats
             ? `${formatNumber(stats.fragileCount)} members · showing the steepest ${rows.length} falls this quarter. Click a member to see more.`
-            : `${formatNumber(rows.length)} members. Click a member to see more.`
+            : `${formatNumber(rows.length)} members in two lists. Click a member to see more.`
         }
       />
     </>

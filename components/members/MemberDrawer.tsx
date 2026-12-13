@@ -14,7 +14,7 @@ import Button from "../ui/Button";
 import EmptyState from "../ui/EmptyState";
 import ErrorState from "../ui/ErrorState";
 import Skeleton from "../ui/Skeleton";
-import Tag from "../ui/Tag";
+import MemberTags from "./MemberTags";
 import ScoreSummary from "./ScoreSummary";
 
 type MemberDrawerProps = {
@@ -165,9 +165,7 @@ export default function MemberDrawer({ memberId, onClose }: MemberDrawerProps) {
               <p className="mt-1.5 mb-2.5 text-[15px] text-muted">
                 {member.occupation} · Brgy. {member.barangay}
               </p>
-              {member.tags.map((tag) => (
-                <Tag key={tag} label={tag} />
-              ))}
+              <MemberTags member={member} />
             </div>
 
             {member.overallScore !== undefined && (

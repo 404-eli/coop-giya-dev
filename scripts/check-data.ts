@@ -98,8 +98,8 @@ function vRow(x: unknown, p = "MemberRow", extra: string[] = []): string[] {
   field(x, "lastSurveyDate", (v) => v === null || isIsoDate(v), "null or an ISO date", p, e);
   if (isObj(x)) {
     const tags = x.tags;
-    if (!Array.isArray(tags) || !tags.every(oneOf("Fragile", "Exposed", "Surveyed", "Estimated")) || new Set(tags).size !== tags.length)
-      e.push(`${p}.tags should be a list of unique Fragile, Exposed, Surveyed, or Estimated`);
+    if (!Array.isArray(tags) || !tags.every(oneOf("Fragile", "Watch", "Healthy", "Exposed", "Surveyed", "Estimated")) || new Set(tags).size !== tags.length)
+      e.push(`${p}.tags should be a list of unique Fragile, Watch, Healthy, Exposed, Surveyed, or Estimated`);
     keys(x.scoreParts, PART_KEYS, `${p}.scoreParts`, e);
     for (const k of PART_KEYS) field(x.scoreParts, k, orNull(score), "null or a number from 0 to 100", `${p}.scoreParts`, e);
   }
@@ -337,6 +337,11 @@ async function main() {
   const engineBoard = await engine.getBoard();
   report("engine getBoard: MemberRow[]", each(engineBoard, vRow, "engine"));
   check("engine getBoard: 225 members, ids are unique", engineBoard.length === 225 && new Set(engineBoard.map((r) => r.id)).size === 225);
+  const bandOf = (s: number) => (s < 60 ? "Fragile" : s < 80 ? "Watch" : "Healthy");
+  check("engine: each member has the one tag that fits the overall score",
+    engineBoard.every((r) => r.tags.length === 1 && r.tags[0] === bandOf(r.overallScore!)));
+  check("engine: lowest overall score first",
+    engineBoard.every((r, i) => i === 0 || engineBoard[i - 1].overallScore! <= r.overallScore!));
   check("engine: a blank part has no date, a scored part has one",
     engineBoard.every((r) => PART_KEYS.every((k) => (r.scoreParts[k as keyof MemberRow["scoreParts"]] === null) === (r.partDates![k as keyof MemberRow["scoreParts"]] === null))));
   check("engine: credit only means no survey score, parts, or date",

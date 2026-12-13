@@ -1,19 +1,21 @@
 "use client";
 
 // Client component: it holds the search text and which member's panel is open.
-// Rows keep the order they arrive in. The ranking comes from the data.
+// Rows keep the order they arrive in. The ranking comes from the data. Engine
+// data is shown as two lists, so credit only members are not ranked among the rest.
 
 import { useRef, useState } from "react";
 
-import { formatChange, formatDate, isBlank, scoreColor } from "@/lib/format";
+import { bandColor, formatChange, formatDate, isBlank } from "@/lib/format";
 import type { MemberRow } from "@/lib/types";
 
 import EmptyState from "../ui/EmptyState";
 import ListCard from "../ui/ListCard";
 import SearchBar from "../ui/SearchBar";
-import Tag from "../ui/Tag";
+import Toggle from "../ui/Toggle";
 import BasisTag from "./BasisTag";
 import MemberDrawer from "./MemberDrawer";
+import MemberTags from "./MemberTags";
 import ScoreShape from "./ScoreShape";
 
 type MemberTableProps = {
@@ -34,12 +36,17 @@ export default function MemberTable({ rows, subtitle, title = "Ranked by need" }
   const [query, setQuery] = useState("");
   const [openId, setOpenId] = useState<string | null>(null);
   const openerRef = useRef<HTMLElement | null>(null);
-  // Sample data has no overall score, so it gets no score column.
+  // Sample data has no overall score, so it gets no score column and one list.
+  // Engine data has no score history, so it gets no change column.
   const hasScores = rows.some((row) => row.overallScore !== undefined);
+  const [list, setList] = useState("survey");
+  const creditOnly = rows.filter((row) => row.basis === "credit only");
+  const surveyed = rows.filter((row) => row.basis !== "credit only");
+  const listed = !hasScores ? rows : list === "survey" ? surveyed : creditOnly;
 
   // Keep each member's place in the ranking, even when the search hides others.
   const needle = query.trim().toLowerCase();
-  const visible = rows
+  const visible = listed
     .map((row, i) => ({ row, rank: i + 1 }))
     .filter(({ row }) =>
       needle === "" ? true : `${row.name} ${row.occupation} ${row.barangay}`.toLowerCase().includes(needle),
@@ -63,11 +70,29 @@ export default function MemberTable({ rows, subtitle, title = "Ranked by need" }
         onChange={(event) => setQuery(event.target.value)}
       />
 
-      <ListCard title={title} subtitle={subtitle}>
+      <ListCard
+        title={title}
+        subtitle={subtitle}
+        action={
+          hasScores && (
+            <Toggle
+              label="Show members"
+              value={list}
+              onChange={setList}
+              options={[
+                { value: "survey", label: `With survey (${surveyed.length})` },
+                { value: "credit", label: `Credit only (${creditOnly.length})` },
+              ]}
+            />
+          )
+        }
+      >
         {rows.length === 0 ? (
           <EmptyState message="No members to show yet" />
         ) : visible.length === 0 ? (
-          <EmptyState message="No members match your search" />
+          <EmptyState
+            message={hasScores ? "No match in this list. Try the other list." : "No members match your search"}
+          />
         ) : (
           <table className="w-full border-collapse">
             <thead>
@@ -77,7 +102,7 @@ export default function MemberTable({ rows, subtitle, title = "Ranked by need" }
                 {hasScores && <th scope="col" className={TH}>Score</th>}
                 <th scope="col" className={TH}>Shape</th>
                 <th scope="col" className={`${TH} ${HIDE_NARROW}`}>Why they&apos;re here</th>
-                <th scope="col" className={`${TH} ${hasScores ? HIDE_NARROW : ""}`}>Change</th>
+                {!hasScores && <th scope="col" className={TH}>Change</th>}
                 <th scope="col" className={`${TH} ${HIDE_NARROW}`}>Last survey</th>
               </tr>
             </thead>
@@ -105,16 +130,14 @@ export default function MemberTable({ rows, subtitle, title = "Ranked by need" }
                     <div className="mt-0.5 mb-1.5 text-[13.5px] text-muted">
                       {row.occupation} · {row.barangay}
                     </div>
-                    {row.tags.map((tag) => (
-                      <Tag key={tag} label={tag} />
-                    ))}
+                    <MemberTags member={row} />
                   </td>
                   {hasScores && (
                     <td className={`${TD} text-[14px] whitespace-nowrap`}>
                       {row.overallScore !== undefined && (
                         <b
                           className="mb-1 block font-mono text-[18px] font-bold"
-                          style={{ color: scoreColor(row.overallScore) }}
+                          style={{ color: bandColor(row.tags) }}
                         >
                           {row.overallScore}
                         </b>
@@ -132,17 +155,19 @@ export default function MemberTable({ rows, subtitle, title = "Ranked by need" }
                       row.reasonShort
                     )}
                   </td>
-                  <td
-                    className={`${TD} pt-[18px] font-mono text-[15px] ${hasScores ? HIDE_NARROW : ""} ${
-                      (row.scoreChange ?? 0) < 0
-                        ? "text-bad"
-                        : (row.scoreChange ?? 0) > 0
-                          ? "text-good"
-                          : "text-muted"
-                    }`}
-                  >
-                    {row.scoreChange === null ? "n/a" : formatChange(row.scoreChange)}
-                  </td>
+                  {!hasScores && (
+                    <td
+                      className={`${TD} pt-[18px] font-mono text-[15px] ${
+                        (row.scoreChange ?? 0) < 0
+                          ? "text-bad"
+                          : (row.scoreChange ?? 0) > 0
+                            ? "text-good"
+                            : "text-muted"
+                      }`}
+                    >
+                      {row.scoreChange === null ? "n/a" : formatChange(row.scoreChange)}
+                    </td>
+                  )}
                   <td
                     className={`${TD} ${HIDE_NARROW} pt-[18px] font-mono text-[12.5px] whitespace-nowrap text-muted`}
                   >

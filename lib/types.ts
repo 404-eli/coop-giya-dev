@@ -16,7 +16,7 @@ export type Basis = 'credit only' | 'credit + old survey' | 'credit + recent sur
 
 export type MemberRow = {
   id: string; name: string; occupation: string; barangay: string;   // Raw
-  tags: ('Fragile' | 'Exposed' | 'Surveyed' | 'Estimated')[];      // Derived
+  tags: ('Fragile' | 'Watch' | 'Healthy' | 'Exposed' | 'Surveyed' | 'Estimated')[];      // Derived
   scoreParts: ScoreParts;                                           // Derived
   scoreChange: number | null;                                       // Derived. null: no history
   lastSurveyDate: string | null;                                    // Raw, ISO date

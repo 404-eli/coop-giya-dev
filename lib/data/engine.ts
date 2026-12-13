@@ -1,7 +1,7 @@
 // Scoring engine data source. Reads data/engine/members.json, written by
 // `python -m scoring.export`. All of it is synthetic. Only lib/data may import it.
-// The engine has no tags, reasons, history, or staff records yet, so those stay
-// empty. Nothing here is taken from the sample files.
+// The engine has no reasons, history, or staff records yet, so those stay empty.
+// Nothing here is taken from the sample files.
 
 import type {
   AreaStat,
@@ -20,12 +20,12 @@ import membersFile from "@/data/engine/members.json";
 /** The date the scores were worked out for. */
 export const asOf: string = membersFile.asOf;
 
-type EngineRecord = Omit<MemberRow, "tags" | "scoreChange" | "reasonShort">;
+type EngineRecord = Omit<MemberRow, "scoreChange" | "reasonShort">;
 
 const records = membersFile.data as EngineRecord[];
 
 function toRow(record: EngineRecord): MemberRow {
-  return { ...structuredClone(record), tags: [], scoreChange: null, reasonShort: "" };
+  return { ...structuredClone(record), scoreChange: null, reasonShort: "" };
 }
 
 /** null until the stat cards are built from engine data. */
@@ -33,9 +33,11 @@ export async function getStats(): Promise<Stats | null> {
   return null;
 }
 
-/** Every member, in the order of the file (by member id). */
+/** Every member, lowest overall score first. Equal scores go by member id. */
 export async function getBoard(): Promise<MemberRow[]> {
-  return records.map(toRow);
+  return records
+    .map(toRow)
+    .sort((a, b) => a.overallScore! - b.overallScore! || a.id.localeCompare(b.id));
 }
 
 /** Returns null when there is no member with this id. */

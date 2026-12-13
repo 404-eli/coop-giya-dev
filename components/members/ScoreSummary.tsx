@@ -1,4 +1,4 @@
-import { scoreColor } from "@/lib/format";
+import { bandColor } from "@/lib/format";
 import type { MemberDetail } from "@/lib/types";
 
 import BasisTag from "./BasisTag";
@@ -30,7 +30,7 @@ export default function ScoreSummary({ member }: { member: MemberDetail }) {
       <div className="flex items-center gap-4">
         <b
           className="font-body text-[42px] leading-none font-bold"
-          style={{ color: scoreColor(overallScore) }}
+          style={{ color: bandColor(member.tags) }}
         >
           {overallScore}
         </b>

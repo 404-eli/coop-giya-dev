@@ -22,12 +22,23 @@ TRUTH = ROOT / "data" / "synthetic" / "truth"
 CSV = ROOT / "scoring" / "out" / "member_scores.csv"
 OUT = ROOT / "data" / "engine" / "members.json"
 
+# Bands for the overall score, agreed 13 Dec 2026. Team judgement, not validated.
+FRAGILE_BELOW = 60             # under this: Fragile
+HEALTHY_FROM = 80              # this or more: Healthy. In between: Watch
+
 NOTE = "SYNTHETIC DATA. Written by scoring/export.py for a class demo. No real person or record."
 
 
 def whole(x):
     """Nearest whole number, halves up. An empty value stays empty."""
     return None if pd.isna(x) else int(float(x) + 0.5)
+
+
+def band(score):
+    """The one tag a member gets from the overall score."""
+    if score < FRAGILE_BELOW:
+        return "Fragile"
+    return "Healthy" if score >= HEALTHY_FROM else "Watch"
 
 
 def day(x):
@@ -69,6 +80,7 @@ def build(members, sentences, people):
             "occupation": r.occupation[:1].upper() + r.occupation[1:],
             "barangay": r.barangay,
             "basis": r.basis,
+            "tags": [band(r.overall_score)],
             "overallScore": int(r.overall_score),
             "creditScore": int(r.credit_score),
             "surveyScore": whole(r.survey_score),

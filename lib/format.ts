@@ -15,6 +15,15 @@ export function scoreColor(score: number): string {
   return `var(--color-${scoreTone(score)})`;
 }
 
+/**
+ * The color for an overall score, from the band tag the data gives the member.
+ * The cut-offs live in scoring/export.py, not here.
+ */
+export function bandColor(tags: string[]): string {
+  const tone = tags.includes("Fragile") ? "bad" : tags.includes("Watch") ? "warn" : "good";
+  return `var(--color-${tone})`;
+}
+
 /** 2918 becomes "2,918". */
 export function formatNumber(n: number): string {
   return n.toLocaleString("en-PH");
