@@ -62,6 +62,12 @@ export async function getStats(): Promise<Stats | null> {
   return { ...summaryFile.stats };
 }
 
+/** How many members carry each band tag. */
+export async function getBandCounts(): Promise<{ fragile: number; watch: number; healthy: number }> {
+  const count = (tag: string) => records.filter((r) => (r.tags as string[]).includes(tag)).length;
+  return { fragile: count("Fragile"), watch: count("Watch"), healthy: count("Healthy") };
+}
+
 /** Every member, lowest overall score first. Equal scores go by member id. */
 export async function getBoard(): Promise<MemberRow[]> {
   return records

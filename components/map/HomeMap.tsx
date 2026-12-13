@@ -48,7 +48,14 @@ export default function HomeMap({ stats, branches, barangays }: HomeMapProps) {
   const [failed, setFailed] = useState(false);
   const [attempt, setAttempt] = useState(0);
   const [mode, setMode] = useState<MapMode>("fragile");
-  const [at, setAt] = useState<Selection>(COUNTRY);
+  // null until the user picks something: the map then opens on the branch city.
+  const [chosen, setAt] = useState<Selection | null>(null);
+  const home = useMemo(() => {
+    const codes = [...new Set(branches.map((b) => b.cityPsgc))];
+    const city = codes.length === 1 ? geo?.cities.find((a) => a.properties.c === codes[0]) : undefined;
+    return city ? { r: city.properties.r!, p: city.properties.p!, c: codes[0] } : COUNTRY;
+  }, [geo, branches]);
+  const at = chosen ?? home;
 
   useEffect(() => {
     let stale = false;
