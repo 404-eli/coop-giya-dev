@@ -3,6 +3,7 @@
 
 import type {
   AreaStat,
+  BarangayStat,
   Branch,
   CoverageRow,
   DidItWorkSummary,
@@ -91,4 +92,9 @@ export function getAreaStats(): Promise<AreaStat[]> {
 
 export function getBranches(): Promise<Branch[]> {
   return respond<Branch[]>(branchesFile.data);
+}
+
+/** The sample data has no barangay points. */
+export function getBarangayStats(): Promise<BarangayStat[]> {
+  return respond<BarangayStat[]>([]);
 }

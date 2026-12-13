@@ -5,6 +5,7 @@
 
 import type {
   AreaStat,
+  BarangayStat,
   Branch,
   CoverageRow,
   DidItWorkSummary,
@@ -64,9 +65,13 @@ export async function getCoverage(): Promise<CoverageRow[]> {
 }
 
 export async function getAreaStats(): Promise<AreaStat[]> {
-  return [];
+  return structuredClone(summaryFile.areaStats) as AreaStat[];
 }
 
 export async function getBranches(): Promise<Branch[]> {
-  return [];
+  return structuredClone(summaryFile.branches);
+}
+
+export async function getBarangayStats(): Promise<BarangayStat[]> {
+  return structuredClone(summaryFile.barangays);
 }

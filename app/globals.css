@@ -120,6 +120,27 @@ body {
   }
 }
 
+/* The map sits on white, not Leaflet's grey */
+.leaflet-container {
+  background: var(--color-card);
+}
+
+/* Map tooltips */
+.leaflet-tooltip.map-tip {
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-control);
+  color: var(--color-ink);
+  font: 13px/1.45 var(--font-body);
+}
+
+/* Smaller labels where the map is narrow */
+@media (max-width: 560px) {
+  .leaflet-tooltip.map-tip {
+    padding: 2px 4px;
+    font-size: 11px;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,

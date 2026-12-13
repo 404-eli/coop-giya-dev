@@ -1,5 +1,5 @@
 """Write the engine results as JSON for the dashboard, in data/engine/:
-members.json (one record per member) and summary.json (branch counts).
+members.json (one record per member) and summary.json (branch and map counts).
 
 Run from the repo folder:  python -m scoring.export
 
@@ -23,6 +23,9 @@ TRUTH = ROOT / "data" / "synthetic" / "truth"
 CSV = ROOT / "scoring" / "out" / "member_scores.csv"
 OUT = ROOT / "data" / "engine" / "members.json"
 SUMMARY = ROOT / "data" / "engine" / "summary.json"
+
+# PSGC codes (region, province, city) as used by the map files in public/geo/.
+CITY_CODES = {"Davao City": (1100000000, 1102400000, 1130700000)}
 
 # Bands for the overall score, agreed 13 Dec 2026. Team judgement, not validated.
 FRAGILE_BELOW = 60             # under this: Fragile
@@ -122,6 +125,37 @@ def summary(records):
     return {"stats": stats, "coverage": coverage}
 
 
+def areas(records, barangays, branches):
+    """Member and fragile counts for the map: by region, province, city, and barangay.
+
+    `barangays` are the rows of barangays.csv. `branches` maps a branch name to
+    the city it is in.
+    """
+    counts = {}
+    for r in records:
+        here = counts.setdefault(r["barangay"], [0, 0])
+        here[0] += 1
+        here[1] += r["tags"][0] == "Fragile"
+
+    totals, points = {}, []
+    for b in barangays:
+        members, fragile = counts.get(b["barangay"], (0, 0))
+        region, province, city = CITY_CODES[b["city"]]
+        for level, code in (("region", region), ("province", province), ("city", city)):
+            total = totals.setdefault((level, code), [0, 0])
+            total[0] += members
+            total[1] += fragile
+        points.append({"barangay": b["barangay"], "cityPsgc": city, "latitude": float(b["latitude"]),
+                       "longitude": float(b["longitude"]), "members": members, "fragile": fragile})
+
+    return {
+        "areaStats": [{"psgc": code, "level": level, "members": m, "fragile": f}
+                      for (level, code), (m, f) in totals.items()],
+        "branches": [{"name": name, "cityPsgc": CITY_CODES[city][2]} for name, city in sorted(branches.items())],
+        "barangays": points,
+    }
+
+
 def write_json(path, content):
     path.write_text(json.dumps(content, indent=2, ensure_ascii=False, allow_nan=False) + "\n", encoding="utf-8")
 
@@ -136,10 +170,15 @@ def main():
 
     people = pd.read_csv(DATA / "members.csv", usecols=["member_id", "occupation", "barangay"])
     records = build(members, sentences, people)
+    barangays = pd.read_csv(DATA / "barangays.csv")
+    homes = pd.read_csv(DATA / "members.csv", usecols=["barangay", "branch"]).merge(
+        barangays[["barangay", "city"]], on="barangay", how="left", validate="many_to_one")
+    branches = dict(zip(homes.branch, homes.city))
     OUT.parent.mkdir(parents=True, exist_ok=True)
     content = {"synthetic": True, "note": NOTE, "asOf": credit.ASOF, "data": records}
     write_json(OUT, content)
-    write_json(SUMMARY, {"synthetic": True, "note": NOTE, "asOf": credit.ASOF, **summary(records)})
+    write_json(SUMMARY, {"synthetic": True, "note": NOTE, "asOf": credit.ASOF, **summary(records),
+                         **areas(records, barangays.to_dict("records"), branches)})
     print(f"Scores match {CSV.name}. Wrote {len(records)} members to {OUT.relative_to(ROOT)}.")
 
 

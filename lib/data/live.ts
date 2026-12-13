@@ -3,6 +3,7 @@
 
 import type {
   AreaStat,
+  BarangayStat,
   Branch,
   CoverageRow,
   DidItWorkSummary,
@@ -50,5 +51,9 @@ export async function getAreaStats(): Promise<AreaStat[]> {
 }
 
 export async function getBranches(): Promise<Branch[]> {
+  return notConnected();
+}
+
+export async function getBarangayStats(): Promise<BarangayStat[]> {
   return notConnected();
 }

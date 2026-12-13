@@ -27,3 +27,4 @@ export const getDidItWork = source.getDidItWork;
 export const getCoverage = source.getCoverage;
 export const getAreaStats = source.getAreaStats;
 export const getBranches = source.getBranches;
+export const getBarangayStats = source.getBarangayStats;

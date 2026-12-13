@@ -74,3 +74,10 @@ export type AreaStat = {
 };
 
 export type Branch = { name: string; cityPsgc: number };          // Raw
+
+export type BarangayStat = {
+  barangay: string; cityPsgc: number;                             // Raw
+  latitude: number; longitude: number;                            // Raw
+  members: number;                                                // Raw
+  fragile: number;                                                // Derived
+};

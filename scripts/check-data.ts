@@ -376,13 +376,28 @@ async function main() {
       const here = engineBoard.filter((r) => r.barangay === c.barangay);
       return c.members === here.length && c.surveyedPct === Math.round((100 * answered.filter((r) => r.barangay === c.barangay).length) / here.length);
     }));
+  const areaStats = await engine.getAreaStats();
+  const points = await engine.getBarangayStats();
+  const fragile = tagged("Fragile");
+  check("engine map: region, province, and city each hold every member",
+    ["region", "province", "city"].every((level) => {
+      const rows = areaStats.filter((a) => a.level === level);
+      return rows.reduce((n, a) => n + a.members, 0) === 225 && rows.reduce((n, a) => n + a.fragile, 0) === fragile;
+    }));
+  check("engine map: 7 barangays that add up to the member records",
+    points.length === 7 && points.every((b) => {
+      const here = engineBoard.filter((r) => r.barangay === b.barangay);
+      return b.members === here.length && b.fragile === here.filter((r) => r.tags[0] === "Fragile").length;
+    }));
+  check("engine map: one branch, in the city with the members",
+    (await engine.getBranches()).length === 1 && (await engine.getBranches())[0].cityPsgc === points[0].cityPsgc);
   check("engine gives no sample help requests", engineStats.helpCount === null && (await engine.getHelpRequests()).length === 0);
 
   console.log("\nlib/data/index.ts follows the switch");
   const asLive = process.argv.includes("--live-index");
   const index = await import("../lib/data/index");
-  const names = ["getStats", "getBoard", "getMember", "getHelpRequests", "getDidItWork", "getCoverage", "getAreaStats", "getBranches"] as const;
-  check("exports all 8 functions", names.every((n) => typeof index[n] === "function"));
+  const names = ["getStats", "getBoard", "getMember", "getHelpRequests", "getDidItWork", "getCoverage", "getAreaStats", "getBranches", "getBarangayStats"] as const;
+  check("exports all 9 functions", names.every((n) => typeof index[n] === "function"));
   if (asLive) {
     check("NEXT_PUBLIC_USE_SAMPLE_DATA=false uses live", !index.usingSampleData && (await index.getStats().then(() => "ok", (er: Error) => er.message)) === "Not connected yet.");
   } else {

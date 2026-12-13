@@ -48,5 +48,89 @@
       "members": 30,
       "surveyedPct": 67
     }
+  ],
+  "areaStats": [
+    {
+      "psgc": 1100000000,
+      "level": "region",
+      "members": 225,
+      "fragile": 14
+    },
+    {
+      "psgc": 1102400000,
+      "level": "province",
+      "members": 225,
+      "fragile": 14
+    },
+    {
+      "psgc": 1130700000,
+      "level": "city",
+      "members": 225,
+      "fragile": 14
+    }
+  ],
+  "branches": [
+    {
+      "name": "Mintal Branch 1",
+      "cityPsgc": 1130700000
+    }
+  ],
+  "barangays": [
+    {
+      "barangay": "Tibungco",
+      "cityPsgc": 1130700000,
+      "latitude": 7.1913,
+      "longitude": 125.6484,
+      "members": 36,
+      "fragile": 3
+    },
+    {
+      "barangay": "Mandug",
+      "cityPsgc": 1130700000,
+      "latitude": 7.1636,
+      "longitude": 125.5761,
+      "members": 36,
+      "fragile": 1
+    },
+    {
+      "barangay": "Bangkas Heights",
+      "cityPsgc": 1130700000,
+      "latitude": 7.0579,
+      "longitude": 125.4903,
+      "members": 27,
+      "fragile": 2
+    },
+    {
+      "barangay": "Cabantian",
+      "cityPsgc": 1130700000,
+      "latitude": 7.134,
+      "longitude": 125.6107,
+      "members": 30,
+      "fragile": 2
+    },
+    {
+      "barangay": "Waan",
+      "cityPsgc": 1130700000,
+      "latitude": 7.1272,
+      "longitude": 125.5755,
+      "members": 35,
+      "fragile": 3
+    },
+    {
+      "barangay": "Katipunan",
+      "cityPsgc": 1130700000,
+      "latitude": 7.1055,
+      "longitude": 125.49,
+      "members": 37,
+      "fragile": 0
+    },
+    {
+      "barangay": "Salvacion",
+      "cityPsgc": 1130700000,
+      "latitude": 7.0755,
+      "longitude": 125.517,
+      "members": 24,
+      "fragile": 3
+    }
   ]
 }
