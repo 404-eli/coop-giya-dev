@@ -1,0 +1,157 @@
+{
+  "synthetic": true,
+  "note": "SYNTHETIC DATA. Written by scoring/export.py for a class demo. No real person or record.",
+  "asOf": "2026-11-30",
+  "data": [
+    {
+      "id": "H015",
+      "memberId": "M150",
+      "name": "Alberto Toledo",
+      "barangay": "Katipunan",
+      "topic": "Daily expenses",
+      "message": "I need help budgeting for food and bills.",
+      "createdAt": "2026-12-12T08:40:00Z",
+      "status": "unanswered"
+    },
+    {
+      "id": "H014",
+      "memberId": "M167",
+      "name": "Rhea Lumapas",
+      "barangay": "Bangkas Heights",
+      "topic": "Daily expenses",
+      "message": "I keep running short before the month ends.",
+      "createdAt": "2026-12-11T09:19:00Z",
+      "status": "unanswered"
+    },
+    {
+      "id": "H013",
+      "memberId": "M202",
+      "name": "Luz Amparo",
+      "barangay": "Salvacion",
+      "topic": "Low savings",
+      "message": "Can someone show me how to build my savings back up?",
+      "createdAt": "2026-12-09T09:56:00Z",
+      "status": "unanswered"
+    },
+    {
+      "id": "H012",
+      "memberId": "M029",
+      "name": "Liza Santos",
+      "barangay": "Waan",
+      "topic": "Emergency funds",
+      "message": "I am worried about what we would do if someone got sick.",
+      "createdAt": "2026-12-09T08:18:00Z",
+      "status": "unanswered"
+    },
+    {
+      "id": "H011",
+      "memberId": "M148",
+      "name": "Efren Jumawan",
+      "barangay": "Mandug",
+      "topic": "Late payment",
+      "message": "Can I get more time to pay the amount that is overdue?",
+      "createdAt": "2026-12-09T04:54:00Z",
+      "status": "unanswered"
+    },
+    {
+      "id": "H010",
+      "memberId": "M200",
+      "name": "Evelyn Panganiban",
+      "barangay": "Mandug",
+      "topic": "Late payment",
+      "message": "I want to settle what I owe, but not all at once. Is that possible?",
+      "createdAt": "2026-12-08T08:33:00Z",
+      "status": "unanswered"
+    },
+    {
+      "id": "H009",
+      "memberId": "M121",
+      "name": "Grace Orbeta",
+      "barangay": "Waan",
+      "topic": "Emergency funds",
+      "message": "How can I prepare for an emergency? I am not ready for one.",
+      "createdAt": "2026-12-08T06:58:00Z",
+      "status": "unanswered"
+    },
+    {
+      "id": "H008",
+      "memberId": "M124",
+      "name": "Dennis Santos",
+      "barangay": "Salvacion",
+      "topic": "Low savings",
+      "message": "I find it hard to keep money in savings. Is there a smaller way to begin?",
+      "createdAt": "2026-12-08T06:05:00Z",
+      "status": "unanswered"
+    },
+    {
+      "id": "H007",
+      "memberId": "M134",
+      "name": "Rolando Dalogdog",
+      "barangay": "Tibungco",
+      "topic": "Emergency funds",
+      "message": "If something unexpected happens, I have nothing set aside.",
+      "createdAt": "2026-12-08T01:27:00Z",
+      "status": "unanswered"
+    },
+    {
+      "id": "H006",
+      "memberId": "M040",
+      "name": "Virgilio Sabanal",
+      "barangay": "Katipunan",
+      "topic": "Late payment",
+      "message": "I am behind on my loan payment. Can we talk about how to catch up?",
+      "createdAt": "2026-12-07T09:59:00Z",
+      "status": "unanswered"
+    },
+    {
+      "id": "H005",
+      "memberId": "M171",
+      "name": "Ernesto Nacua",
+      "barangay": "Tibungco",
+      "topic": "Daily expenses",
+      "message": "My income has not been enough for our daily expenses lately.",
+      "createdAt": "2026-12-07T09:35:00Z",
+      "status": "answered"
+    },
+    {
+      "id": "H004",
+      "memberId": "M001",
+      "name": "Evelyn Alcantara",
+      "barangay": "Tibungco",
+      "topic": "Savings goal",
+      "message": "I want to save for a goal next year. Which account fits?",
+      "createdAt": "2026-12-05T07:09:00Z",
+      "status": "answered"
+    },
+    {
+      "id": "H003",
+      "memberId": "M044",
+      "name": "Evelyn Sarmiento",
+      "barangay": "Katipunan",
+      "topic": "Low savings",
+      "message": "I have very little saved right now. What can I start with?",
+      "createdAt": "2026-12-02T05:05:00Z",
+      "status": "answered"
+    },
+    {
+      "id": "H002",
+      "memberId": "M178",
+      "name": "Liza Bacalso",
+      "barangay": "Waan",
+      "topic": "Savings goal",
+      "message": "Can someone help me plan my savings?",
+      "createdAt": "2026-12-01T09:14:00Z",
+      "status": "answered"
+    },
+    {
+      "id": "H001",
+      "memberId": "M098",
+      "name": "Reynaldo Sarmiento",
+      "barangay": "Tibungco",
+      "topic": "Late payment",
+      "message": "I missed a payment and I am not sure what to do next.",
+      "createdAt": "2026-12-01T05:23:00Z",
+      "status": "answered"
+    }
+  ]
+}

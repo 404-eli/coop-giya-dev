@@ -1,5 +1,6 @@
 """Write the engine results as JSON for the dashboard, in data/engine/:
-members.json (one record per member) and summary.json (branch and map counts).
+members.json (one record per member), summary.json (branch and map counts), and
+help.json (the made up help requests from data/synthetic/data/help_requests.csv).
 
 Run from the repo folder:  python -m scoring.export
 
@@ -23,6 +24,8 @@ TRUTH = ROOT / "data" / "synthetic" / "truth"
 CSV = ROOT / "scoring" / "out" / "member_scores.csv"
 OUT = ROOT / "data" / "engine" / "members.json"
 SUMMARY = ROOT / "data" / "engine" / "summary.json"
+HELP = ROOT / "data" / "engine" / "help.json"
+HELP_CSV = DATA / "help_requests.csv"
 
 # PSGC codes (region, province, city) as used by the map files in public/geo/.
 CITY_CODES = {"Davao City": (1100000000, 1102400000, 1130700000)}
@@ -104,11 +107,30 @@ def percent(part, total):
     return int(100 * part / total + 0.5)
 
 
-def summary(records):
+def help_requests(records, rows):
+    """The requests with each member's name and barangay, newest first."""
+    members = {r["id"]: r for r in records}
+    found = [
+        {
+            "id": row["request_id"],
+            "memberId": row["member_id"],
+            "name": members[row["member_id"]]["name"],
+            "barangay": members[row["member_id"]]["barangay"],
+            "topic": row["topic"],
+            "message": row["message"],
+            "createdAt": row["created_at"],
+            "status": row["status"],
+        }
+        for row in rows
+    ]
+    return sorted(found, key=lambda r: r["createdAt"], reverse=True)
+
+
+def summary(records, requests):
     """The stat card and coverage figures, counted from the member records.
 
     "Surveyed" means a survey of any age. There are no earlier figures to compare
-    with and no help requests, so the change notes are blank and help is None.
+    with, so the change notes are blank.
     """
     tags = [r["tags"][0] for r in records]
     surveyed = [r for r in records if r["basis"] != "credit only"]
@@ -121,7 +143,8 @@ def summary(records):
     stats = {
         "fragileCount": tags.count("Fragile"), "fragileChange": "",
         "surveyedPct": percent(len(surveyed), len(records)), "surveyedChange": "",
-        "helpCount": None, "helpUnanswered": 0,
+        "helpCount": len(requests),
+        "helpUnanswered": sum(r["status"] == "unanswered" for r in requests),
         "healthyCount": tags.count("Healthy"), "healthyChange": "",
     }
     return {"stats": stats, "coverage": coverage}
@@ -176,11 +199,13 @@ def main():
     homes = pd.read_csv(DATA / "members.csv", usecols=["barangay", "branch"]).merge(
         barangays[["barangay", "city"]], on="barangay", how="left", validate="many_to_one")
     branches = dict(zip(homes.branch, homes.city))
+    requests = help_requests(records, pd.read_csv(HELP_CSV).to_dict("records"))
     OUT.parent.mkdir(parents=True, exist_ok=True)
     content = {"synthetic": True, "note": NOTE, "asOf": credit.ASOF, "data": records}
     write_json(OUT, content)
-    write_json(SUMMARY, {"synthetic": True, "note": NOTE, "asOf": credit.ASOF, **summary(records),
+    write_json(SUMMARY, {"synthetic": True, "note": NOTE, "asOf": credit.ASOF, **summary(records, requests),
                          **areas(records, barangays.to_dict("records"), branches)})
+    write_json(HELP, {"synthetic": True, "note": NOTE, "asOf": credit.ASOF, "data": requests})
     print(f"Scores match {CSV.name}. Wrote {len(records)} members to {OUT.relative_to(ROOT)}.")
 
 

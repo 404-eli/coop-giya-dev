@@ -1,0 +1,16 @@
+request_id,member_id,topic,message,created_at,status
+H015,M150,Daily expenses,I need help budgeting for food and bills.,2026-12-12T08:40:00Z,unanswered
+H014,M167,Daily expenses,I keep running short before the month ends.,2026-12-11T09:19:00Z,unanswered
+H013,M202,Low savings,Can someone show me how to build my savings back up?,2026-12-09T09:56:00Z,unanswered
+H012,M029,Emergency funds,I am worried about what we would do if someone got sick.,2026-12-09T08:18:00Z,unanswered
+H011,M148,Late payment,Can I get more time to pay the amount that is overdue?,2026-12-09T04:54:00Z,unanswered
+H010,M200,Late payment,"I want to settle what I owe, but not all at once. Is that possible?",2026-12-08T08:33:00Z,unanswered
+H009,M121,Emergency funds,How can I prepare for an emergency? I am not ready for one.,2026-12-08T06:58:00Z,unanswered
+H008,M124,Low savings,I find it hard to keep money in savings. Is there a smaller way to begin?,2026-12-08T06:05:00Z,unanswered
+H007,M134,Emergency funds,"If something unexpected happens, I have nothing set aside.",2026-12-08T01:27:00Z,unanswered
+H006,M040,Late payment,I am behind on my loan payment. Can we talk about how to catch up?,2026-12-07T09:59:00Z,unanswered
+H005,M171,Daily expenses,My income has not been enough for our daily expenses lately.,2026-12-07T09:35:00Z,answered
+H004,M001,Savings goal,I want to save for a goal next year. Which account fits?,2026-12-05T07:09:00Z,answered
+H003,M044,Low savings,I have very little saved right now. What can I start with?,2026-12-02T05:05:00Z,answered
+H002,M178,Savings goal,Can someone help me plan my savings?,2026-12-01T09:14:00Z,answered
+H001,M098,Late payment,I missed a payment and I am not sure what to do next.,2026-12-01T05:23:00Z,answered

@@ -8,10 +8,13 @@ type HelpRequestItemProps = {
   request: HelpRequest;
   /** The time to measure "ago" from, in milliseconds. Comes from the page. */
   now: number;
+  /** Leave both out to hide the buttons that change a request. */
+  onAnswer?: () => void;
+  onUndo?: () => void;
 };
 
-// The two buttons do nothing yet (plan section 12).
-export default function HelpRequestItem({ request, now }: HelpRequestItemProps) {
+// Book a visit and Reply in the app do nothing yet (plan section 12).
+export default function HelpRequestItem({ request, now, onAnswer, onUndo }: HelpRequestItemProps) {
   const { name, barangay, topic, message, createdAt, status } = request;
 
   return (
@@ -42,6 +45,16 @@ export default function HelpRequestItem({ request, now }: HelpRequestItemProps) 
           Book a visit
         </Button>
         <Button aria-label={`Reply in the app to ${name}`}>Reply in the app</Button>
+        {onAnswer ? (
+          <Button onClick={onAnswer} aria-label={`Mark the request from ${name} as answered`}>
+            Mark answered
+          </Button>
+        ) : null}
+        {onUndo ? (
+          <Button onClick={onUndo} aria-label={`Mark the request from ${name} as unanswered`}>
+            Undo answered
+          </Button>
+        ) : null}
       </div>
     </li>
   );

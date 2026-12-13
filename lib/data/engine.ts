@@ -1,7 +1,8 @@
 // Scoring engine data source. Reads the files in data/engine/, written by
 // `python -m scoring.export`. All of it is synthetic. Only lib/data may import it.
-// Reasons and notes are fixed sentences filled in by scoring/notes.py. The engine
-// has no score history or staff records yet, so those stay empty.
+// Reasons and notes are fixed sentences filled in by scoring/notes.py. Help requests
+// are made up by scoring/help_requests.py. The engine has no score history or staff
+// records yet, so those stay empty.
 // Nothing here is taken from the sample files.
 
 import type {
@@ -17,6 +18,7 @@ import type {
   Stats,
 } from "@/lib/types";
 
+import helpFile from "@/data/engine/help.json";
 import membersFile from "@/data/engine/members.json";
 import summaryFile from "@/data/engine/summary.json";
 
@@ -54,8 +56,9 @@ export async function getMember(id: string): Promise<MemberDetail | null> {
   return { ...toRow(record), transactionSummary, surveyNote, recommendations: [] };
 }
 
+/** Newest first. */
 export async function getHelpRequests(): Promise<HelpRequest[]> {
-  return [];
+  return structuredClone(helpFile.data) as HelpRequest[];
 }
 
 export async function getDidItWork(): Promise<{

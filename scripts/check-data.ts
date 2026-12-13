@@ -12,6 +12,7 @@ import * as live from "../lib/data/live";
 import * as engine from "../lib/data/engine";
 import { applyView, DEFAULT_VIEW, type BoardView } from "../lib/boardView";
 import { formatTimeAgo } from "../lib/format";
+import { applyChanges, NO_CHANGES } from "../lib/helpStore";
 import * as sample from "../lib/data/sample";
 import type {
   AreaStat,
@@ -398,7 +399,24 @@ async function main() {
     }));
   check("engine map: one branch, in the city with the members",
     (await engine.getBranches()).length === 1 && (await engine.getBranches())[0].cityPsgc === points[0].cityPsgc);
-  check("engine gives no sample help requests", engineStats.helpCount === null && (await engine.getHelpRequests()).length === 0);
+  const asked = await engine.getHelpRequests();
+  report("engine getHelpRequests: HelpRequest[]", each(asked, vHelp, "help"));
+  check("engine help: counts match the stat card",
+    engineStats.helpCount === asked.length && engineStats.helpUnanswered === asked.filter((h) => h.status === "unanswered").length);
+  check("engine help: name and barangay match the member",
+    asked.every((h) => engineBoard.some((r) => r.id === h.memberId && r.name === h.name && r.barangay === h.barangay)));
+  check("engine help: newest first, one per member",
+    asked.every((h, i) => i === 0 || Date.parse(asked[i - 1].createdAt) >= Date.parse(h.createdAt)) &&
+    new Set(asked.map((h) => h.memberId)).size === asked.length);
+  const reasonOf = (id: string) => engineBoard.find((r) => r.id === id)!.reasonShort;
+  check("engine help: late payment and low savings requests match the member's figures",
+    asked.filter((h) => h.topic === "Late payment").every((h) => reasonOf(h.memberId).includes("overdue.")) &&
+    asked.filter((h) => h.topic === "Low savings").every((h) => reasonOf(h.memberId).includes("Savings cover under 1 month")));
+  const open = asked.find((h) => h.status === "unanswered")!;
+  const after = applyChanges(asked, { answered: [open.id], added: [{ ...open, id: "local-1" }] });
+  check("help changes: a logged request is listed first and a marked one reads answered",
+    after.length === asked.length + 1 && after[0].id === "local-1" &&
+    after.find((h) => h.id === open.id)!.status === "answered" && applyChanges(asked, NO_CHANGES).length === asked.length);
 
   console.log("\nlib/data/index.ts follows the switch");
   const asLive = process.argv.includes("--live-index");
