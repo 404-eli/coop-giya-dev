@@ -1,0 +1,69 @@
+// Scoring engine data source. Reads data/engine/members.json, written by
+// `python -m scoring.export`. All of it is synthetic. Only lib/data may import it.
+// The engine has no tags, reasons, history, or staff records yet, so those stay
+// empty. Nothing here is taken from the sample files.
+
+import type {
+  AreaStat,
+  Branch,
+  CoverageRow,
+  DidItWorkSummary,
+  HelpRequest,
+  MemberDetail,
+  MemberRow,
+  ProductResult,
+  Stats,
+} from "@/lib/types";
+
+import membersFile from "@/data/engine/members.json";
+
+/** The date the scores were worked out for. */
+export const asOf: string = membersFile.asOf;
+
+type EngineRecord = Omit<MemberRow, "tags" | "scoreChange" | "reasonShort">;
+
+const records = membersFile.data as EngineRecord[];
+
+function toRow(record: EngineRecord): MemberRow {
+  return { ...structuredClone(record), tags: [], scoreChange: null, reasonShort: "" };
+}
+
+/** null until the stat cards are built from engine data. */
+export async function getStats(): Promise<Stats | null> {
+  return null;
+}
+
+/** Every member, in the order of the file (by member id). */
+export async function getBoard(): Promise<MemberRow[]> {
+  return records.map(toRow);
+}
+
+/** Returns null when there is no member with this id. */
+export async function getMember(id: string): Promise<MemberDetail | null> {
+  const record = records.find((r) => r.id === id);
+  if (!record) return null;
+  return { ...toRow(record), transactionSummary: "", surveyNote: "", recommendations: [] };
+}
+
+export async function getHelpRequests(): Promise<HelpRequest[]> {
+  return [];
+}
+
+export async function getDidItWork(): Promise<{
+  summary: DidItWorkSummary;
+  products: ProductResult[];
+}> {
+  throw new Error("The scoring engine has no results for this yet.");
+}
+
+export async function getCoverage(): Promise<CoverageRow[]> {
+  return [];
+}
+
+export async function getAreaStats(): Promise<AreaStat[]> {
+  return [];
+}
+
+export async function getBranches(): Promise<Branch[]> {
+  return [];
+}

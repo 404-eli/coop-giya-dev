@@ -9,6 +9,7 @@ import { readFileSync, readdirSync } from "node:fs";
 import { join } from "node:path";
 
 import * as live from "../lib/data/live";
+import * as engine from "../lib/data/engine";
 import { formatTimeAgo } from "../lib/format";
 import * as sample from "../lib/data/sample";
 import type {
@@ -76,18 +77,31 @@ function vStats(x: unknown, p = "Stats"): string[] {
 
 const ROW_KEYS = ["id", "name", "occupation", "barangay", "tags", "scoreParts", "scoreChange", "lastSurveyDate", "reasonShort"];
 
+// Scoring engine fields: allowed, not required.
+const ENGINE_KEYS = ["overallScore", "creditScore", "surveyScore", "basis", "limitedHistory", "partDates"];
+const PART_KEYS = ["dayToDay", "resilience", "goals", "confidence"];
+const orNull = (test: (x: unknown) => boolean) => (x: unknown) => x === null || test(x);
+
 function vRow(x: unknown, p = "MemberRow", extra: string[] = []): string[] {
   const e: string[] = [];
-  keys(x, [...ROW_KEYS, ...extra], p, e);
+  keys(x, [...ROW_KEYS, ...extra], p, e, ENGINE_KEYS);
   for (const k of ["id", "name", "occupation", "barangay", "reasonShort"]) field(x, k, isStr, "a string", p, e);
-  field(x, "scoreChange", isNum, "a number", p, e);
+  field(x, "scoreChange", orNull(isNum), "null or a number", p, e);
+  for (const k of ["overallScore", "creditScore"]) field(x, k, score, "a number from 0 to 100", p, e);
+  field(x, "surveyScore", orNull(score), "null or a number from 0 to 100", p, e);
+  field(x, "basis", oneOf("credit only", "credit + old survey", "credit + recent survey"), "a known basis", p, e);
+  field(x, "limitedHistory", (v) => typeof v === "boolean", "true or false", p, e);
+  if (isObj(x) && "partDates" in x) {
+    keys(x.partDates, PART_KEYS, `${p}.partDates`, e);
+    for (const k of PART_KEYS) field(x.partDates, k, orNull(isIsoDate), "null or an ISO date", `${p}.partDates`, e);
+  }
   field(x, "lastSurveyDate", (v) => v === null || isIsoDate(v), "null or an ISO date", p, e);
   if (isObj(x)) {
     const tags = x.tags;
     if (!Array.isArray(tags) || !tags.every(oneOf("Fragile", "Exposed", "Surveyed", "Estimated")) || new Set(tags).size !== tags.length)
       e.push(`${p}.tags should be a list of unique Fragile, Exposed, Surveyed, or Estimated`);
-    keys(x.scoreParts, ["dayToDay", "resilience", "goals", "confidence"], `${p}.scoreParts`, e);
-    for (const k of ["dayToDay", "resilience", "goals", "confidence"]) field(x.scoreParts, k, score, "a number from 0 to 100", `${p}.scoreParts`, e);
+    keys(x.scoreParts, PART_KEYS, `${p}.scoreParts`, e);
+    for (const k of PART_KEYS) field(x.scoreParts, k, orNull(score), "null or a number from 0 to 100", `${p}.scoreParts`, e);
   }
   return e;
 }
@@ -319,6 +333,18 @@ async function main() {
     check(`live.${name}`, message === "Not connected yet.", message);
   }
 
+  console.log("\nThe scoring engine export");
+  const engineBoard = await engine.getBoard();
+  report("engine getBoard: MemberRow[]", each(engineBoard, vRow, "engine"));
+  check("engine getBoard: 225 members, ids are unique", engineBoard.length === 225 && new Set(engineBoard.map((r) => r.id)).size === 225);
+  check("engine: a blank part has no date, a scored part has one",
+    engineBoard.every((r) => PART_KEYS.every((k) => (r.scoreParts[k as keyof MemberRow["scoreParts"]] === null) === (r.partDates![k as keyof MemberRow["scoreParts"]] === null))));
+  check("engine: credit only means no survey score, parts, or date",
+    engineBoard.every((r) => r.basis !== "credit only" || (r.surveyScore === null && r.lastSurveyDate === null && Object.values(r.scoreParts).every((v) => v === null))));
+  report("engine getMember: MemberDetail", vDetail(await engine.getMember("M080")));
+  check("engine getMember: unknown id gives null", (await engine.getMember("m1")) === null);
+  check("engine gives no sample figures", (await engine.getStats()) === null && (await engine.getHelpRequests()).length === 0 && (await engine.getCoverage()).length === 0);
+
   console.log("\nlib/data/index.ts follows the switch");
   const asLive = process.argv.includes("--live-index");
   const index = await import("../lib/data/index");
@@ -329,7 +355,7 @@ async function main() {
   } else {
     check("default uses sample data", index.usingSampleData && JSON.stringify(await index.getStats()) === JSON.stringify(stats));
     const child = spawnSync(process.execPath, [...process.execArgv, process.argv[1], "--live-index"], {
-      env: { ...process.env, NEXT_PUBLIC_USE_SAMPLE_DATA: "false" },
+      env: { ...process.env, NEXT_PUBLIC_USE_SAMPLE_DATA: "false", NEXT_PUBLIC_DATA_SOURCE: "" },
       encoding: "utf8",
     });
     const lines = (child.stdout || "").split("\n").filter((l) => l.includes("NEXT_PUBLIC_USE_SAMPLE_DATA=false"));

@@ -1,0 +1,5407 @@
+{
+  "synthetic": true,
+  "note": "SYNTHETIC DATA. Written by scoring/export.py for a class demo. No real person or record.",
+  "asOf": "2026-11-30",
+  "data": [
+    {
+      "id": "M001",
+      "name": "Evelyn Alcantara",
+      "occupation": "Market vendor",
+      "barangay": "Tibungco",
+      "basis": "credit + recent survey",
+      "overallScore": 83,
+      "creditScore": 97,
+      "surveyScore": 68,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": 75,
+        "resilience": null,
+        "goals": 56,
+        "confidence": 74
+      },
+      "partDates": {
+        "dayToDay": "2026-03-07",
+        "resilience": null,
+        "goals": "2026-11-11",
+        "confidence": "2026-11-11"
+      },
+      "lastSurveyDate": "2026-11-11"
+    },
+    {
+      "id": "M002",
+      "name": "Alberto Tabada",
+      "occupation": "Banana farmworker",
+      "barangay": "Katipunan",
+      "basis": "credit only",
+      "overallScore": 99,
+      "creditScore": 99,
+      "surveyScore": null,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M003",
+      "name": "Rowena Dalogdog",
+      "occupation": "Fisherfolk",
+      "barangay": "Tibungco",
+      "basis": "credit + recent survey",
+      "overallScore": 56,
+      "creditScore": 87,
+      "surveyScore": 25,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": 65,
+        "resilience": 8,
+        "goals": 2,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": "2026-09-18",
+        "resilience": "2026-09-18",
+        "goals": "2025-12-29",
+        "confidence": null
+      },
+      "lastSurveyDate": "2026-09-18"
+    },
+    {
+      "id": "M004",
+      "name": "Rolando Echavez",
+      "occupation": "Salaried employee",
+      "barangay": "Waan",
+      "basis": "credit only",
+      "overallScore": 98,
+      "creditScore": 98,
+      "surveyScore": null,
+      "limitedHistory": true,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M005",
+      "name": "Efren Ocampo",
+      "occupation": "Banana farmworker",
+      "barangay": "Salvacion",
+      "basis": "credit + recent survey",
+      "overallScore": 84,
+      "creditScore": 99,
+      "surveyScore": 70,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": 81,
+        "goals": 58,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": "2026-10-12",
+        "goals": "2026-10-12",
+        "confidence": null
+      },
+      "lastSurveyDate": "2026-10-12"
+    },
+    {
+      "id": "M006",
+      "name": "Virgilio Bendijo",
+      "occupation": "Banana farmworker",
+      "barangay": "Katipunan",
+      "basis": "credit + recent survey",
+      "overallScore": 91,
+      "creditScore": 96,
+      "surveyScore": 86,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": 98,
+        "resilience": 72,
+        "goals": 89,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": "2026-09-10",
+        "resilience": "2026-09-10",
+        "goals": "2026-09-10",
+        "confidence": null
+      },
+      "lastSurveyDate": "2026-09-10"
+    },
+    {
+      "id": "M007",
+      "name": "Arnel Lapinig",
+      "occupation": "Banana farmworker",
+      "barangay": "Waan",
+      "basis": "credit + old survey",
+      "overallScore": 70,
+      "creditScore": 96,
+      "surveyScore": 45,
+      "limitedHistory": true,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": 82,
+        "confidence": 8
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": "2025-12-09",
+        "confidence": "2025-12-09"
+      },
+      "lastSurveyDate": "2025-12-09"
+    },
+    {
+      "id": "M008",
+      "name": "Reynaldo Panganiban",
+      "occupation": "Rice or corn farmer",
+      "barangay": "Mandug",
+      "basis": "credit + recent survey",
+      "overallScore": 73,
+      "creditScore": 95,
+      "surveyScore": 52,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": 73,
+        "resilience": 30,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": "2026-11-17",
+        "resilience": "2026-11-17",
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": "2026-11-17"
+    },
+    {
+      "id": "M009",
+      "name": "Ernesto Orbeta",
+      "occupation": "Rice or corn farmer",
+      "barangay": "Waan",
+      "basis": "credit + recent survey",
+      "overallScore": 74,
+      "creditScore": 92,
+      "surveyScore": 57,
+      "limitedHistory": true,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": 57,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": "2026-10-31",
+        "confidence": null
+      },
+      "lastSurveyDate": "2026-10-31"
+    },
+    {
+      "id": "M010",
+      "name": "Wilson Villanueva",
+      "occupation": "Rice or corn farmer",
+      "barangay": "Mandug",
+      "basis": "credit only",
+      "overallScore": 92,
+      "creditScore": 92,
+      "surveyScore": null,
+      "limitedHistory": true,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M011",
+      "name": "Rosa Ocampo",
+      "occupation": "Market vendor",
+      "barangay": "Bangkas Heights",
+      "basis": "credit + recent survey",
+      "overallScore": 77,
+      "creditScore": 74,
+      "surveyScore": 79,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": 72,
+        "resilience": 68,
+        "goals": 78,
+        "confidence": 99
+      },
+      "partDates": {
+        "dayToDay": "2026-01-07",
+        "resilience": "2026-10-30",
+        "goals": "2026-10-30",
+        "confidence": "2026-10-30"
+      },
+      "lastSurveyDate": "2026-10-30"
+    },
+    {
+      "id": "M012",
+      "name": "Grace Yap",
+      "occupation": "Market vendor",
+      "barangay": "Katipunan",
+      "basis": "credit + recent survey",
+      "overallScore": 89,
+      "creditScore": 99,
+      "surveyScore": 78,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": 77,
+        "resilience": 58,
+        "goals": null,
+        "confidence": 100
+      },
+      "partDates": {
+        "dayToDay": "2026-10-30",
+        "resilience": "2026-10-30",
+        "goals": null,
+        "confidence": "2026-10-30"
+      },
+      "lastSurveyDate": "2026-10-30"
+    },
+    {
+      "id": "M013",
+      "name": "Cristina Quijano",
+      "occupation": "Market vendor",
+      "barangay": "Katipunan",
+      "basis": "credit + recent survey",
+      "overallScore": 67,
+      "creditScore": 95,
+      "surveyScore": 40,
+      "limitedHistory": true,
+      "scoreParts": {
+        "dayToDay": 29,
+        "resilience": 56,
+        "goals": 1,
+        "confidence": 73
+      },
+      "partDates": {
+        "dayToDay": "2026-09-08",
+        "resilience": "2026-09-08",
+        "goals": "2026-09-08",
+        "confidence": "2026-09-08"
+      },
+      "lastSurveyDate": "2026-09-08"
+    },
+    {
+      "id": "M014",
+      "name": "Reynaldo Rebollos",
+      "occupation": "Rice or corn farmer",
+      "barangay": "Mandug",
+      "basis": "credit + recent survey",
+      "overallScore": 80,
+      "creditScore": 93,
+      "surveyScore": 67,
+      "limitedHistory": true,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": 94,
+        "goals": 67,
+        "confidence": 39
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": "2026-10-31",
+        "goals": "2026-10-31",
+        "confidence": "2026-10-31"
+      },
+      "lastSurveyDate": "2026-10-31"
+    },
+    {
+      "id": "M015",
+      "name": "Juan Cabahug",
+      "occupation": "Banana farmworker",
+      "barangay": "Mandug",
+      "basis": "credit + recent survey",
+      "overallScore": 90,
+      "creditScore": 96,
+      "surveyScore": 84,
+      "limitedHistory": true,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": 90,
+        "confidence": 77
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": "2026-09-07",
+        "confidence": "2026-09-07"
+      },
+      "lastSurveyDate": "2026-09-07"
+    },
+    {
+      "id": "M016",
+      "name": "Renato Cabahug",
+      "occupation": "Rice or corn farmer",
+      "barangay": "Waan",
+      "basis": "credit + recent survey",
+      "overallScore": 72,
+      "creditScore": 91,
+      "surveyScore": 54,
+      "limitedHistory": true,
+      "scoreParts": {
+        "dayToDay": 2,
+        "resilience": 70,
+        "goals": 89,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": "2026-07-18",
+        "resilience": "2026-11-07",
+        "goals": "2026-11-07",
+        "confidence": null
+      },
+      "lastSurveyDate": "2026-11-07"
+    },
+    {
+      "id": "M017",
+      "name": "Vilma Cagas",
+      "occupation": "Rice or corn farmer",
+      "barangay": "Katipunan",
+      "basis": "credit only",
+      "overallScore": 93,
+      "creditScore": 93,
+      "surveyScore": null,
+      "limitedHistory": true,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M018",
+      "name": "Analyn Gabutan",
+      "occupation": "Market vendor",
+      "barangay": "Tibungco",
+      "basis": "credit + recent survey",
+      "overallScore": 72,
+      "creditScore": 81,
+      "surveyScore": 63,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": 89,
+        "resilience": 84,
+        "goals": 73,
+        "confidence": 5
+      },
+      "partDates": {
+        "dayToDay": "2026-09-15",
+        "resilience": "2026-09-15",
+        "goals": "2026-09-15",
+        "confidence": "2026-08-05"
+      },
+      "lastSurveyDate": "2026-09-15"
+    },
+    {
+      "id": "M019",
+      "name": "Ariel Mendoza",
+      "occupation": "Market vendor",
+      "barangay": "Mandug",
+      "basis": "credit + recent survey",
+      "overallScore": 82,
+      "creditScore": 98,
+      "surveyScore": 66,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": 2,
+        "resilience": null,
+        "goals": 99,
+        "confidence": 98
+      },
+      "partDates": {
+        "dayToDay": "2026-10-13",
+        "resilience": null,
+        "goals": "2026-10-13",
+        "confidence": "2026-10-13"
+      },
+      "lastSurveyDate": "2026-10-13"
+    },
+    {
+      "id": "M020",
+      "name": "Rosa Dumalagan",
+      "occupation": "Sari-sari store owner",
+      "barangay": "Cabantian",
+      "basis": "credit + recent survey",
+      "overallScore": 96,
+      "creditScore": 96,
+      "surveyScore": 97,
+      "limitedHistory": true,
+      "scoreParts": {
+        "dayToDay": 99,
+        "resilience": 99,
+        "goals": null,
+        "confidence": 93
+      },
+      "partDates": {
+        "dayToDay": "2026-05-16",
+        "resilience": "2026-10-10",
+        "goals": null,
+        "confidence": "2026-10-10"
+      },
+      "lastSurveyDate": "2026-10-10"
+    },
+    {
+      "id": "M021",
+      "name": "Daisy Abellana",
+      "occupation": "Salaried employee",
+      "barangay": "Salvacion",
+      "basis": "credit only",
+      "overallScore": 99,
+      "creditScore": 99,
+      "surveyScore": null,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M022",
+      "name": "Perla Tabada",
+      "occupation": "Fisherfolk",
+      "barangay": "Tibungco",
+      "basis": "credit only",
+      "overallScore": 85,
+      "creditScore": 85,
+      "surveyScore": null,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M023",
+      "name": "Danilo Ceniza",
+      "occupation": "Banana farmworker",
+      "barangay": "Katipunan",
+      "basis": "credit + old survey",
+      "overallScore": 64,
+      "creditScore": 90,
+      "surveyScore": 38,
+      "limitedHistory": true,
+      "scoreParts": {
+        "dayToDay": 52,
+        "resilience": 7,
+        "goals": 83,
+        "confidence": 9
+      },
+      "partDates": {
+        "dayToDay": "2026-08-27",
+        "resilience": "2026-04-04",
+        "goals": "2026-08-27",
+        "confidence": "2026-08-27"
+      },
+      "lastSurveyDate": "2026-08-27"
+    },
+    {
+      "id": "M024",
+      "name": "Analyn Uy",
+      "occupation": "Sari-sari store owner",
+      "barangay": "Bangkas Heights",
+      "basis": "credit only",
+      "overallScore": 99,
+      "creditScore": 99,
+      "surveyScore": null,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M025",
+      "name": "Arnel Espinosa",
+      "occupation": "Fisherfolk",
+      "barangay": "Tibungco",
+      "basis": "credit only",
+      "overallScore": 85,
+      "creditScore": 85,
+      "surveyScore": null,
+      "limitedHistory": true,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M026",
+      "name": "Joey Lumapas",
+      "occupation": "Banana farmworker",
+      "barangay": "Waan",
+      "basis": "credit only",
+      "overallScore": 97,
+      "creditScore": 97,
+      "surveyScore": null,
+      "limitedHistory": true,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M027",
+      "name": "Ariel Relampagos",
+      "occupation": "Market vendor",
+      "barangay": "Bangkas Heights",
+      "basis": "credit only",
+      "overallScore": 97,
+      "creditScore": 97,
+      "surveyScore": null,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M028",
+      "name": "Jerry Pacquiao",
+      "occupation": "Rice or corn farmer",
+      "barangay": "Mandug",
+      "basis": "credit only",
+      "overallScore": 91,
+      "creditScore": 91,
+      "surveyScore": null,
+      "limitedHistory": true,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M029",
+      "name": "Liza Santos",
+      "occupation": "Salaried employee",
+      "barangay": "Waan",
+      "basis": "credit + old survey",
+      "overallScore": 36,
+      "creditScore": 63,
+      "surveyScore": 8,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": 8,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": "2026-06-13",
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": "2026-06-13"
+    },
+    {
+      "id": "M030",
+      "name": "Rodel Tumulak",
+      "occupation": "Fisherfolk",
+      "barangay": "Salvacion",
+      "basis": "credit + old survey",
+      "overallScore": 53,
+      "creditScore": 84,
+      "surveyScore": 23,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": 21,
+        "resilience": 43,
+        "goals": 4,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": "2026-04-18",
+        "resilience": "2026-04-18",
+        "goals": "2026-04-18",
+        "confidence": null
+      },
+      "lastSurveyDate": "2026-04-18"
+    },
+    {
+      "id": "M031",
+      "name": "Editha Solano",
+      "occupation": "Market vendor",
+      "barangay": "Bangkas Heights",
+      "basis": "credit + recent survey",
+      "overallScore": 94,
+      "creditScore": 99,
+      "surveyScore": 88,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": 76,
+        "resilience": null,
+        "goals": 91,
+        "confidence": 98
+      },
+      "partDates": {
+        "dayToDay": "2026-11-11",
+        "resilience": null,
+        "goals": "2026-11-11",
+        "confidence": "2026-11-11"
+      },
+      "lastSurveyDate": "2026-11-11"
+    },
+    {
+      "id": "M032",
+      "name": "Juan Bacalso",
+      "occupation": "Banana farmworker",
+      "barangay": "Mandug",
+      "basis": "credit only",
+      "overallScore": 96,
+      "creditScore": 96,
+      "surveyScore": null,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M033",
+      "name": "Joey Pelayo",
+      "occupation": "Banana farmworker",
+      "barangay": "Bangkas Heights",
+      "basis": "credit + old survey",
+      "overallScore": 46,
+      "creditScore": 66,
+      "surveyScore": 26,
+      "limitedHistory": true,
+      "scoreParts": {
+        "dayToDay": 3,
+        "resilience": null,
+        "goals": 70,
+        "confidence": 6
+      },
+      "partDates": {
+        "dayToDay": "2026-08-13",
+        "resilience": null,
+        "goals": "2026-08-13",
+        "confidence": "2026-08-13"
+      },
+      "lastSurveyDate": "2026-08-13"
+    },
+    {
+      "id": "M034",
+      "name": "Juvy Lumapas",
+      "occupation": "Sari-sari store owner",
+      "barangay": "Katipunan",
+      "basis": "credit + old survey",
+      "overallScore": 96,
+      "creditScore": 98,
+      "surveyScore": 93,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": 97,
+        "resilience": null,
+        "goals": 94,
+        "confidence": 88
+      },
+      "partDates": {
+        "dayToDay": "2025-12-01",
+        "resilience": null,
+        "goals": "2026-01-31",
+        "confidence": "2026-01-31"
+      },
+      "lastSurveyDate": "2026-01-31"
+    },
+    {
+      "id": "M035",
+      "name": "Daisy Enriquez",
+      "occupation": "Sari-sari store owner",
+      "barangay": "Salvacion",
+      "basis": "credit only",
+      "overallScore": 94,
+      "creditScore": 94,
+      "surveyScore": null,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M036",
+      "name": "Juvy Alcantara",
+      "occupation": "Market vendor",
+      "barangay": "Mandug",
+      "basis": "credit only",
+      "overallScore": 90,
+      "creditScore": 90,
+      "surveyScore": null,
+      "limitedHistory": true,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M037",
+      "name": "Rhea Pelayo",
+      "occupation": "Sari-sari store owner",
+      "barangay": "Bangkas Heights",
+      "basis": "credit only",
+      "overallScore": 86,
+      "creditScore": 86,
+      "surveyScore": null,
+      "limitedHistory": true,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M038",
+      "name": "Renato Garcia",
+      "occupation": "Banana farmworker",
+      "barangay": "Katipunan",
+      "basis": "credit + recent survey",
+      "overallScore": 90,
+      "creditScore": 98,
+      "surveyScore": 82,
+      "limitedHistory": true,
+      "scoreParts": {
+        "dayToDay": 83,
+        "resilience": null,
+        "goals": 80,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": "2026-09-04",
+        "resilience": null,
+        "goals": "2026-09-04",
+        "confidence": null
+      },
+      "lastSurveyDate": "2026-09-04"
+    },
+    {
+      "id": "M039",
+      "name": "Efren Lapinig",
+      "occupation": "Banana farmworker",
+      "barangay": "Waan",
+      "basis": "credit only",
+      "overallScore": 50,
+      "creditScore": 50,
+      "surveyScore": null,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M040",
+      "name": "Virgilio Sabanal",
+      "occupation": "Sari-sari store owner",
+      "barangay": "Katipunan",
+      "basis": "credit + recent survey",
+      "overallScore": 77,
+      "creditScore": 63,
+      "surveyScore": 91,
+      "limitedHistory": true,
+      "scoreParts": {
+        "dayToDay": 95,
+        "resilience": 89,
+        "goals": 88,
+        "confidence": 91
+      },
+      "partDates": {
+        "dayToDay": "2026-11-28",
+        "resilience": "2026-10-06",
+        "goals": "2026-11-28",
+        "confidence": "2026-11-28"
+      },
+      "lastSurveyDate": "2026-11-28"
+    },
+    {
+      "id": "M041",
+      "name": "Lilibeth Lapinig",
+      "occupation": "Sari-sari store owner",
+      "barangay": "Waan",
+      "basis": "credit + old survey",
+      "overallScore": 77,
+      "creditScore": 96,
+      "surveyScore": 58,
+      "limitedHistory": true,
+      "scoreParts": {
+        "dayToDay": 4,
+        "resilience": 90,
+        "goals": null,
+        "confidence": 79
+      },
+      "partDates": {
+        "dayToDay": "2026-08-07",
+        "resilience": "2026-08-07",
+        "goals": null,
+        "confidence": "2026-08-07"
+      },
+      "lastSurveyDate": "2026-08-07"
+    },
+    {
+      "id": "M042",
+      "name": "Allan Garcia",
+      "occupation": "Fisherfolk",
+      "barangay": "Tibungco",
+      "basis": "credit + old survey",
+      "overallScore": 70,
+      "creditScore": 49,
+      "surveyScore": 92,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": 92
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": "2026-07-14"
+      },
+      "lastSurveyDate": "2026-07-14"
+    },
+    {
+      "id": "M043",
+      "name": "Arnel Santos",
+      "occupation": "Rice or corn farmer",
+      "barangay": "Waan",
+      "basis": "credit only",
+      "overallScore": 92,
+      "creditScore": 92,
+      "surveyScore": null,
+      "limitedHistory": true,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M044",
+      "name": "Evelyn Sarmiento",
+      "occupation": "Market vendor",
+      "barangay": "Katipunan",
+      "basis": "credit only",
+      "overallScore": 82,
+      "creditScore": 82,
+      "surveyScore": null,
+      "limitedHistory": true,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M045",
+      "name": "Melvin Magbanua",
+      "occupation": "Fisherfolk",
+      "barangay": "Tibungco",
+      "basis": "credit + old survey",
+      "overallScore": 88,
+      "creditScore": 99,
+      "surveyScore": 78,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": 58,
+        "resilience": 76,
+        "goals": null,
+        "confidence": 99
+      },
+      "partDates": {
+        "dayToDay": "2026-03-09",
+        "resilience": "2026-03-09",
+        "goals": null,
+        "confidence": "2026-03-09"
+      },
+      "lastSurveyDate": "2026-03-09"
+    },
+    {
+      "id": "M046",
+      "name": "Ramil Tabada",
+      "occupation": "Salaried employee",
+      "barangay": "Tibungco",
+      "basis": "credit only",
+      "overallScore": 92,
+      "creditScore": 92,
+      "surveyScore": null,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M047",
+      "name": "Rommel Nacua",
+      "occupation": "Fisherfolk",
+      "barangay": "Salvacion",
+      "basis": "credit + recent survey",
+      "overallScore": 65,
+      "creditScore": 69,
+      "surveyScore": 61,
+      "limitedHistory": true,
+      "scoreParts": {
+        "dayToDay": 20,
+        "resilience": 77,
+        "goals": 53,
+        "confidence": 94
+      },
+      "partDates": {
+        "dayToDay": "2026-11-13",
+        "resilience": "2026-04-17",
+        "goals": "2026-11-13",
+        "confidence": "2026-11-13"
+      },
+      "lastSurveyDate": "2026-11-13"
+    },
+    {
+      "id": "M048",
+      "name": "Arnel Macaraeg",
+      "occupation": "Banana farmworker",
+      "barangay": "Waan",
+      "basis": "credit only",
+      "overallScore": 99,
+      "creditScore": 99,
+      "surveyScore": null,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M049",
+      "name": "Melvin Quijano",
+      "occupation": "Salaried employee",
+      "barangay": "Cabantian",
+      "basis": "credit + recent survey",
+      "overallScore": 76,
+      "creditScore": 97,
+      "surveyScore": 56,
+      "limitedHistory": true,
+      "scoreParts": {
+        "dayToDay": 91,
+        "resilience": 63,
+        "goals": 26,
+        "confidence": 42
+      },
+      "partDates": {
+        "dayToDay": "2026-03-26",
+        "resilience": "2026-09-01",
+        "goals": "2026-09-01",
+        "confidence": "2026-09-01"
+      },
+      "lastSurveyDate": "2026-09-01"
+    },
+    {
+      "id": "M050",
+      "name": "Divina Espinosa",
+      "occupation": "Market vendor",
+      "barangay": "Waan",
+      "basis": "credit + old survey",
+      "overallScore": 98,
+      "creditScore": 97,
+      "surveyScore": 99,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": 98,
+        "resilience": 99,
+        "goals": 100,
+        "confidence": 99
+      },
+      "partDates": {
+        "dayToDay": "2026-05-10",
+        "resilience": "2026-05-10",
+        "goals": "2026-05-10",
+        "confidence": "2026-05-10"
+      },
+      "lastSurveyDate": "2026-05-10"
+    },
+    {
+      "id": "M051",
+      "name": "Jenny Relampagos",
+      "occupation": "Salaried employee",
+      "barangay": "Katipunan",
+      "basis": "credit + recent survey",
+      "overallScore": 96,
+      "creditScore": 98,
+      "surveyScore": 94,
+      "limitedHistory": true,
+      "scoreParts": {
+        "dayToDay": 95,
+        "resilience": 97,
+        "goals": 93,
+        "confidence": 91
+      },
+      "partDates": {
+        "dayToDay": "2026-11-18",
+        "resilience": "2026-09-25",
+        "goals": "2026-11-18",
+        "confidence": "2026-09-25"
+      },
+      "lastSurveyDate": "2026-11-18"
+    },
+    {
+      "id": "M052",
+      "name": "Lorna Ibarra",
+      "occupation": "Banana farmworker",
+      "barangay": "Mandug",
+      "basis": "credit + old survey",
+      "overallScore": 93,
+      "creditScore": 98,
+      "surveyScore": 89,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": 86,
+        "resilience": null,
+        "goals": 91,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": "2026-03-24",
+        "resilience": null,
+        "goals": "2026-07-13",
+        "confidence": null
+      },
+      "lastSurveyDate": "2026-07-13"
+    },
+    {
+      "id": "M053",
+      "name": "Charito Lumapas",
+      "occupation": "Sari-sari store owner",
+      "barangay": "Waan",
+      "basis": "credit only",
+      "overallScore": 97,
+      "creditScore": 97,
+      "surveyScore": null,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M054",
+      "name": "Charito Dela",
+      "occupation": "Market vendor",
+      "barangay": "Bangkas Heights",
+      "basis": "credit + recent survey",
+      "overallScore": 96,
+      "creditScore": 98,
+      "surveyScore": 93,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": 98,
+        "resilience": 78,
+        "goals": 99,
+        "confidence": 97
+      },
+      "partDates": {
+        "dayToDay": "2026-07-21",
+        "resilience": "2026-09-04",
+        "goals": "2026-07-21",
+        "confidence": "2026-09-04"
+      },
+      "lastSurveyDate": "2026-09-04"
+    },
+    {
+      "id": "M055",
+      "name": "Wilson Sabanal",
+      "occupation": "Salaried employee",
+      "barangay": "Cabantian",
+      "basis": "credit + recent survey",
+      "overallScore": 75,
+      "creditScore": 97,
+      "surveyScore": 53,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": 75,
+        "goals": 6,
+        "confidence": 77
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": "2026-09-14",
+        "goals": "2026-06-10",
+        "confidence": "2026-06-10"
+      },
+      "lastSurveyDate": "2026-09-14"
+    },
+    {
+      "id": "M056",
+      "name": "Arnel Zamora",
+      "occupation": "Rice or corn farmer",
+      "barangay": "Mandug",
+      "basis": "credit only",
+      "overallScore": 99,
+      "creditScore": 99,
+      "surveyScore": null,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M057",
+      "name": "Ronnie Relampagos",
+      "occupation": "Fisherfolk",
+      "barangay": "Salvacion",
+      "basis": "credit + recent survey",
+      "overallScore": 75,
+      "creditScore": 91,
+      "surveyScore": 60,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": 31,
+        "resilience": null,
+        "goals": null,
+        "confidence": 88
+      },
+      "partDates": {
+        "dayToDay": "2026-11-14",
+        "resilience": null,
+        "goals": null,
+        "confidence": "2026-11-14"
+      },
+      "lastSurveyDate": "2026-11-14"
+    },
+    {
+      "id": "M058",
+      "name": "Cristina Espinosa",
+      "occupation": "Market vendor",
+      "barangay": "Katipunan",
+      "basis": "credit + recent survey",
+      "overallScore": 71,
+      "creditScore": 66,
+      "surveyScore": 76,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": 86,
+        "resilience": 65,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": "2026-11-05",
+        "resilience": "2026-11-05",
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": "2026-11-05"
+    },
+    {
+      "id": "M059",
+      "name": "Ronnie Nacua",
+      "occupation": "Fisherfolk",
+      "barangay": "Salvacion",
+      "basis": "credit + recent survey",
+      "overallScore": 76,
+      "creditScore": 92,
+      "surveyScore": 60,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": 84,
+        "goals": 2,
+        "confidence": 93
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": "2026-10-18",
+        "goals": "2026-10-18",
+        "confidence": "2026-10-18"
+      },
+      "lastSurveyDate": "2026-10-18"
+    },
+    {
+      "id": "M060",
+      "name": "Divina Magbanua",
+      "occupation": "Fisherfolk",
+      "barangay": "Tibungco",
+      "basis": "credit only",
+      "overallScore": 61,
+      "creditScore": 61,
+      "surveyScore": null,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M061",
+      "name": "Arnel Enriquez",
+      "occupation": "Salaried employee",
+      "barangay": "Bangkas Heights",
+      "basis": "credit + recent survey",
+      "overallScore": 88,
+      "creditScore": 96,
+      "surveyScore": 80,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": 72,
+        "resilience": 62,
+        "goals": 86,
+        "confidence": 99
+      },
+      "partDates": {
+        "dayToDay": "2026-11-09",
+        "resilience": "2026-11-09",
+        "goals": "2026-11-09",
+        "confidence": "2026-11-09"
+      },
+      "lastSurveyDate": "2026-11-09"
+    },
+    {
+      "id": "M062",
+      "name": "Lorna Villanueva",
+      "occupation": "Market vendor",
+      "barangay": "Katipunan",
+      "basis": "credit only",
+      "overallScore": 97,
+      "creditScore": 97,
+      "surveyScore": null,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M063",
+      "name": "Reynaldo Tumulak",
+      "occupation": "Salaried employee",
+      "barangay": "Tibungco",
+      "basis": "credit + recent survey",
+      "overallScore": 86,
+      "creditScore": 80,
+      "surveyScore": 93,
+      "limitedHistory": true,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": 93,
+        "goals": 88,
+        "confidence": 98
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": "2026-11-14",
+        "goals": "2026-11-14",
+        "confidence": "2026-11-14"
+      },
+      "lastSurveyDate": "2026-11-14"
+    },
+    {
+      "id": "M064",
+      "name": "Reynaldo Abellana",
+      "occupation": "Market vendor",
+      "barangay": "Waan",
+      "basis": "credit only",
+      "overallScore": 99,
+      "creditScore": 99,
+      "surveyScore": null,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M065",
+      "name": "Juvy Monteza",
+      "occupation": "Market vendor",
+      "barangay": "Cabantian",
+      "basis": "credit + old survey",
+      "overallScore": 87,
+      "creditScore": 99,
+      "surveyScore": 76,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": 99,
+        "resilience": 68,
+        "goals": 62,
+        "confidence": 74
+      },
+      "partDates": {
+        "dayToDay": "2026-07-11",
+        "resilience": "2026-07-11",
+        "goals": "2026-07-11",
+        "confidence": "2026-07-11"
+      },
+      "lastSurveyDate": "2026-07-11"
+    },
+    {
+      "id": "M066",
+      "name": "Jomar Yap",
+      "occupation": "Fisherfolk",
+      "barangay": "Salvacion",
+      "basis": "credit only",
+      "overallScore": 84,
+      "creditScore": 84,
+      "surveyScore": null,
+      "limitedHistory": true,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M067",
+      "name": "Glenda Santos",
+      "occupation": "Salaried employee",
+      "barangay": "Salvacion",
+      "basis": "credit only",
+      "overallScore": 96,
+      "creditScore": 96,
+      "surveyScore": null,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M068",
+      "name": "Rolando Alcantara",
+      "occupation": "Banana farmworker",
+      "barangay": "Mandug",
+      "basis": "credit only",
+      "overallScore": 69,
+      "creditScore": 69,
+      "surveyScore": null,
+      "limitedHistory": true,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M069",
+      "name": "Mario Mendoza",
+      "occupation": "Rice or corn farmer",
+      "barangay": "Mandug",
+      "basis": "credit only",
+      "overallScore": 94,
+      "creditScore": 94,
+      "surveyScore": null,
+      "limitedHistory": true,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M070",
+      "name": "Jose Dalogdog",
+      "occupation": "Rice or corn farmer",
+      "barangay": "Waan",
+      "basis": "credit + recent survey",
+      "overallScore": 89,
+      "creditScore": 95,
+      "surveyScore": 84,
+      "limitedHistory": true,
+      "scoreParts": {
+        "dayToDay": 55,
+        "resilience": 99,
+        "goals": null,
+        "confidence": 97
+      },
+      "partDates": {
+        "dayToDay": "2026-09-23",
+        "resilience": "2026-09-23",
+        "goals": null,
+        "confidence": "2026-09-23"
+      },
+      "lastSurveyDate": "2026-09-23"
+    },
+    {
+      "id": "M071",
+      "name": "Joey Rebollos",
+      "occupation": "Salaried employee",
+      "barangay": "Katipunan",
+      "basis": "credit only",
+      "overallScore": 64,
+      "creditScore": 64,
+      "surveyScore": null,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M072",
+      "name": "Boyet Echavez",
+      "occupation": "Rice or corn farmer",
+      "barangay": "Waan",
+      "basis": "credit only",
+      "overallScore": 71,
+      "creditScore": 71,
+      "surveyScore": null,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M073",
+      "name": "Jocelyn Mendoza",
+      "occupation": "Banana farmworker",
+      "barangay": "Tibungco",
+      "basis": "credit only",
+      "overallScore": 98,
+      "creditScore": 98,
+      "surveyScore": null,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M074",
+      "name": "Maricel Salazar",
+      "occupation": "Salaried employee",
+      "barangay": "Salvacion",
+      "basis": "credit only",
+      "overallScore": 99,
+      "creditScore": 99,
+      "surveyScore": null,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M075",
+      "name": "Precy Ramos",
+      "occupation": "Sari-sari store owner",
+      "barangay": "Waan",
+      "basis": "credit + old survey",
+      "overallScore": 80,
+      "creditScore": 81,
+      "surveyScore": 80,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": 76,
+        "resilience": 61,
+        "goals": 88,
+        "confidence": 93
+      },
+      "partDates": {
+        "dayToDay": "2026-08-26",
+        "resilience": "2026-08-26",
+        "goals": "2026-08-26",
+        "confidence": "2026-06-04"
+      },
+      "lastSurveyDate": "2026-08-26"
+    },
+    {
+      "id": "M076",
+      "name": "Grace Monteza",
+      "occupation": "Market vendor",
+      "barangay": "Cabantian",
+      "basis": "credit only",
+      "overallScore": 98,
+      "creditScore": 98,
+      "surveyScore": null,
+      "limitedHistory": true,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M077",
+      "name": "Norma Sumalinog",
+      "occupation": "Salaried employee",
+      "barangay": "Cabantian",
+      "basis": "credit + recent survey",
+      "overallScore": 95,
+      "creditScore": 95,
+      "surveyScore": 95,
+      "limitedHistory": true,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": 94,
+        "goals": null,
+        "confidence": 96
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": "2026-10-19",
+        "goals": null,
+        "confidence": "2026-10-19"
+      },
+      "lastSurveyDate": "2026-10-19"
+    },
+    {
+      "id": "M078",
+      "name": "Rowena Bacalso",
+      "occupation": "Banana farmworker",
+      "barangay": "Mandug",
+      "basis": "credit + old survey",
+      "overallScore": 90,
+      "creditScore": 98,
+      "surveyScore": 83,
+      "limitedHistory": true,
+      "scoreParts": {
+        "dayToDay": 99,
+        "resilience": null,
+        "goals": 67,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": "2026-08-31",
+        "resilience": null,
+        "goals": "2026-08-31",
+        "confidence": null
+      },
+      "lastSurveyDate": "2026-08-31"
+    },
+    {
+      "id": "M079",
+      "name": "Jose Dumalagan",
+      "occupation": "Banana farmworker",
+      "barangay": "Mandug",
+      "basis": "credit only",
+      "overallScore": 98,
+      "creditScore": 98,
+      "surveyScore": null,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M080",
+      "name": "Marilou Bantayan",
+      "occupation": "Fisherfolk",
+      "barangay": "Tibungco",
+      "basis": "credit + recent survey",
+      "overallScore": 79,
+      "creditScore": 99,
+      "surveyScore": 59,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": 6,
+        "resilience": 48,
+        "goals": 86,
+        "confidence": 94
+      },
+      "partDates": {
+        "dayToDay": "2026-10-21",
+        "resilience": "2026-10-21",
+        "goals": "2026-06-05",
+        "confidence": "2026-10-21"
+      },
+      "lastSurveyDate": "2026-10-21"
+    },
+    {
+      "id": "M081",
+      "name": "Jose Quijano",
+      "occupation": "Fisherfolk",
+      "barangay": "Tibungco",
+      "basis": "credit + recent survey",
+      "overallScore": 46,
+      "creditScore": 54,
+      "surveyScore": 39,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": 29,
+        "resilience": 29,
+        "goals": 74,
+        "confidence": 23
+      },
+      "partDates": {
+        "dayToDay": "2026-11-13",
+        "resilience": "2026-11-13",
+        "goals": "2026-11-13",
+        "confidence": "2026-11-13"
+      },
+      "lastSurveyDate": "2026-11-13"
+    },
+    {
+      "id": "M082",
+      "name": "Joel Mendoza",
+      "occupation": "Fisherfolk",
+      "barangay": "Tibungco",
+      "basis": "credit only",
+      "overallScore": 85,
+      "creditScore": 85,
+      "surveyScore": null,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M083",
+      "name": "Ramil Rebollos",
+      "occupation": "Fisherfolk",
+      "barangay": "Waan",
+      "basis": "credit + old survey",
+      "overallScore": 79,
+      "creditScore": 89,
+      "surveyScore": 69,
+      "limitedHistory": true,
+      "scoreParts": {
+        "dayToDay": 53,
+        "resilience": 99,
+        "goals": 26,
+        "confidence": 99
+      },
+      "partDates": {
+        "dayToDay": "2026-07-10",
+        "resilience": "2026-07-10",
+        "goals": "2026-07-10",
+        "confidence": "2026-07-10"
+      },
+      "lastSurveyDate": "2026-07-10"
+    },
+    {
+      "id": "M084",
+      "name": "Dennis Panganiban",
+      "occupation": "Rice or corn farmer",
+      "barangay": "Waan",
+      "basis": "credit only",
+      "overallScore": 96,
+      "creditScore": 96,
+      "surveyScore": null,
+      "limitedHistory": true,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M085",
+      "name": "Arlene Espinosa",
+      "occupation": "Market vendor",
+      "barangay": "Bangkas Heights",
+      "basis": "credit + recent survey",
+      "overallScore": 94,
+      "creditScore": 97,
+      "surveyScore": 90,
+      "limitedHistory": true,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": 81,
+        "goals": null,
+        "confidence": 99
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": "2026-11-18",
+        "goals": null,
+        "confidence": "2026-11-18"
+      },
+      "lastSurveyDate": "2026-11-18"
+    },
+    {
+      "id": "M086",
+      "name": "Jerry Cagas",
+      "occupation": "Salaried employee",
+      "barangay": "Tibungco",
+      "basis": "credit only",
+      "overallScore": 99,
+      "creditScore": 99,
+      "surveyScore": null,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M087",
+      "name": "Maria Rebollos",
+      "occupation": "Sari-sari store owner",
+      "barangay": "Cabantian",
+      "basis": "credit + recent survey",
+      "overallScore": 90,
+      "creditScore": 99,
+      "surveyScore": 81,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": 55,
+        "resilience": 90,
+        "goals": 98,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": "2026-10-05",
+        "resilience": "2026-10-05",
+        "goals": "2026-10-05",
+        "confidence": null
+      },
+      "lastSurveyDate": "2026-10-05"
+    },
+    {
+      "id": "M088",
+      "name": "Cristina Sarmiento",
+      "occupation": "Sari-sari store owner",
+      "barangay": "Bangkas Heights",
+      "basis": "credit + recent survey",
+      "overallScore": 82,
+      "creditScore": 99,
+      "surveyScore": 66,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": 76,
+        "resilience": 78,
+        "goals": 12,
+        "confidence": 98
+      },
+      "partDates": {
+        "dayToDay": "2026-11-17",
+        "resilience": "2026-10-07",
+        "goals": "2026-11-17",
+        "confidence": "2026-11-17"
+      },
+      "lastSurveyDate": "2026-11-17"
+    },
+    {
+      "id": "M089",
+      "name": "Reynaldo Flores",
+      "occupation": "Market vendor",
+      "barangay": "Cabantian",
+      "basis": "credit + old survey",
+      "overallScore": 74,
+      "creditScore": 66,
+      "surveyScore": 81,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": 85,
+        "resilience": 96,
+        "goals": 62,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": "2026-02-09",
+        "resilience": "2026-02-09",
+        "goals": "2026-02-09",
+        "confidence": null
+      },
+      "lastSurveyDate": "2026-02-09"
+    },
+    {
+      "id": "M090",
+      "name": "Ariel Panganiban",
+      "occupation": "Banana farmworker",
+      "barangay": "Katipunan",
+      "basis": "credit only",
+      "overallScore": 87,
+      "creditScore": 87,
+      "surveyScore": null,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M091",
+      "name": "Nenita Dumalagan",
+      "occupation": "Sari-sari store owner",
+      "barangay": "Mandug",
+      "basis": "credit + old survey",
+      "overallScore": 77,
+      "creditScore": 99,
+      "surveyScore": 56,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": 51,
+        "resilience": 82,
+        "goals": 34,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": "2026-02-04",
+        "resilience": "2026-02-04",
+        "goals": "2026-02-04",
+        "confidence": null
+      },
+      "lastSurveyDate": "2026-02-04"
+    },
+    {
+      "id": "M092",
+      "name": "Mylene Garcia",
+      "occupation": "Salaried employee",
+      "barangay": "Tibungco",
+      "basis": "credit only",
+      "overallScore": 97,
+      "creditScore": 97,
+      "surveyScore": null,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M093",
+      "name": "Efren Villanueva",
+      "occupation": "Rice or corn farmer",
+      "barangay": "Mandug",
+      "basis": "credit + old survey",
+      "overallScore": 84,
+      "creditScore": 96,
+      "surveyScore": 72,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": 54,
+        "resilience": 36,
+        "goals": 99,
+        "confidence": 97
+      },
+      "partDates": {
+        "dayToDay": "2026-05-20",
+        "resilience": "2025-12-02",
+        "goals": "2025-12-02",
+        "confidence": "2026-05-20"
+      },
+      "lastSurveyDate": "2026-05-20"
+    },
+    {
+      "id": "M094",
+      "name": "Liza Flores",
+      "occupation": "Market vendor",
+      "barangay": "Mandug",
+      "basis": "credit only",
+      "overallScore": 74,
+      "creditScore": 74,
+      "surveyScore": null,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M095",
+      "name": "Dennis Cagas",
+      "occupation": "Rice or corn farmer",
+      "barangay": "Waan",
+      "basis": "credit only",
+      "overallScore": 94,
+      "creditScore": 94,
+      "surveyScore": null,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M096",
+      "name": "Liza Monteza",
+      "occupation": "Salaried employee",
+      "barangay": "Tibungco",
+      "basis": "credit + old survey",
+      "overallScore": 87,
+      "creditScore": 98,
+      "surveyScore": 76,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": 84,
+        "resilience": 79,
+        "goals": 94,
+        "confidence": 48
+      },
+      "partDates": {
+        "dayToDay": "2026-02-27",
+        "resilience": "2026-02-27",
+        "goals": "2026-01-02",
+        "confidence": "2026-02-27"
+      },
+      "lastSurveyDate": "2026-02-27"
+    },
+    {
+      "id": "M097",
+      "name": "Jocelyn Sabanal",
+      "occupation": "Market vendor",
+      "barangay": "Cabantian",
+      "basis": "credit only",
+      "overallScore": 99,
+      "creditScore": 99,
+      "surveyScore": null,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M098",
+      "name": "Reynaldo Sarmiento",
+      "occupation": "Market vendor",
+      "barangay": "Tibungco",
+      "basis": "credit only",
+      "overallScore": 81,
+      "creditScore": 81,
+      "surveyScore": null,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M099",
+      "name": "Juan Pelayo",
+      "occupation": "Fisherfolk",
+      "barangay": "Tibungco",
+      "basis": "credit only",
+      "overallScore": 70,
+      "creditScore": 70,
+      "surveyScore": null,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M100",
+      "name": "Boyet Cagas",
+      "occupation": "Market vendor",
+      "barangay": "Bangkas Heights",
+      "basis": "credit + old survey",
+      "overallScore": 42,
+      "creditScore": 43,
+      "surveyScore": 41,
+      "limitedHistory": true,
+      "scoreParts": {
+        "dayToDay": 7,
+        "resilience": 16,
+        "goals": 55,
+        "confidence": 84
+      },
+      "partDates": {
+        "dayToDay": "2025-12-21",
+        "resilience": "2026-02-26",
+        "goals": "2026-02-26",
+        "confidence": "2026-02-26"
+      },
+      "lastSurveyDate": "2026-02-26"
+    },
+    {
+      "id": "M101",
+      "name": "Nenita Cabahug",
+      "occupation": "Market vendor",
+      "barangay": "Katipunan",
+      "basis": "credit only",
+      "overallScore": 99,
+      "creditScore": 99,
+      "surveyScore": null,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M102",
+      "name": "Rodel Canillo",
+      "occupation": "Sari-sari store owner",
+      "barangay": "Cabantian",
+      "basis": "credit + recent survey",
+      "overallScore": 66,
+      "creditScore": 75,
+      "surveyScore": 58,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": 25,
+        "resilience": 48,
+        "goals": 65,
+        "confidence": 93
+      },
+      "partDates": {
+        "dayToDay": "2026-11-06",
+        "resilience": "2026-11-06",
+        "goals": "2026-11-06",
+        "confidence": "2026-11-06"
+      },
+      "lastSurveyDate": "2026-11-06"
+    },
+    {
+      "id": "M103",
+      "name": "Analyn Dumalagan",
+      "occupation": "Banana farmworker",
+      "barangay": "Cabantian",
+      "basis": "credit + recent survey",
+      "overallScore": 99,
+      "creditScore": 99,
+      "surveyScore": 99,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": 99,
+        "goals": 99,
+        "confidence": 99
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": "2026-09-30",
+        "goals": "2026-09-30",
+        "confidence": "2026-09-30"
+      },
+      "lastSurveyDate": "2026-09-30"
+    },
+    {
+      "id": "M104",
+      "name": "Arnel Sarmiento",
+      "occupation": "Salaried employee",
+      "barangay": "Bangkas Heights",
+      "basis": "credit + recent survey",
+      "overallScore": 83,
+      "creditScore": 98,
+      "surveyScore": 68,
+      "limitedHistory": true,
+      "scoreParts": {
+        "dayToDay": 95,
+        "resilience": 99,
+        "goals": 73,
+        "confidence": 5
+      },
+      "partDates": {
+        "dayToDay": "2026-08-21",
+        "resilience": "2026-11-21",
+        "goals": "2026-11-21",
+        "confidence": "2026-08-21"
+      },
+      "lastSurveyDate": "2026-11-21"
+    },
+    {
+      "id": "M105",
+      "name": "Dennis Monteza",
+      "occupation": "Rice or corn farmer",
+      "barangay": "Waan",
+      "basis": "credit + old survey",
+      "overallScore": 87,
+      "creditScore": 94,
+      "surveyScore": 81,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": 96,
+        "resilience": 48,
+        "goals": null,
+        "confidence": 98
+      },
+      "partDates": {
+        "dayToDay": "2025-12-08",
+        "resilience": "2025-12-08",
+        "goals": null,
+        "confidence": "2025-12-08"
+      },
+      "lastSurveyDate": "2025-12-08"
+    },
+    {
+      "id": "M106",
+      "name": "Charito Alcantara",
+      "occupation": "Rice or corn farmer",
+      "barangay": "Waan",
+      "basis": "credit + recent survey",
+      "overallScore": 84,
+      "creditScore": 80,
+      "surveyScore": 88,
+      "limitedHistory": true,
+      "scoreParts": {
+        "dayToDay": 78,
+        "resilience": 72,
+        "goals": 100,
+        "confidence": 100
+      },
+      "partDates": {
+        "dayToDay": "2026-09-24",
+        "resilience": "2026-04-19",
+        "goals": "2026-09-24",
+        "confidence": "2026-09-24"
+      },
+      "lastSurveyDate": "2026-09-24"
+    },
+    {
+      "id": "M107",
+      "name": "Efren Flores",
+      "occupation": "Banana farmworker",
+      "barangay": "Mandug",
+      "basis": "credit + old survey",
+      "overallScore": 91,
+      "creditScore": 99,
+      "surveyScore": 83,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": 70,
+        "resilience": 97,
+        "goals": 75,
+        "confidence": 90
+      },
+      "partDates": {
+        "dayToDay": "2026-05-13",
+        "resilience": "2026-05-13",
+        "goals": "2026-05-13",
+        "confidence": "2026-05-13"
+      },
+      "lastSurveyDate": "2026-05-13"
+    },
+    {
+      "id": "M108",
+      "name": "Josefina Flores",
+      "occupation": "Market vendor",
+      "barangay": "Mandug",
+      "basis": "credit only",
+      "overallScore": 96,
+      "creditScore": 96,
+      "surveyScore": null,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M109",
+      "name": "Cristina Dumalagan",
+      "occupation": "Rice or corn farmer",
+      "barangay": "Waan",
+      "basis": "credit only",
+      "overallScore": 95,
+      "creditScore": 95,
+      "surveyScore": null,
+      "limitedHistory": true,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M110",
+      "name": "Maria Relampagos",
+      "occupation": "Sari-sari store owner",
+      "barangay": "Katipunan",
+      "basis": "credit + recent survey",
+      "overallScore": 92,
+      "creditScore": 97,
+      "surveyScore": 88,
+      "limitedHistory": true,
+      "scoreParts": {
+        "dayToDay": 94,
+        "resilience": 99,
+        "goals": 58,
+        "confidence": 100
+      },
+      "partDates": {
+        "dayToDay": "2026-11-16",
+        "resilience": "2026-11-16",
+        "goals": "2026-11-16",
+        "confidence": "2026-11-16"
+      },
+      "lastSurveyDate": "2026-11-16"
+    },
+    {
+      "id": "M111",
+      "name": "Maria Monteza",
+      "occupation": "Banana farmworker",
+      "barangay": "Katipunan",
+      "basis": "credit + old survey",
+      "overallScore": 91,
+      "creditScore": 97,
+      "surveyScore": 85,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": 83,
+        "goals": 74,
+        "confidence": 99
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": "2025-12-25",
+        "goals": "2025-12-25",
+        "confidence": "2025-12-25"
+      },
+      "lastSurveyDate": "2025-12-25"
+    },
+    {
+      "id": "M112",
+      "name": "Vilma Bacalso",
+      "occupation": "Sari-sari store owner",
+      "barangay": "Waan",
+      "basis": "credit only",
+      "overallScore": 99,
+      "creditScore": 99,
+      "surveyScore": null,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M113",
+      "name": "Mario Espinosa",
+      "occupation": "Salaried employee",
+      "barangay": "Tibungco",
+      "basis": "credit only",
+      "overallScore": 72,
+      "creditScore": 72,
+      "surveyScore": null,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M114",
+      "name": "Noel Cagas",
+      "occupation": "Sari-sari store owner",
+      "barangay": "Bangkas Heights",
+      "basis": "credit + old survey",
+      "overallScore": 88,
+      "creditScore": 99,
+      "surveyScore": 77,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": 95,
+        "goals": 98,
+        "confidence": 38
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": "2026-07-17",
+        "goals": "2026-07-17",
+        "confidence": "2026-07-17"
+      },
+      "lastSurveyDate": "2026-07-17"
+    },
+    {
+      "id": "M115",
+      "name": "Rolando Enriquez",
+      "occupation": "Rice or corn farmer",
+      "barangay": "Mandug",
+      "basis": "credit only",
+      "overallScore": 93,
+      "creditScore": 93,
+      "surveyScore": null,
+      "limitedHistory": true,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M116",
+      "name": "Maria Pacquiao",
+      "occupation": "Rice or corn farmer",
+      "barangay": "Mandug",
+      "basis": "credit only",
+      "overallScore": 74,
+      "creditScore": 74,
+      "surveyScore": null,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M117",
+      "name": "Ronnie Canillo",
+      "occupation": "Salaried employee",
+      "barangay": "Salvacion",
+      "basis": "credit + old survey",
+      "overallScore": 87,
+      "creditScore": 99,
+      "surveyScore": 75,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": 49,
+        "resilience": 60,
+        "goals": 95,
+        "confidence": 95
+      },
+      "partDates": {
+        "dayToDay": "2026-03-29",
+        "resilience": "2026-03-29",
+        "goals": "2025-12-27",
+        "confidence": "2026-03-29"
+      },
+      "lastSurveyDate": "2026-03-29"
+    },
+    {
+      "id": "M118",
+      "name": "Dindo Cagas",
+      "occupation": "Banana farmworker",
+      "barangay": "Bangkas Heights",
+      "basis": "credit only",
+      "overallScore": 96,
+      "creditScore": 96,
+      "surveyScore": null,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M119",
+      "name": "Cristina Yap",
+      "occupation": "Rice or corn farmer",
+      "barangay": "Waan",
+      "basis": "credit only",
+      "overallScore": 92,
+      "creditScore": 92,
+      "surveyScore": null,
+      "limitedHistory": true,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M120",
+      "name": "Liza Relampagos",
+      "occupation": "Banana farmworker",
+      "barangay": "Mandug",
+      "basis": "credit only",
+      "overallScore": 93,
+      "creditScore": 93,
+      "surveyScore": null,
+      "limitedHistory": true,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M121",
+      "name": "Grace Orbeta",
+      "occupation": "Sari-sari store owner",
+      "barangay": "Waan",
+      "basis": "credit + recent survey",
+      "overallScore": 53,
+      "creditScore": 53,
+      "surveyScore": 52,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": 13,
+        "resilience": 3,
+        "goals": 94,
+        "confidence": 99
+      },
+      "partDates": {
+        "dayToDay": "2026-11-23",
+        "resilience": "2026-11-23",
+        "goals": "2026-11-23",
+        "confidence": "2026-11-23"
+      },
+      "lastSurveyDate": "2026-11-23"
+    },
+    {
+      "id": "M122",
+      "name": "Lilibeth Panganiban",
+      "occupation": "Market vendor",
+      "barangay": "Katipunan",
+      "basis": "credit only",
+      "overallScore": 98,
+      "creditScore": 98,
+      "surveyScore": null,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M123",
+      "name": "Imelda Garcia",
+      "occupation": "Market vendor",
+      "barangay": "Salvacion",
+      "basis": "credit only",
+      "overallScore": 99,
+      "creditScore": 99,
+      "surveyScore": null,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M124",
+      "name": "Dennis Santos",
+      "occupation": "Fisherfolk",
+      "barangay": "Salvacion",
+      "basis": "credit + recent survey",
+      "overallScore": 84,
+      "creditScore": 87,
+      "surveyScore": 81,
+      "limitedHistory": true,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": 96,
+        "goals": 48,
+        "confidence": 98
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": "2026-09-19",
+        "goals": "2026-09-19",
+        "confidence": "2026-09-19"
+      },
+      "lastSurveyDate": "2026-09-19"
+    },
+    {
+      "id": "M125",
+      "name": "Marites Rebollos",
+      "occupation": "Market vendor",
+      "barangay": "Cabantian",
+      "basis": "credit + old survey",
+      "overallScore": 77,
+      "creditScore": 98,
+      "surveyScore": 57,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": 98,
+        "resilience": 48,
+        "goals": 68,
+        "confidence": 13
+      },
+      "partDates": {
+        "dayToDay": "2026-08-02",
+        "resilience": "2026-02-07",
+        "goals": "2026-08-02",
+        "confidence": "2026-08-02"
+      },
+      "lastSurveyDate": "2026-08-02"
+    },
+    {
+      "id": "M126",
+      "name": "Jose Lapinig",
+      "occupation": "Rice or corn farmer",
+      "barangay": "Katipunan",
+      "basis": "credit + recent survey",
+      "overallScore": 76,
+      "creditScore": 93,
+      "surveyScore": 59,
+      "limitedHistory": true,
+      "scoreParts": {
+        "dayToDay": 76,
+        "resilience": null,
+        "goals": null,
+        "confidence": 42
+      },
+      "partDates": {
+        "dayToDay": "2026-09-04",
+        "resilience": null,
+        "goals": null,
+        "confidence": "2026-09-04"
+      },
+      "lastSurveyDate": "2026-09-04"
+    },
+    {
+      "id": "M127",
+      "name": "Mario Canillo",
+      "occupation": "Market vendor",
+      "barangay": "Katipunan",
+      "basis": "credit + recent survey",
+      "overallScore": 66,
+      "creditScore": 62,
+      "surveyScore": 70,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": 70,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": "2026-09-03",
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": "2026-09-03"
+    },
+    {
+      "id": "M128",
+      "name": "Noel Pelayo",
+      "occupation": "Banana farmworker",
+      "barangay": "Salvacion",
+      "basis": "credit + recent survey",
+      "overallScore": 87,
+      "creditScore": 94,
+      "surveyScore": 81,
+      "limitedHistory": true,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": 99,
+        "goals": 93,
+        "confidence": 50
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": "2026-10-23",
+        "goals": "2026-10-23",
+        "confidence": "2026-10-23"
+      },
+      "lastSurveyDate": "2026-10-23"
+    },
+    {
+      "id": "M129",
+      "name": "Josefina Dela",
+      "occupation": "Salaried employee",
+      "barangay": "Cabantian",
+      "basis": "credit only",
+      "overallScore": 99,
+      "creditScore": 99,
+      "surveyScore": null,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M130",
+      "name": "Rosa Monteza",
+      "occupation": "Salaried employee",
+      "barangay": "Cabantian",
+      "basis": "credit only",
+      "overallScore": 99,
+      "creditScore": 99,
+      "surveyScore": null,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M131",
+      "name": "Divina Salazar",
+      "occupation": "Banana farmworker",
+      "barangay": "Mandug",
+      "basis": "credit only",
+      "overallScore": 45,
+      "creditScore": 45,
+      "surveyScore": null,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M132",
+      "name": "Glenda Toledo",
+      "occupation": "Market vendor",
+      "barangay": "Bangkas Heights",
+      "basis": "credit + recent survey",
+      "overallScore": 66,
+      "creditScore": 90,
+      "surveyScore": 43,
+      "limitedHistory": true,
+      "scoreParts": {
+        "dayToDay": 95,
+        "resilience": 31,
+        "goals": null,
+        "confidence": 3
+      },
+      "partDates": {
+        "dayToDay": "2026-10-22",
+        "resilience": "2026-10-22",
+        "goals": null,
+        "confidence": "2026-10-22"
+      },
+      "lastSurveyDate": "2026-10-22"
+    },
+    {
+      "id": "M133",
+      "name": "Evelyn Lumapas",
+      "occupation": "Market vendor",
+      "barangay": "Tibungco",
+      "basis": "credit + recent survey",
+      "overallScore": 78,
+      "creditScore": 98,
+      "surveyScore": 57,
+      "limitedHistory": true,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": 72,
+        "goals": 1,
+        "confidence": 99
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": "2026-09-06",
+        "goals": "2026-09-06",
+        "confidence": "2026-09-06"
+      },
+      "lastSurveyDate": "2026-09-06"
+    },
+    {
+      "id": "M134",
+      "name": "Rolando Dalogdog",
+      "occupation": "Fisherfolk",
+      "barangay": "Tibungco",
+      "basis": "credit + old survey",
+      "overallScore": 48,
+      "creditScore": 84,
+      "surveyScore": 11,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": 9,
+        "resilience": 10,
+        "goals": 25,
+        "confidence": 1
+      },
+      "partDates": {
+        "dayToDay": "2026-08-23",
+        "resilience": "2026-08-23",
+        "goals": "2026-08-23",
+        "confidence": "2026-08-23"
+      },
+      "lastSurveyDate": "2026-08-23"
+    },
+    {
+      "id": "M135",
+      "name": "Noel Bendijo",
+      "occupation": "Salaried employee",
+      "barangay": "Katipunan",
+      "basis": "credit only",
+      "overallScore": 95,
+      "creditScore": 95,
+      "surveyScore": null,
+      "limitedHistory": true,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M136",
+      "name": "Lorna Pacquiao",
+      "occupation": "Salaried employee",
+      "barangay": "Bangkas Heights",
+      "basis": "credit + old survey",
+      "overallScore": 88,
+      "creditScore": 98,
+      "surveyScore": 79,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": 60,
+        "confidence": 98
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": "2026-06-05",
+        "confidence": "2026-06-05"
+      },
+      "lastSurveyDate": "2026-06-05"
+    },
+    {
+      "id": "M137",
+      "name": "Norma Sarmiento",
+      "occupation": "Sari-sari store owner",
+      "barangay": "Mandug",
+      "basis": "credit + recent survey",
+      "overallScore": 69,
+      "creditScore": 93,
+      "surveyScore": 44,
+      "limitedHistory": true,
+      "scoreParts": {
+        "dayToDay": 20,
+        "resilience": null,
+        "goals": 56,
+        "confidence": 57
+      },
+      "partDates": {
+        "dayToDay": "2026-10-10",
+        "resilience": null,
+        "goals": "2026-06-15",
+        "confidence": "2026-10-10"
+      },
+      "lastSurveyDate": "2026-10-10"
+    },
+    {
+      "id": "M138",
+      "name": "Merlyn Relampagos",
+      "occupation": "Market vendor",
+      "barangay": "Mandug",
+      "basis": "credit only",
+      "overallScore": 73,
+      "creditScore": 73,
+      "surveyScore": null,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M139",
+      "name": "Mario Ibarra",
+      "occupation": "Salaried employee",
+      "barangay": "Tibungco",
+      "basis": "credit + recent survey",
+      "overallScore": 73,
+      "creditScore": 58,
+      "surveyScore": 89,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": 70,
+        "resilience": 97,
+        "goals": null,
+        "confidence": 99
+      },
+      "partDates": {
+        "dayToDay": "2026-10-22",
+        "resilience": "2026-10-22",
+        "goals": null,
+        "confidence": "2026-10-22"
+      },
+      "lastSurveyDate": "2026-10-22"
+    },
+    {
+      "id": "M140",
+      "name": "Cristina Sumalinog",
+      "occupation": "Market vendor",
+      "barangay": "Tibungco",
+      "basis": "credit + old survey",
+      "overallScore": 85,
+      "creditScore": 98,
+      "surveyScore": 72,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": 78,
+        "resilience": 41,
+        "goals": 96,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": "2026-06-15",
+        "resilience": "2026-06-15",
+        "goals": "2026-06-15",
+        "confidence": null
+      },
+      "lastSurveyDate": "2026-06-15"
+    },
+    {
+      "id": "M141",
+      "name": "Cristina Mendoza",
+      "occupation": "Market vendor",
+      "barangay": "Cabantian",
+      "basis": "credit only",
+      "overallScore": 48,
+      "creditScore": 48,
+      "surveyScore": null,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M142",
+      "name": "Reynaldo Pelayo",
+      "occupation": "Salaried employee",
+      "barangay": "Mandug",
+      "basis": "credit + recent survey",
+      "overallScore": 90,
+      "creditScore": 99,
+      "surveyScore": 82,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": 79,
+        "resilience": 90,
+        "goals": 83,
+        "confidence": 76
+      },
+      "partDates": {
+        "dayToDay": "2026-10-31",
+        "resilience": "2026-10-31",
+        "goals": "2026-09-21",
+        "confidence": "2026-10-31"
+      },
+      "lastSurveyDate": "2026-10-31"
+    },
+    {
+      "id": "M143",
+      "name": "Daisy Dela",
+      "occupation": "Banana farmworker",
+      "barangay": "Katipunan",
+      "basis": "credit only",
+      "overallScore": 70,
+      "creditScore": 70,
+      "surveyScore": null,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M144",
+      "name": "Renato Nacua",
+      "occupation": "Fisherfolk",
+      "barangay": "Katipunan",
+      "basis": "credit only",
+      "overallScore": 88,
+      "creditScore": 88,
+      "surveyScore": null,
+      "limitedHistory": true,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M145",
+      "name": "Nestor Espinosa",
+      "occupation": "Salaried employee",
+      "barangay": "Tibungco",
+      "basis": "credit only",
+      "overallScore": 98,
+      "creditScore": 98,
+      "surveyScore": null,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M146",
+      "name": "Arlene Flores",
+      "occupation": "Salaried employee",
+      "barangay": "Katipunan",
+      "basis": "credit + recent survey",
+      "overallScore": 84,
+      "creditScore": 98,
+      "surveyScore": 69,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": 67,
+        "resilience": 79,
+        "goals": 62,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": "2026-02-27",
+        "resilience": "2026-11-28",
+        "goals": "2026-11-28",
+        "confidence": null
+      },
+      "lastSurveyDate": "2026-11-28"
+    },
+    {
+      "id": "M147",
+      "name": "Noel Panganiban",
+      "occupation": "Sari-sari store owner",
+      "barangay": "Bangkas Heights",
+      "basis": "credit + recent survey",
+      "overallScore": 92,
+      "creditScore": 97,
+      "surveyScore": 87,
+      "limitedHistory": true,
+      "scoreParts": {
+        "dayToDay": 94,
+        "resilience": 97,
+        "goals": 71,
+        "confidence": 84
+      },
+      "partDates": {
+        "dayToDay": "2026-11-19",
+        "resilience": "2026-11-19",
+        "goals": "2026-11-19",
+        "confidence": "2026-11-19"
+      },
+      "lastSurveyDate": "2026-11-19"
+    },
+    {
+      "id": "M148",
+      "name": "Efren Jumawan",
+      "occupation": "Banana farmworker",
+      "barangay": "Mandug",
+      "basis": "credit only",
+      "overallScore": 64,
+      "creditScore": 64,
+      "surveyScore": null,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M149",
+      "name": "Romeo Zamora",
+      "occupation": "Rice or corn farmer",
+      "barangay": "Bangkas Heights",
+      "basis": "credit + old survey",
+      "overallScore": 83,
+      "creditScore": 93,
+      "surveyScore": 73,
+      "limitedHistory": true,
+      "scoreParts": {
+        "dayToDay": 95,
+        "resilience": 71,
+        "goals": 59,
+        "confidence": 68
+      },
+      "partDates": {
+        "dayToDay": "2026-02-15",
+        "resilience": "2026-02-15",
+        "goals": "2026-02-15",
+        "confidence": "2026-02-15"
+      },
+      "lastSurveyDate": "2026-02-15"
+    },
+    {
+      "id": "M150",
+      "name": "Alberto Toledo",
+      "occupation": "Banana farmworker",
+      "barangay": "Katipunan",
+      "basis": "credit + recent survey",
+      "overallScore": 81,
+      "creditScore": 97,
+      "surveyScore": 64,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": 33,
+        "resilience": 35,
+        "goals": 90,
+        "confidence": 99
+      },
+      "partDates": {
+        "dayToDay": "2026-11-21",
+        "resilience": "2026-11-21",
+        "goals": "2026-11-21",
+        "confidence": "2026-09-08"
+      },
+      "lastSurveyDate": "2026-11-21"
+    },
+    {
+      "id": "M151",
+      "name": "Liza Dela",
+      "occupation": "Sari-sari store owner",
+      "barangay": "Cabantian",
+      "basis": "credit + old survey",
+      "overallScore": 97,
+      "creditScore": 99,
+      "surveyScore": 95,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": 95
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": "2026-02-07"
+      },
+      "lastSurveyDate": "2026-02-07"
+    },
+    {
+      "id": "M152",
+      "name": "Divina Sarmiento",
+      "occupation": "Rice or corn farmer",
+      "barangay": "Katipunan",
+      "basis": "credit only",
+      "overallScore": 69,
+      "creditScore": 69,
+      "surveyScore": null,
+      "limitedHistory": true,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M153",
+      "name": "Rodel Sarmiento",
+      "occupation": "Banana farmworker",
+      "barangay": "Katipunan",
+      "basis": "credit + recent survey",
+      "overallScore": 93,
+      "creditScore": 96,
+      "surveyScore": 90,
+      "limitedHistory": true,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": 93,
+        "goals": 94,
+        "confidence": 83
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": "2026-10-30",
+        "goals": "2026-10-30",
+        "confidence": "2026-10-30"
+      },
+      "lastSurveyDate": "2026-10-30"
+    },
+    {
+      "id": "M154",
+      "name": "Aileen Dumalagan",
+      "occupation": "Sari-sari store owner",
+      "barangay": "Tibungco",
+      "basis": "credit only",
+      "overallScore": 98,
+      "creditScore": 98,
+      "surveyScore": null,
+      "limitedHistory": true,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M155",
+      "name": "Arnel Ibarra",
+      "occupation": "Rice or corn farmer",
+      "barangay": "Waan",
+      "basis": "credit only",
+      "overallScore": 96,
+      "creditScore": 96,
+      "surveyScore": null,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M156",
+      "name": "Jomar Sabanal",
+      "occupation": "Rice or corn farmer",
+      "barangay": "Katipunan",
+      "basis": "credit only",
+      "overallScore": 93,
+      "creditScore": 93,
+      "surveyScore": null,
+      "limitedHistory": true,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M157",
+      "name": "Nenita Zamora",
+      "occupation": "Banana farmworker",
+      "barangay": "Cabantian",
+      "basis": "credit + old survey",
+      "overallScore": 68,
+      "creditScore": 69,
+      "surveyScore": 67,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": 69,
+        "resilience": null,
+        "goals": 35,
+        "confidence": 96
+      },
+      "partDates": {
+        "dayToDay": "2026-04-09",
+        "resilience": null,
+        "goals": "2026-04-09",
+        "confidence": "2026-04-09"
+      },
+      "lastSurveyDate": "2026-04-09"
+    },
+    {
+      "id": "M158",
+      "name": "Noel Tabada",
+      "occupation": "Market vendor",
+      "barangay": "Cabantian",
+      "basis": "credit only",
+      "overallScore": 92,
+      "creditScore": 92,
+      "surveyScore": null,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M159",
+      "name": "Norma Sabanal",
+      "occupation": "Market vendor",
+      "barangay": "Salvacion",
+      "basis": "credit + recent survey",
+      "overallScore": 81,
+      "creditScore": 99,
+      "surveyScore": 64,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": 67,
+        "resilience": 62,
+        "goals": 58,
+        "confidence": 68
+      },
+      "partDates": {
+        "dayToDay": "2026-11-10",
+        "resilience": "2026-11-10",
+        "goals": "2026-09-11",
+        "confidence": "2026-11-10"
+      },
+      "lastSurveyDate": "2026-11-10"
+    },
+    {
+      "id": "M160",
+      "name": "Imelda Abellana",
+      "occupation": "Salaried employee",
+      "barangay": "Cabantian",
+      "basis": "credit + recent survey",
+      "overallScore": 88,
+      "creditScore": 96,
+      "surveyScore": 79,
+      "limitedHistory": true,
+      "scoreParts": {
+        "dayToDay": 79,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": "2026-09-07",
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": "2026-09-07"
+    },
+    {
+      "id": "M161",
+      "name": "Noel Sabanal",
+      "occupation": "Salaried employee",
+      "barangay": "Cabantian",
+      "basis": "credit only",
+      "overallScore": 99,
+      "creditScore": 99,
+      "surveyScore": null,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M162",
+      "name": "Ernesto Bacalso",
+      "occupation": "Fisherfolk",
+      "barangay": "Katipunan",
+      "basis": "credit only",
+      "overallScore": 90,
+      "creditScore": 90,
+      "surveyScore": null,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M163",
+      "name": "Virgilio Yap",
+      "occupation": "Banana farmworker",
+      "barangay": "Mandug",
+      "basis": "credit only",
+      "overallScore": 97,
+      "creditScore": 97,
+      "surveyScore": null,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M164",
+      "name": "Ramil Salazar",
+      "occupation": "Rice or corn farmer",
+      "barangay": "Katipunan",
+      "basis": "credit + recent survey",
+      "overallScore": 92,
+      "creditScore": 95,
+      "surveyScore": 90,
+      "limitedHistory": true,
+      "scoreParts": {
+        "dayToDay": 87,
+        "resilience": null,
+        "goals": 93,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": "2026-10-10",
+        "resilience": null,
+        "goals": "2026-10-10",
+        "confidence": null
+      },
+      "lastSurveyDate": "2026-10-10"
+    },
+    {
+      "id": "M165",
+      "name": "Susan Cruz",
+      "occupation": "Salaried employee",
+      "barangay": "Cabantian",
+      "basis": "credit only",
+      "overallScore": 42,
+      "creditScore": 42,
+      "surveyScore": null,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M166",
+      "name": "Nestor Toledo",
+      "occupation": "Salaried employee",
+      "barangay": "Tibungco",
+      "basis": "credit + recent survey",
+      "overallScore": 83,
+      "creditScore": 99,
+      "surveyScore": 66,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": 32,
+        "resilience": 92,
+        "goals": 75,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": "2026-11-24",
+        "resilience": "2026-11-24",
+        "goals": "2026-11-24",
+        "confidence": null
+      },
+      "lastSurveyDate": "2026-11-24"
+    },
+    {
+      "id": "M167",
+      "name": "Rhea Lumapas",
+      "occupation": "Sari-sari store owner",
+      "barangay": "Bangkas Heights",
+      "basis": "credit + old survey",
+      "overallScore": 77,
+      "creditScore": 99,
+      "surveyScore": 55,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": 4,
+        "resilience": null,
+        "goals": 67,
+        "confidence": 94
+      },
+      "partDates": {
+        "dayToDay": "2026-02-04",
+        "resilience": null,
+        "goals": "2026-02-04",
+        "confidence": "2026-02-04"
+      },
+      "lastSurveyDate": "2026-02-04"
+    },
+    {
+      "id": "M168",
+      "name": "Cristina Gabutan",
+      "occupation": "Market vendor",
+      "barangay": "Bangkas Heights",
+      "basis": "credit only",
+      "overallScore": 65,
+      "creditScore": 65,
+      "surveyScore": null,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M169",
+      "name": "Arlene Dela",
+      "occupation": "Sari-sari store owner",
+      "barangay": "Bangkas Heights",
+      "basis": "credit only",
+      "overallScore": 67,
+      "creditScore": 67,
+      "surveyScore": null,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M170",
+      "name": "Melvin Canillo",
+      "occupation": "Salaried employee",
+      "barangay": "Tibungco",
+      "basis": "credit only",
+      "overallScore": 99,
+      "creditScore": 99,
+      "surveyScore": null,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M171",
+      "name": "Ernesto Nacua",
+      "occupation": "Market vendor",
+      "barangay": "Tibungco",
+      "basis": "credit + old survey",
+      "overallScore": 74,
+      "creditScore": 86,
+      "surveyScore": 61,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": 32,
+        "resilience": 54,
+        "goals": null,
+        "confidence": 98
+      },
+      "partDates": {
+        "dayToDay": "2026-06-19",
+        "resilience": "2026-06-19",
+        "goals": null,
+        "confidence": "2026-06-19"
+      },
+      "lastSurveyDate": "2026-06-19"
+    },
+    {
+      "id": "M172",
+      "name": "Boyet Toledo",
+      "occupation": "Salaried employee",
+      "barangay": "Bangkas Heights",
+      "basis": "credit only",
+      "overallScore": 97,
+      "creditScore": 97,
+      "surveyScore": null,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M173",
+      "name": "Gemma Toledo",
+      "occupation": "Salaried employee",
+      "barangay": "Tibungco",
+      "basis": "credit only",
+      "overallScore": 88,
+      "creditScore": 88,
+      "surveyScore": null,
+      "limitedHistory": true,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M174",
+      "name": "Rowena Nacua",
+      "occupation": "Market vendor",
+      "barangay": "Katipunan",
+      "basis": "credit + recent survey",
+      "overallScore": 85,
+      "creditScore": 82,
+      "surveyScore": 88,
+      "limitedHistory": true,
+      "scoreParts": {
+        "dayToDay": 87,
+        "resilience": 83,
+        "goals": 85,
+        "confidence": 95
+      },
+      "partDates": {
+        "dayToDay": "2026-11-30",
+        "resilience": "2026-11-30",
+        "goals": "2026-09-05",
+        "confidence": "2026-11-30"
+      },
+      "lastSurveyDate": "2026-11-30"
+    },
+    {
+      "id": "M175",
+      "name": "Ramil Macaraeg",
+      "occupation": "Salaried employee",
+      "barangay": "Mandug",
+      "basis": "credit only",
+      "overallScore": 98,
+      "creditScore": 98,
+      "surveyScore": null,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M176",
+      "name": "Juvy Relampagos",
+      "occupation": "Market vendor",
+      "barangay": "Waan",
+      "basis": "credit only",
+      "overallScore": 99,
+      "creditScore": 99,
+      "surveyScore": null,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M177",
+      "name": "Aileen Pacquiao",
+      "occupation": "Market vendor",
+      "barangay": "Waan",
+      "basis": "credit + old survey",
+      "overallScore": 75,
+      "creditScore": 86,
+      "surveyScore": 65,
+      "limitedHistory": true,
+      "scoreParts": {
+        "dayToDay": 7,
+        "resilience": 91,
+        "goals": null,
+        "confidence": 96
+      },
+      "partDates": {
+        "dayToDay": "2026-06-21",
+        "resilience": "2026-06-21",
+        "goals": null,
+        "confidence": "2026-06-21"
+      },
+      "lastSurveyDate": "2026-06-21"
+    },
+    {
+      "id": "M178",
+      "name": "Liza Bacalso",
+      "occupation": "Banana farmworker",
+      "barangay": "Waan",
+      "basis": "credit + recent survey",
+      "overallScore": 90,
+      "creditScore": 94,
+      "surveyScore": 85,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": 88,
+        "resilience": 84,
+        "goals": 71,
+        "confidence": 97
+      },
+      "partDates": {
+        "dayToDay": "2026-10-24",
+        "resilience": "2026-10-24",
+        "goals": "2026-10-24",
+        "confidence": "2026-10-24"
+      },
+      "lastSurveyDate": "2026-10-24"
+    },
+    {
+      "id": "M179",
+      "name": "Liza Alcantara",
+      "occupation": "Market vendor",
+      "barangay": "Waan",
+      "basis": "credit + recent survey",
+      "overallScore": 84,
+      "creditScore": 70,
+      "surveyScore": 98,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": 98,
+        "resilience": null,
+        "goals": 99,
+        "confidence": 97
+      },
+      "partDates": {
+        "dayToDay": "2026-11-25",
+        "resilience": null,
+        "goals": "2026-11-25",
+        "confidence": "2026-11-25"
+      },
+      "lastSurveyDate": "2026-11-25"
+    },
+    {
+      "id": "M180",
+      "name": "Liza Ocampo",
+      "occupation": "Market vendor",
+      "barangay": "Salvacion",
+      "basis": "credit + recent survey",
+      "overallScore": 86,
+      "creditScore": 86,
+      "surveyScore": 87,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": 91,
+        "goals": 82,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": "2026-11-16",
+        "goals": "2026-11-16",
+        "confidence": null
+      },
+      "lastSurveyDate": "2026-11-16"
+    },
+    {
+      "id": "M181",
+      "name": "Boyet Dumalagan",
+      "occupation": "Market vendor",
+      "barangay": "Salvacion",
+      "basis": "credit only",
+      "overallScore": 59,
+      "creditScore": 59,
+      "surveyScore": null,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M182",
+      "name": "Edwin Uy",
+      "occupation": "Rice or corn farmer",
+      "barangay": "Waan",
+      "basis": "credit + old survey",
+      "overallScore": 83,
+      "creditScore": 94,
+      "surveyScore": 72,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": 93,
+        "resilience": null,
+        "goals": 92,
+        "confidence": 30
+      },
+      "partDates": {
+        "dayToDay": "2026-06-17",
+        "resilience": null,
+        "goals": "2026-06-17",
+        "confidence": "2026-06-17"
+      },
+      "lastSurveyDate": "2026-06-17"
+    },
+    {
+      "id": "M183",
+      "name": "Romeo Salazar",
+      "occupation": "Fisherfolk",
+      "barangay": "Tibungco",
+      "basis": "credit only",
+      "overallScore": 86,
+      "creditScore": 86,
+      "surveyScore": null,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M184",
+      "name": "Nestor Nacua",
+      "occupation": "Fisherfolk",
+      "barangay": "Tibungco",
+      "basis": "credit only",
+      "overallScore": 89,
+      "creditScore": 89,
+      "surveyScore": null,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M185",
+      "name": "Jerry Bacalso",
+      "occupation": "Banana farmworker",
+      "barangay": "Waan",
+      "basis": "credit + recent survey",
+      "overallScore": 95,
+      "creditScore": 99,
+      "surveyScore": 91,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": 88,
+        "resilience": 96,
+        "goals": 89,
+        "confidence": 89
+      },
+      "partDates": {
+        "dayToDay": "2026-11-07",
+        "resilience": "2026-09-04",
+        "goals": "2026-09-04",
+        "confidence": "2026-11-07"
+      },
+      "lastSurveyDate": "2026-11-07"
+    },
+    {
+      "id": "M186",
+      "name": "Charito Uy",
+      "occupation": "Sari-sari store owner",
+      "barangay": "Waan",
+      "basis": "credit + old survey",
+      "overallScore": 87,
+      "creditScore": 99,
+      "surveyScore": 74,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": 59,
+        "resilience": 91,
+        "goals": null,
+        "confidence": 73
+      },
+      "partDates": {
+        "dayToDay": "2025-12-24",
+        "resilience": "2025-12-24",
+        "goals": null,
+        "confidence": "2025-12-24"
+      },
+      "lastSurveyDate": "2025-12-24"
+    },
+    {
+      "id": "M187",
+      "name": "Efren Bendijo",
+      "occupation": "Fisherfolk",
+      "barangay": "Salvacion",
+      "basis": "credit + recent survey",
+      "overallScore": 82,
+      "creditScore": 96,
+      "surveyScore": 68,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": 84,
+        "resilience": 50,
+        "goals": 56,
+        "confidence": 82
+      },
+      "partDates": {
+        "dayToDay": "2026-07-29",
+        "resilience": "2026-10-27",
+        "goals": "2026-10-27",
+        "confidence": "2026-10-27"
+      },
+      "lastSurveyDate": "2026-10-27"
+    },
+    {
+      "id": "M188",
+      "name": "Joel Garcia",
+      "occupation": "Rice or corn farmer",
+      "barangay": "Mandug",
+      "basis": "credit + recent survey",
+      "overallScore": 82,
+      "creditScore": 91,
+      "surveyScore": 72,
+      "limitedHistory": true,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": 96,
+        "confidence": 48
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": "2026-09-28",
+        "confidence": "2026-09-28"
+      },
+      "lastSurveyDate": "2026-09-28"
+    },
+    {
+      "id": "M189",
+      "name": "Renato Magbanua",
+      "occupation": "Fisherfolk",
+      "barangay": "Tibungco",
+      "basis": "credit + recent survey",
+      "overallScore": 69,
+      "creditScore": 85,
+      "surveyScore": 52,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": 5,
+        "goals": 100,
+        "confidence": 52
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": "2026-11-05",
+        "goals": "2026-11-05",
+        "confidence": "2026-11-05"
+      },
+      "lastSurveyDate": "2026-11-05"
+    },
+    {
+      "id": "M190",
+      "name": "Edwin Bacalso",
+      "occupation": "Rice or corn farmer",
+      "barangay": "Mandug",
+      "basis": "credit + recent survey",
+      "overallScore": 76,
+      "creditScore": 91,
+      "surveyScore": 62,
+      "limitedHistory": true,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": 73,
+        "goals": 61,
+        "confidence": 51
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": "2026-09-15",
+        "goals": "2026-09-15",
+        "confidence": "2026-09-15"
+      },
+      "lastSurveyDate": "2026-09-15"
+    },
+    {
+      "id": "M191",
+      "name": "Glenda Jumawan",
+      "occupation": "Fisherfolk",
+      "barangay": "Salvacion",
+      "basis": "credit + recent survey",
+      "overallScore": 92,
+      "creditScore": 95,
+      "surveyScore": 88,
+      "limitedHistory": true,
+      "scoreParts": {
+        "dayToDay": 82,
+        "resilience": null,
+        "goals": 86,
+        "confidence": 96
+      },
+      "partDates": {
+        "dayToDay": "2026-10-12",
+        "resilience": null,
+        "goals": "2026-10-12",
+        "confidence": "2026-10-12"
+      },
+      "lastSurveyDate": "2026-10-12"
+    },
+    {
+      "id": "M192",
+      "name": "Jose Salazar",
+      "occupation": "Rice or corn farmer",
+      "barangay": "Waan",
+      "basis": "credit only",
+      "overallScore": 94,
+      "creditScore": 94,
+      "surveyScore": null,
+      "limitedHistory": true,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M193",
+      "name": "Susan Lumapas",
+      "occupation": "Salaried employee",
+      "barangay": "Cabantian",
+      "basis": "credit + recent survey",
+      "overallScore": 81,
+      "creditScore": 99,
+      "surveyScore": 63,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": 70,
+        "resilience": 60,
+        "goals": 50,
+        "confidence": 71
+      },
+      "partDates": {
+        "dayToDay": "2025-12-07",
+        "resilience": "2026-10-16",
+        "goals": "2026-10-16",
+        "confidence": "2026-10-16"
+      },
+      "lastSurveyDate": "2026-10-16"
+    },
+    {
+      "id": "M194",
+      "name": "Joey Orbeta",
+      "occupation": "Banana farmworker",
+      "barangay": "Katipunan",
+      "basis": "credit only",
+      "overallScore": 93,
+      "creditScore": 93,
+      "surveyScore": null,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M195",
+      "name": "Jocelyn Ocampo",
+      "occupation": "Sari-sari store owner",
+      "barangay": "Katipunan",
+      "basis": "credit only",
+      "overallScore": 99,
+      "creditScore": 99,
+      "surveyScore": null,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M196",
+      "name": "Vilma Tabada",
+      "occupation": "Sari-sari store owner",
+      "barangay": "Cabantian",
+      "basis": "credit + old survey",
+      "overallScore": 90,
+      "creditScore": 97,
+      "surveyScore": 83,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": 98,
+        "resilience": null,
+        "goals": null,
+        "confidence": 68
+      },
+      "partDates": {
+        "dayToDay": "2026-06-09",
+        "resilience": null,
+        "goals": null,
+        "confidence": "2026-06-09"
+      },
+      "lastSurveyDate": "2026-06-09"
+    },
+    {
+      "id": "M197",
+      "name": "Romeo Quijano",
+      "occupation": "Fisherfolk",
+      "barangay": "Salvacion",
+      "basis": "credit only",
+      "overallScore": 87,
+      "creditScore": 87,
+      "surveyScore": null,
+      "limitedHistory": true,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M198",
+      "name": "Merlyn Pelayo",
+      "occupation": "Salaried employee",
+      "barangay": "Cabantian",
+      "basis": "credit only",
+      "overallScore": 98,
+      "creditScore": 98,
+      "surveyScore": null,
+      "limitedHistory": true,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M199",
+      "name": "Dindo Santos",
+      "occupation": "Rice or corn farmer",
+      "barangay": "Katipunan",
+      "basis": "credit + recent survey",
+      "overallScore": 83,
+      "creditScore": 94,
+      "surveyScore": 72,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": 52,
+        "resilience": 64,
+        "goals": 100,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": "2026-09-24",
+        "resilience": "2026-09-24",
+        "goals": "2026-09-24",
+        "confidence": null
+      },
+      "lastSurveyDate": "2026-09-24"
+    },
+    {
+      "id": "M200",
+      "name": "Evelyn Panganiban",
+      "occupation": "Market vendor",
+      "barangay": "Mandug",
+      "basis": "credit only",
+      "overallScore": 78,
+      "creditScore": 78,
+      "surveyScore": null,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M201",
+      "name": "Shiela Monteza",
+      "occupation": "Banana farmworker",
+      "barangay": "Katipunan",
+      "basis": "credit + recent survey",
+      "overallScore": 62,
+      "creditScore": 92,
+      "surveyScore": 32,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": 1,
+        "resilience": null,
+        "goals": 12,
+        "confidence": 83
+      },
+      "partDates": {
+        "dayToDay": "2026-09-10",
+        "resilience": null,
+        "goals": "2026-09-10",
+        "confidence": "2026-09-10"
+      },
+      "lastSurveyDate": "2026-09-10"
+    },
+    {
+      "id": "M202",
+      "name": "Luz Amparo",
+      "occupation": "Fisherfolk",
+      "barangay": "Salvacion",
+      "basis": "credit + old survey",
+      "overallScore": 52,
+      "creditScore": 73,
+      "surveyScore": 32,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": 46,
+        "resilience": 24,
+        "goals": 47,
+        "confidence": 11
+      },
+      "partDates": {
+        "dayToDay": "2026-08-22",
+        "resilience": "2026-08-22",
+        "goals": "2026-08-22",
+        "confidence": "2026-01-06"
+      },
+      "lastSurveyDate": "2026-08-22"
+    },
+    {
+      "id": "M203",
+      "name": "Grace Sarmiento",
+      "occupation": "Salaried employee",
+      "barangay": "Bangkas Heights",
+      "basis": "credit only",
+      "overallScore": 63,
+      "creditScore": 63,
+      "surveyScore": null,
+      "limitedHistory": true,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M204",
+      "name": "Aileen Cabahug",
+      "occupation": "Rice or corn farmer",
+      "barangay": "Katipunan",
+      "basis": "credit + old survey",
+      "overallScore": 86,
+      "creditScore": 89,
+      "surveyScore": 82,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": 83,
+        "resilience": 86,
+        "goals": null,
+        "confidence": 77
+      },
+      "partDates": {
+        "dayToDay": "2026-03-12",
+        "resilience": "2026-03-12",
+        "goals": null,
+        "confidence": "2026-03-12"
+      },
+      "lastSurveyDate": "2026-03-12"
+    },
+    {
+      "id": "M205",
+      "name": "Juvy Echavez",
+      "occupation": "Salaried employee",
+      "barangay": "Mandug",
+      "basis": "credit + recent survey",
+      "overallScore": 77,
+      "creditScore": 96,
+      "surveyScore": 57,
+      "limitedHistory": true,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": 66,
+        "goals": 7,
+        "confidence": 99
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": "2026-09-13",
+        "goals": "2026-09-13",
+        "confidence": "2026-09-13"
+      },
+      "lastSurveyDate": "2026-09-13"
+    },
+    {
+      "id": "M206",
+      "name": "Alberto Lumapas",
+      "occupation": "Fisherfolk",
+      "barangay": "Tibungco",
+      "basis": "credit + recent survey",
+      "overallScore": 76,
+      "creditScore": 86,
+      "surveyScore": 65,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": 82,
+        "resilience": 77,
+        "goals": 37,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": "2026-11-26",
+        "resilience": "2026-11-26",
+        "goals": "2026-10-07",
+        "confidence": null
+      },
+      "lastSurveyDate": "2026-11-26"
+    },
+    {
+      "id": "M207",
+      "name": "Melvin Pacquiao",
+      "occupation": "Banana farmworker",
+      "barangay": "Mandug",
+      "basis": "credit only",
+      "overallScore": 88,
+      "creditScore": 88,
+      "surveyScore": null,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M208",
+      "name": "Cristina Sabanal",
+      "occupation": "Salaried employee",
+      "barangay": "Bangkas Heights",
+      "basis": "credit + recent survey",
+      "overallScore": 99,
+      "creditScore": 99,
+      "surveyScore": 99,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": 98,
+        "resilience": 99,
+        "goals": null,
+        "confidence": 99
+      },
+      "partDates": {
+        "dayToDay": "2026-10-07",
+        "resilience": "2026-11-11",
+        "goals": null,
+        "confidence": "2026-10-07"
+      },
+      "lastSurveyDate": "2026-11-11"
+    },
+    {
+      "id": "M209",
+      "name": "Imelda Dalogdog",
+      "occupation": "Rice or corn farmer",
+      "barangay": "Cabantian",
+      "basis": "credit + old survey",
+      "overallScore": 88,
+      "creditScore": 97,
+      "surveyScore": 78,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": 77,
+        "resilience": 56,
+        "goals": 85,
+        "confidence": 94
+      },
+      "partDates": {
+        "dayToDay": "2026-04-06",
+        "resilience": "2026-06-27",
+        "goals": "2026-04-06",
+        "confidence": "2026-04-06"
+      },
+      "lastSurveyDate": "2026-06-27"
+    },
+    {
+      "id": "M210",
+      "name": "Maricel Dalogdog",
+      "occupation": "Sari-sari store owner",
+      "barangay": "Tibungco",
+      "basis": "credit only",
+      "overallScore": 78,
+      "creditScore": 78,
+      "surveyScore": null,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M211",
+      "name": "Nestor Gabutan",
+      "occupation": "Market vendor",
+      "barangay": "Bangkas Heights",
+      "basis": "credit only",
+      "overallScore": 93,
+      "creditScore": 93,
+      "surveyScore": null,
+      "limitedHistory": true,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M212",
+      "name": "Melvin Toledo",
+      "occupation": "Fisherfolk",
+      "barangay": "Tibungco",
+      "basis": "credit only",
+      "overallScore": 84,
+      "creditScore": 84,
+      "surveyScore": null,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M213",
+      "name": "Josefina Sabanal",
+      "occupation": "Market vendor",
+      "barangay": "Cabantian",
+      "basis": "credit + recent survey",
+      "overallScore": 80,
+      "creditScore": 96,
+      "surveyScore": 63,
+      "limitedHistory": true,
+      "scoreParts": {
+        "dayToDay": 25,
+        "resilience": 65,
+        "goals": null,
+        "confidence": 99
+      },
+      "partDates": {
+        "dayToDay": "2026-11-18",
+        "resilience": "2026-11-18",
+        "goals": null,
+        "confidence": "2026-11-18"
+      },
+      "lastSurveyDate": "2026-11-18"
+    },
+    {
+      "id": "M214",
+      "name": "Arlene Abellana",
+      "occupation": "Banana farmworker",
+      "barangay": "Waan",
+      "basis": "credit + old survey",
+      "overallScore": 68,
+      "creditScore": 94,
+      "surveyScore": 42,
+      "limitedHistory": true,
+      "scoreParts": {
+        "dayToDay": 9,
+        "resilience": 75,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": "2026-08-18",
+        "resilience": "2026-08-18",
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": "2026-08-18"
+    },
+    {
+      "id": "M215",
+      "name": "Jenny Lapinig",
+      "occupation": "Market vendor",
+      "barangay": "Cabantian",
+      "basis": "credit + old survey",
+      "overallScore": 96,
+      "creditScore": 99,
+      "surveyScore": 94,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": 99,
+        "resilience": null,
+        "goals": 88,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": "2026-05-17",
+        "resilience": null,
+        "goals": "2026-05-17",
+        "confidence": null
+      },
+      "lastSurveyDate": "2026-05-17"
+    },
+    {
+      "id": "M216",
+      "name": "Joey Flores",
+      "occupation": "Banana farmworker",
+      "barangay": "Mandug",
+      "basis": "credit + recent survey",
+      "overallScore": 88,
+      "creditScore": 99,
+      "surveyScore": 78,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": 85,
+        "resilience": 99,
+        "goals": 50,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": "2026-11-30",
+        "resilience": "2026-11-30",
+        "goals": "2026-11-30",
+        "confidence": null
+      },
+      "lastSurveyDate": "2026-11-30"
+    },
+    {
+      "id": "M217",
+      "name": "Renato Lumapas",
+      "occupation": "Fisherfolk",
+      "barangay": "Salvacion",
+      "basis": "credit + recent survey",
+      "overallScore": 77,
+      "creditScore": 89,
+      "surveyScore": 65,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": 58,
+        "resilience": null,
+        "goals": 71,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": "2026-10-29",
+        "resilience": null,
+        "goals": "2026-10-29",
+        "confidence": null
+      },
+      "lastSurveyDate": "2026-10-29"
+    },
+    {
+      "id": "M218",
+      "name": "Ariel Zamora",
+      "occupation": "Fisherfolk",
+      "barangay": "Salvacion",
+      "basis": "credit only",
+      "overallScore": 86,
+      "creditScore": 86,
+      "surveyScore": null,
+      "limitedHistory": true,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M219",
+      "name": "Merlyn Garcia",
+      "occupation": "Market vendor",
+      "barangay": "Bangkas Heights",
+      "basis": "credit only",
+      "overallScore": 86,
+      "creditScore": 86,
+      "surveyScore": null,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M220",
+      "name": "Edwin Pacquiao",
+      "occupation": "Salaried employee",
+      "barangay": "Cabantian",
+      "basis": "credit only",
+      "overallScore": 63,
+      "creditScore": 63,
+      "surveyScore": null,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M221",
+      "name": "Marites Bacalso",
+      "occupation": "Market vendor",
+      "barangay": "Cabantian",
+      "basis": "credit + old survey",
+      "overallScore": 81,
+      "creditScore": 89,
+      "surveyScore": 74,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": 87,
+        "resilience": 58,
+        "goals": 94,
+        "confidence": 55
+      },
+      "partDates": {
+        "dayToDay": "2026-07-15",
+        "resilience": "2026-03-11",
+        "goals": "2026-07-15",
+        "confidence": "2026-07-15"
+      },
+      "lastSurveyDate": "2026-07-15"
+    },
+    {
+      "id": "M222",
+      "name": "Boyet Espinosa",
+      "occupation": "Banana farmworker",
+      "barangay": "Mandug",
+      "basis": "credit only",
+      "overallScore": 97,
+      "creditScore": 97,
+      "surveyScore": null,
+      "limitedHistory": true,
+      "scoreParts": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "partDates": {
+        "dayToDay": null,
+        "resilience": null,
+        "goals": null,
+        "confidence": null
+      },
+      "lastSurveyDate": null
+    },
+    {
+      "id": "M223",
+      "name": "Rowena Enriquez",
+      "occupation": "Sari-sari store owner",
+      "barangay": "Bangkas Heights",
+      "basis": "credit + recent survey",
+      "overallScore": 70,
+      "creditScore": 61,
+      "surveyScore": 80,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": 65,
+        "resilience": 89,
+        "goals": 83,
+        "confidence": 82
+      },
+      "partDates": {
+        "dayToDay": "2025-12-12",
+        "resilience": "2026-09-02",
+        "goals": "2026-09-02",
+        "confidence": "2025-12-12"
+      },
+      "lastSurveyDate": "2026-09-02"
+    },
+    {
+      "id": "M224",
+      "name": "Marites Sarmiento",
+      "occupation": "Market vendor",
+      "barangay": "Cabantian",
+      "basis": "credit + old survey",
+      "overallScore": 90,
+      "creditScore": 98,
+      "surveyScore": 81,
+      "limitedHistory": false,
+      "scoreParts": {
+        "dayToDay": 78,
+        "resilience": 50,
+        "goals": 97,
+        "confidence": 99
+      },
+      "partDates": {
+        "dayToDay": "2026-07-10",
+        "resilience": "2026-05-30",
+        "goals": "2026-07-10",
+        "confidence": "2026-07-10"
+      },
+      "lastSurveyDate": "2026-07-10"
+    },
+    {
+      "id": "M225",
+      "name": "Juan Flores",
+      "occupation": "Salaried employee",
+      "barangay": "Salvacion",
+      "basis": "credit + recent survey",
+      "overallScore": 91,
+      "creditScore": 97,
+      "surveyScore": 86,
+      "limitedHistory": true,
+      "scoreParts": {
+        "dayToDay": 81,
+        "resilience": 99,
+        "goals": 83,
+        "confidence": 80
+      },
+      "partDates": {
+        "dayToDay": "2026-09-15",
+        "resilience": "2026-09-15",
+        "goals": "2026-10-20",
+        "confidence": "2026-10-20"
+      },
+      "lastSurveyDate": "2026-10-20"
+    }
+  ]
+}

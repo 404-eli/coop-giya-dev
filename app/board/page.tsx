@@ -3,7 +3,7 @@ import { connection } from "next/server";
 import BranchStats from "@/components/layout/BranchStats";
 import PageTitle from "@/components/layout/PageTitle";
 import MemberTable from "@/components/members/MemberTable";
-import { getBoard, getStats } from "@/lib/data";
+import { getBoard, getStats, usingEngineData } from "@/lib/data";
 import { formatNumber } from "@/lib/format";
 
 export default async function BoardPage() {
@@ -16,12 +16,22 @@ export default async function BoardPage() {
     <>
       <PageTitle
         title="Members needing attention"
-        subtitle="Ranked by how far scores have fallen, not by loan size."
+        subtitle={
+          usingEngineData
+            ? "Listed by member id. Ranking comes later."
+            : "Ranked by how far scores have fallen, not by loan size."
+        }
       />
       <BranchStats stats={stats} />
+      {!stats && <div className="h-6" />}
       <MemberTable
         rows={rows}
-        subtitle={`${formatNumber(stats.fragileCount)} members · showing the steepest ${rows.length} falls this quarter. Click a member to see more.`}
+        title={usingEngineData ? "All members" : undefined}
+        subtitle={
+          stats
+            ? `${formatNumber(stats.fragileCount)} members · showing the steepest ${rows.length} falls this quarter. Click a member to see more.`
+            : `${formatNumber(rows.length)} members. Click a member to see more.`
+        }
       />
     </>
   );

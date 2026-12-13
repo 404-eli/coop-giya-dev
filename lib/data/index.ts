@@ -1,15 +1,25 @@
 // The only place pages and components get data from.
+// NEXT_PUBLIC_DATA_SOURCE=engine reads the scoring engine's export. Otherwise,
 // NEXT_PUBLIC_USE_SAMPLE_DATA=false switches to the live source.
 
+import type { Stats } from "@/lib/types";
+
+import * as engine from "./engine";
 import * as live from "./live";
 import * as sample from "./sample";
 
+/** True while the scoring engine's export is on. Pages show a synthetic data label then. */
+export const usingEngineData = process.env.NEXT_PUBLIC_DATA_SOURCE === "engine";
+
 /** True while the sample data is on. Pages show a small "Sample data" label then. */
-export const usingSampleData = process.env.NEXT_PUBLIC_USE_SAMPLE_DATA !== "false";
+export const usingSampleData = !usingEngineData && process.env.NEXT_PUBLIC_USE_SAMPLE_DATA !== "false";
 
-const source = usingSampleData ? sample : live;
+export const engineAsOf = engine.asOf;
 
-export const getStats = source.getStats;
+const source = usingEngineData ? engine : usingSampleData ? sample : live;
+
+/** null when the source has no branch figures. The stat cards are left out then. */
+export const getStats: () => Promise<Stats | null> = source.getStats;
 export const getBoard = source.getBoard;
 export const getMember = source.getMember;
 export const getHelpRequests = source.getHelpRequests;

@@ -5,12 +5,13 @@ import StatCard from "../ui/StatCard";
 import StatGrid from "../ui/StatGrid";
 
 type BranchStatsProps = {
-  stats: Stats;
+  stats: Stats | null;
 };
 
 // The four stat cards at the top of Home, FinHealth Board, Asked for Help, and Coverage.
 // The note colors are fixed per card: more fragile members or unanswered requests is bad news.
 export default function BranchStats({ stats }: BranchStatsProps) {
+  if (!stats) return null;
   return (
     <StatGrid>
       <StatCard

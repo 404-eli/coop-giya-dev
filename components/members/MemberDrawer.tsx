@@ -180,12 +180,16 @@ export default function MemberDrawer({ memberId, onClose }: MemberDrawerProps) {
                   >
                     <span className="text-[17px]">{label}</span>
                     <b className="text-right font-mono text-[15px] font-bold">{value}</b>
-                    <div className="col-start-1 mt-2 h-1.5 bg-track">
-                      <div
-                        className="h-full"
-                        style={{ width: `${value}%`, background: scoreColor(value) }}
-                      />
-                    </div>
+                    {value === null ? (
+                      <span className="col-start-1 mt-1 text-[13px] text-muted">Not mentioned</span>
+                    ) : (
+                      <div className="col-start-1 mt-2 h-1.5 bg-track">
+                        <div
+                          className="h-full"
+                          style={{ width: `${value}%`, background: scoreColor(value) }}
+                        />
+                      </div>
+                    )}
                   </div>
                 );
               })}

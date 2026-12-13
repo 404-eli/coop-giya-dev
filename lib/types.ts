@@ -7,17 +7,27 @@ export type Stats = {
   healthyCount: number; healthyChange: string;          // Derived
 };
 
-export type ScoreParts = {                              // Derived, each 0 to 100
-  dayToDay: number; resilience: number; goals: number; confidence: number;
+export type ScoreParts = {                              // Derived, each 0 to 100. null: not mentioned
+  dayToDay: number | null; resilience: number | null;
+  goals: number | null; confidence: number | null;
 };
+
+export type Basis = 'credit only' | 'credit + old survey' | 'credit + recent survey';
 
 export type MemberRow = {
   id: string; name: string; occupation: string; barangay: string;   // Raw
   tags: ('Fragile' | 'Exposed' | 'Surveyed' | 'Estimated')[];      // Derived
   scoreParts: ScoreParts;                                           // Derived
-  scoreChange: number;                                              // Derived
+  scoreChange: number | null;                                       // Derived. null: no history
   lastSurveyDate: string | null;                                    // Raw, ISO date
   reasonShort: string;                                              // AI
+
+  // Scoring engine fields. Sample data leaves them out.
+  overallScore?: number; creditScore?: number;                      // Derived, 0 to 100
+  surveyScore?: number | null;                                      // Derived, null: no survey
+  basis?: Basis;                                                    // Derived
+  limitedHistory?: boolean;                                         // Derived
+  partDates?: Record<keyof ScoreParts, string | null>;              // Raw, ISO dates
 };
 
 export type Recommendation = {

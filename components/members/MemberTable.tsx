@@ -18,6 +18,7 @@ import ScoreShape from "./ScoreShape";
 type MemberTableProps = {
   rows: MemberRow[];
   subtitle: string;
+  title?: string;
 };
 
 const TH =
@@ -26,7 +27,7 @@ const TH =
 const TD = "border-b border-rule px-[10px] py-4 align-top group-last/row:border-b-0";
 const HIDE_NARROW = "max-[900px]:hidden";
 
-export default function MemberTable({ rows, subtitle }: MemberTableProps) {
+export default function MemberTable({ rows, subtitle, title = "Ranked by need" }: MemberTableProps) {
   const [query, setQuery] = useState("");
   const [openId, setOpenId] = useState<string | null>(null);
   const openerRef = useRef<HTMLElement | null>(null);
@@ -57,7 +58,7 @@ export default function MemberTable({ rows, subtitle }: MemberTableProps) {
         onChange={(event) => setQuery(event.target.value)}
       />
 
-      <ListCard title="Ranked by need" subtitle={subtitle}>
+      <ListCard title={title} subtitle={subtitle}>
         {rows.length === 0 ? (
           <EmptyState message="No members to show yet" />
         ) : visible.length === 0 ? (
@@ -112,10 +113,14 @@ export default function MemberTable({ rows, subtitle }: MemberTableProps) {
                   </td>
                   <td
                     className={`${TD} pt-[18px] font-mono text-[15px] ${
-                      row.scoreChange < 0 ? "text-bad" : row.scoreChange > 0 ? "text-good" : "text-muted"
+                      (row.scoreChange ?? 0) < 0
+                        ? "text-bad"
+                        : (row.scoreChange ?? 0) > 0
+                          ? "text-good"
+                          : "text-muted"
                     }`}
                   >
-                    {formatChange(row.scoreChange)}
+                    {row.scoreChange === null ? "n/a" : formatChange(row.scoreChange)}
                   </td>
                   <td
                     className={`${TD} ${HIDE_NARROW} pt-[18px] font-mono text-[12.5px] whitespace-nowrap text-muted`}
