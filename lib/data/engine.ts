@@ -68,6 +68,23 @@ export async function getBandCounts(): Promise<{ fragile: number; watch: number;
   return { fragile: count("Fragile"), watch: count("Watch"), healthy: count("Healthy") };
 }
 
+/** The figures behind each stat card. Shares are whole percents of all members. */
+export async function getStatDetails() {
+  const total = records.length;
+  const share = (n: number) => (total === 0 ? 0 : Math.round((n / total) * 100));
+  const { fragile, healthy } = await getBandCounts();
+  const surveyed = records.filter((r) => r.basis !== "credit only").length;
+  const oldAnswers = records.filter((r) => r.basis === "credit + old survey").length;
+  return {
+    total,
+    fragileShare: share(fragile),
+    healthyShare: share(healthy),
+    surveyed,
+    surveyedShare: share(surveyed),
+    oldAnswers,
+  };
+}
+
 /** Every member, lowest overall score first. Equal scores go by member id. */
 export async function getBoard(): Promise<MemberRow[]> {
   return records

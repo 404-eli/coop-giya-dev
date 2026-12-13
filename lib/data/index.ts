@@ -27,6 +27,7 @@ export const getDidItWork = source.getDidItWork;
 /** Only the engine has this. Pages ask for it when usingEngineData is true. */
 export const getServiceUse = engine.getServiceUse;
 export const getBandCounts = engine.getBandCounts;
+export const getStatDetails = engine.getStatDetails;
 export const getCoverage = source.getCoverage;
 export const getAreaStats = source.getAreaStats;
 export const getBranches = source.getBranches;

@@ -8,6 +8,10 @@ type StatCardProps = {
   noteTone?: StatTone;
   /** Color of the big number. Plain ink unless set. */
   valueTone?: StatTone;
+  /** Draws a thin bar filled to this percent, colored by noteTone. */
+  share?: number;
+  /** Second small line, in grey, under the note. */
+  detail?: string;
 };
 
 const VALUE_COLOR: Record<StatTone, string> = {
@@ -22,6 +26,12 @@ const NOTE_COLOR: Record<StatTone, string> = {
   bad: "text-bad",
 };
 
+const BAR_COLOR: Record<StatTone, string> = {
+  neutral: "bg-violet",
+  good: "bg-good",
+  bad: "bg-bad",
+};
+
 // Must sit inside a StatGrid: it renders a dt and dd pair for the grid's dl.
 // The "small" grid (Did it Work) shrinks the number and tallens the label
 // through the group-data variants below.
@@ -31,6 +41,8 @@ export default function StatCard({
   note,
   noteTone = "neutral",
   valueTone = "neutral",
+  share,
+  detail,
 }: StatCardProps) {
   return (
     <div className="rise-in rounded-stat bg-card px-[18px] pt-[26px] pb-7 text-center shadow-stat">
@@ -42,9 +54,16 @@ export default function StatCard({
       >
         {value}
       </dd>
+      {share !== undefined ? (
+        // The note says the same thing in words, so the bar is hidden from screen readers.
+        <dd aria-hidden="true" className="mx-auto mb-3 h-1.5 w-4/5 overflow-hidden rounded-full bg-track">
+          <span className={`block h-full rounded-full ${BAR_COLOR[noteTone]}`} style={{ width: `${share}%` }} />
+        </dd>
+      ) : null}
       {note ? (
         <dd className={`font-mono text-[14px] leading-[22.5px] ${NOTE_COLOR[noteTone]}`}>{note}</dd>
       ) : null}
+      {detail ? <dd className="mt-0.5 text-[13px] leading-[20px] text-muted">{detail}</dd> : null}
     </div>
   );
 }
