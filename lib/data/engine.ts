@@ -2,7 +2,8 @@
 // `python -m scoring.export`. All of it is synthetic. Only lib/data may import it.
 // Reasons and notes are fixed sentences filled in by scoring/notes.py. Help requests
 // are made up by scoring/help_requests.py. scoreChange is how the survey score moved
-// between two answers. There are no staff records yet, so those stay empty.
+// between two answers. Suggestions come from the fixed rules in scoring/suggest.py.
+// There are no staff records yet, so those stay empty.
 // Nothing here is taken from the sample files.
 
 import type {
@@ -34,7 +35,8 @@ function toRow(record: EngineRecord): MemberRow {
   const row = structuredClone(record) as Partial<EngineRecord>;
   delete row.transactionSummary;
   delete row.surveyNote;
-  return { ...(row as Omit<EngineRecord, "transactionSummary" | "surveyNote">), scoreChange: record.scoreChange ?? null };
+  delete row.suggestions;
+  return { ...(row as Omit<EngineRecord, "transactionSummary" | "surveyNote" | "suggestions">), scoreChange: record.scoreChange ?? null };
 }
 
 export async function getStats(): Promise<Stats | null> {
@@ -53,7 +55,8 @@ export async function getMember(id: string): Promise<MemberDetail | null> {
   const record = records.find((r) => r.id === id);
   if (!record) return null;
   const { transactionSummary, surveyNote } = record;
-  return { ...toRow(record), transactionSummary, surveyNote, recommendations: [] };
+  const suggestions = structuredClone(record.suggestions);
+  return { ...toRow(record), transactionSummary, surveyNote, recommendations: [], suggestions };
 }
 
 /** Newest first. */

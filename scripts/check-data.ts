@@ -110,9 +110,15 @@ function vRow(x: unknown, p = "MemberRow", extra: string[] = []): string[] {
 }
 
 function vDetail(x: unknown, p = "MemberDetail"): string[] {
-  const e = vRow(x, p, ["transactionSummary", "surveyNote", "recommendations"]);
+  const extra = ["transactionSummary", "surveyNote", "recommendations"];
+  // Optional: only the engine data has suggestions.
+  const e = vRow(x, p, isObj(x) && "suggestions" in x ? [...extra, "suggestions"] : extra);
   field(x, "transactionSummary", isStr, "a string", p, e);
   field(x, "surveyNote", isStr, "a string", p, e);
+  const sugs = isObj(x) ? x.suggestions : undefined;
+  const goodSuggestion = (s: unknown) =>
+    isObj(s) && typeof s.serviceName === "string" && typeof s.reason === "string" && typeof s.fee === "number" && Object.keys(s).length === 3;
+  if (sugs !== undefined && (!Array.isArray(sugs) || !sugs.every(goodSuggestion))) e.push(`${p}.suggestions should be a list of Suggestion`);
   const recs = isObj(x) ? x.recommendations : undefined;
   if (!Array.isArray(recs)) e.push(`${p}.recommendations should be a list`);
   else
@@ -419,6 +425,16 @@ async function main() {
   check("board sort by drop: smallest change first, members without one last",
     dropped.every((r, i) => i === 0 || (r.scoreChange === null) || (dropped[i - 1].scoreChange !== null && dropped[i - 1].scoreChange! <= r.scoreChange)));
   console.log(`  note  ${moved.length} members have a survey change (0 until the export is run again)`);
+  const panels = await Promise.all(engineBoard.map((r) => engine.getMember(r.id)));
+  const all = panels.flatMap((m) => m?.suggestions?.map((s) => ({ ...s, reasonShort: m.reasonShort })) ?? []);
+  const allowed = ["Debt Counselling", "Emergency Share Savings", "Financial Literacy Seminar", "Daily Savings", "MBA Insurance"];
+  check("engine suggestions: every panel has a list of at most 3",
+    panels.every((m) => Array.isArray(m?.suggestions) && m.suggestions.length <= 3));
+  check("engine suggestions: only the approved services, each with a reason",
+    all.length > 0 && all.every((s) => allowed.includes(s.serviceName) && s.reason !== "" && s.fee >= 0));
+  check("engine suggestions: debt counselling only when something is overdue",
+    all.filter((s) => s.serviceName === "Debt Counselling").every((s) => s.reasonShort.includes("overdue.")));
+  check("engine board rows carry no suggestions", engineBoard.every((r) => !("suggestions" in r)));
   const open = asked.find((h) => h.status === "unanswered")!;
   const after = applyChanges(asked, { answered: [open.id], added: [{ ...open, id: "local-1" }] });
   check("help changes: a logged request is listed first and a marked one reads answered",

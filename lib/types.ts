@@ -35,10 +35,15 @@ export type Recommendation = {
   outcomeText: string; outcomeStatus: 'good' | 'bad' | 'pending';  // Staff
 };
 
+export type Suggestion = {
+  serviceName: string; reason: string; fee: number;                 // Derived: fixed rules
+};
+
 export type MemberDetail = MemberRow & {
   transactionSummary: string;                                       // AI
   surveyNote: string;                                               // Derived
   recommendations: Recommendation[];
+  suggestions?: Suggestion[];                                       // Derived: not in the sample
 };
 
 export type HelpRequest = {

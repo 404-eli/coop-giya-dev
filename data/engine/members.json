@@ -32,7 +32,14 @@
       "scoreChange": null,
       "reasonShort": "Weakest part: goals (56). Overall 83.",
       "transactionSummary": "Payment and savings score is 97 out of 100. Nothing is overdue. Savings equal about 4 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 68 out of 100. Latest answer: 11 Nov 2026. The last two answers share fewer than two topics, so no change is shown."
+      "surveyNote": "Survey score is 68 out of 100. Latest answer: 11 Nov 2026. The last two answers share fewer than two topics, so no change is shown.",
+      "suggestions": [
+        {
+          "serviceName": "Financial Literacy Seminar",
+          "reason": "Goals is 56.",
+          "fee": 100
+        }
+      ]
     },
     {
       "id": "M002",
@@ -63,7 +70,8 @@
       "scoreChange": null,
       "reasonShort": "No overdue payments. Overall 99.",
       "transactionSummary": "Payment and savings score is 99 out of 100. Nothing is overdue. Savings equal about 7.3 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": []
     },
     {
       "id": "M003",
@@ -94,7 +102,19 @@
       "scoreChange": 27,
       "reasonShort": "Resilience (8) and goals (2) are low. Savings cover under 1 month of installments. Overall 56.",
       "transactionSummary": "Payment and savings score is 87 out of 100. Nothing is overdue. Savings equal about 0.7 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 25 out of 100. Latest answer: 18 Sep 2026. On the topics both answers mention (day-to-day and resilience), the survey score went from 10 on 29 Dec 2025 to 37 on 18 Sep 2026. It rests on a few sentences, so read it as a rough signal."
+      "surveyNote": "Survey score is 25 out of 100. Latest answer: 18 Sep 2026. On the topics both answers mention (day-to-day and resilience), the survey score went from 10 on 29 Dec 2025 to 37 on 18 Sep 2026. It rests on a few sentences, so read it as a rough signal.",
+      "suggestions": [
+        {
+          "serviceName": "Emergency Share Savings",
+          "reason": "Savings cover under 1 month of installments. Resilience is 8.",
+          "fee": 0
+        },
+        {
+          "serviceName": "Financial Literacy Seminar",
+          "reason": "Goals is 2.",
+          "fee": 100
+        }
+      ]
     },
     {
       "id": "M004",
@@ -125,7 +145,8 @@
       "scoreChange": null,
       "reasonShort": "No overdue payments. Overall 98.",
       "transactionSummary": "Payment and savings score is 98 out of 100. Nothing is overdue. Savings equal about 14.6 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": []
     },
     {
       "id": "M005",
@@ -156,7 +177,14 @@
       "scoreChange": null,
       "reasonShort": "Weakest part: goals (58). Overall 84.",
       "transactionSummary": "Payment and savings score is 99 out of 100. Nothing is overdue. Savings equal about 5.1 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 70 out of 100. Latest answer: 12 Oct 2026."
+      "surveyNote": "Survey score is 70 out of 100. Latest answer: 12 Oct 2026.",
+      "suggestions": [
+        {
+          "serviceName": "Financial Literacy Seminar",
+          "reason": "Goals is 58.",
+          "fee": 100
+        }
+      ]
     },
     {
       "id": "M006",
@@ -187,7 +215,8 @@
       "scoreChange": null,
       "reasonShort": "No part under 60. Overall 91.",
       "transactionSummary": "Payment and savings score is 96 out of 100. Nothing is overdue. Savings equal about 3.2 months of installments. Deposits in 3 of the last 4 quarters.",
-      "surveyNote": "Survey score is 86 out of 100. Latest answer: 10 Sep 2026. The last two answers share fewer than two topics, so no change is shown."
+      "surveyNote": "Survey score is 86 out of 100. Latest answer: 10 Sep 2026. The last two answers share fewer than two topics, so no change is shown.",
+      "suggestions": []
     },
     {
       "id": "M007",
@@ -218,7 +247,8 @@
       "scoreChange": null,
       "reasonShort": "Confidence is low (8). Overall 70.",
       "transactionSummary": "Payment and savings score is 96 out of 100. Nothing is overdue. Savings equal about 2.5 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 45 out of 100. Latest answer: 9 Dec 2025. This answer is more than 90 days old."
+      "surveyNote": "Survey score is 45 out of 100. Latest answer: 9 Dec 2025. This answer is more than 90 days old.",
+      "suggestions": []
     },
     {
       "id": "M008",
@@ -249,7 +279,19 @@
       "scoreChange": -5,
       "reasonShort": "Resilience is low (30). Overall 73.",
       "transactionSummary": "Payment and savings score is 95 out of 100. Nothing is overdue. Savings equal about 5.5 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 52 out of 100. Latest answer: 17 Nov 2026. On the topics both answers mention (day-to-day and resilience), the survey score went from 57 on 28 Apr 2026 to 52 on 17 Nov 2026. It rests on a few sentences, so read it as a rough signal."
+      "surveyNote": "Survey score is 52 out of 100. Latest answer: 17 Nov 2026. On the topics both answers mention (day-to-day and resilience), the survey score went from 57 on 28 Apr 2026 to 52 on 17 Nov 2026. It rests on a few sentences, so read it as a rough signal.",
+      "suggestions": [
+        {
+          "serviceName": "Emergency Share Savings",
+          "reason": "Resilience is 30.",
+          "fee": 0
+        },
+        {
+          "serviceName": "MBA Insurance",
+          "reason": "Resilience is 30, and savings cover 1 month or more.",
+          "fee": 600
+        }
+      ]
     },
     {
       "id": "M009",
@@ -280,7 +322,14 @@
       "scoreChange": null,
       "reasonShort": "Weakest part: goals (57). Overall 74.",
       "transactionSummary": "Payment and savings score is 92 out of 100. No installments to judge yet. Savings equal about 3.5 months of installments. Deposits in 3 of the last 4 quarters.",
-      "surveyNote": "Survey score is 57 out of 100. Latest answer: 31 Oct 2026."
+      "surveyNote": "Survey score is 57 out of 100. Latest answer: 31 Oct 2026.",
+      "suggestions": [
+        {
+          "serviceName": "Financial Literacy Seminar",
+          "reason": "Goals is 57.",
+          "fee": 100
+        }
+      ]
     },
     {
       "id": "M010",
@@ -311,7 +360,8 @@
       "scoreChange": null,
       "reasonShort": "No overdue payments. Overall 92.",
       "transactionSummary": "Payment and savings score is 92 out of 100. Nothing is overdue. Savings equal about 14.5 months of installments. Deposits in 3 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": []
     },
     {
       "id": "M011",
@@ -342,7 +392,14 @@
       "scoreChange": 0,
       "reasonShort": "PHP 2,414 overdue. Overall 77.",
       "transactionSummary": "Payment and savings score is 74 out of 100. PHP 2,414 is overdue. Savings equal about 2.1 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 79 out of 100. Latest answer: 30 Oct 2026. On the topics both answers mention (resilience, goals, and confidence), the survey score stayed at 82 from 7 Jan 2026 to 30 Oct 2026. It rests on a few sentences, so read it as a rough signal."
+      "surveyNote": "Survey score is 79 out of 100. Latest answer: 30 Oct 2026. On the topics both answers mention (resilience, goals, and confidence), the survey score stayed at 82 from 7 Jan 2026 to 30 Oct 2026. It rests on a few sentences, so read it as a rough signal.",
+      "suggestions": [
+        {
+          "serviceName": "Debt Counselling",
+          "reason": "PHP 2,414 is overdue.",
+          "fee": 0
+        }
+      ]
     },
     {
       "id": "M012",
@@ -373,7 +430,8 @@
       "scoreChange": null,
       "reasonShort": "Weakest part: resilience (58). Overall 89.",
       "transactionSummary": "Payment and savings score is 99 out of 100. Nothing is overdue. Savings equal about 4.5 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 78 out of 100. Latest answer: 30 Oct 2026. The last two answers share fewer than two topics, so no change is shown."
+      "surveyNote": "Survey score is 78 out of 100. Latest answer: 30 Oct 2026. The last two answers share fewer than two topics, so no change is shown.",
+      "suggestions": []
     },
     {
       "id": "M013",
@@ -404,7 +462,14 @@
       "scoreChange": null,
       "reasonShort": "Day-to-day (29) and goals (1) are low. Overall 67.",
       "transactionSummary": "Payment and savings score is 95 out of 100. Nothing is overdue. Savings equal about 4.7 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 40 out of 100. Latest answer: 8 Sep 2026."
+      "surveyNote": "Survey score is 40 out of 100. Latest answer: 8 Sep 2026.",
+      "suggestions": [
+        {
+          "serviceName": "Financial Literacy Seminar",
+          "reason": "Day-to-day is 29. Goals is 1.",
+          "fee": 100
+        }
+      ]
     },
     {
       "id": "M014",
@@ -435,7 +500,14 @@
       "scoreChange": null,
       "reasonShort": "Confidence is low (39). Overall 80.",
       "transactionSummary": "Payment and savings score is 93 out of 100. Nothing is overdue. Savings equal about 4.6 months of installments. Deposits in 2 of the last 4 quarters.",
-      "surveyNote": "Survey score is 67 out of 100. Latest answer: 31 Oct 2026."
+      "surveyNote": "Survey score is 67 out of 100. Latest answer: 31 Oct 2026.",
+      "suggestions": [
+        {
+          "serviceName": "Daily Savings",
+          "reason": "Deposits in 2 of the last 4 quarters.",
+          "fee": 0
+        }
+      ]
     },
     {
       "id": "M015",
@@ -466,7 +538,8 @@
       "scoreChange": null,
       "reasonShort": "No part under 60. Overall 90.",
       "transactionSummary": "Payment and savings score is 96 out of 100. Nothing is overdue. Savings equal about 4.4 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 84 out of 100. Latest answer: 7 Sep 2026."
+      "surveyNote": "Survey score is 84 out of 100. Latest answer: 7 Sep 2026.",
+      "suggestions": []
     },
     {
       "id": "M016",
@@ -497,7 +570,14 @@
       "scoreChange": 20,
       "reasonShort": "Day-to-day is low (2). Overall 72.",
       "transactionSummary": "Payment and savings score is 91 out of 100. Nothing is overdue. Savings equal about 2.1 months of installments. Deposits in 3 of the last 4 quarters.",
-      "surveyNote": "Survey score is 54 out of 100. Latest answer: 7 Nov 2026. On the topics both answers mention (resilience and goals), the survey score went from 60 on 18 Jul 2026 to 80 on 7 Nov 2026. It rests on a few sentences, so read it as a rough signal."
+      "surveyNote": "Survey score is 54 out of 100. Latest answer: 7 Nov 2026. On the topics both answers mention (resilience and goals), the survey score went from 60 on 18 Jul 2026 to 80 on 7 Nov 2026. It rests on a few sentences, so read it as a rough signal.",
+      "suggestions": [
+        {
+          "serviceName": "Financial Literacy Seminar",
+          "reason": "Day-to-day is 2.",
+          "fee": 100
+        }
+      ]
     },
     {
       "id": "M017",
@@ -528,7 +608,14 @@
       "scoreChange": null,
       "reasonShort": "No overdue payments. Overall 93.",
       "transactionSummary": "Payment and savings score is 93 out of 100. Nothing is overdue. Savings equal about 4.5 months of installments. Deposits in 2 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": [
+        {
+          "serviceName": "Daily Savings",
+          "reason": "Deposits in 2 of the last 4 quarters.",
+          "fee": 0
+        }
+      ]
     },
     {
       "id": "M018",
@@ -559,7 +646,14 @@
       "scoreChange": -4,
       "reasonShort": "Confidence is low (5). PHP 747 overdue. Overall 72.",
       "transactionSummary": "Payment and savings score is 81 out of 100. PHP 747 is overdue. Savings equal about 5.6 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 63 out of 100. Latest answer: 15 Sep 2026. On the topics both answers mention (day-to-day and goals), the survey score went from 85 on 5 Aug 2026 to 81 on 15 Sep 2026. It rests on a few sentences, so read it as a rough signal."
+      "surveyNote": "Survey score is 63 out of 100. Latest answer: 15 Sep 2026. On the topics both answers mention (day-to-day and goals), the survey score went from 85 on 5 Aug 2026 to 81 on 15 Sep 2026. It rests on a few sentences, so read it as a rough signal.",
+      "suggestions": [
+        {
+          "serviceName": "Debt Counselling",
+          "reason": "PHP 747 is overdue.",
+          "fee": 0
+        }
+      ]
     },
     {
       "id": "M019",
@@ -590,7 +684,14 @@
       "scoreChange": null,
       "reasonShort": "Day-to-day is low (2). Overall 82.",
       "transactionSummary": "Payment and savings score is 98 out of 100. Nothing is overdue. Savings equal about 4.1 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 66 out of 100. Latest answer: 13 Oct 2026."
+      "surveyNote": "Survey score is 66 out of 100. Latest answer: 13 Oct 2026.",
+      "suggestions": [
+        {
+          "serviceName": "Financial Literacy Seminar",
+          "reason": "Day-to-day is 2.",
+          "fee": 100
+        }
+      ]
     },
     {
       "id": "M020",
@@ -621,7 +722,8 @@
       "scoreChange": 11,
       "reasonShort": "No part under 60. Overall 96.",
       "transactionSummary": "Payment and savings score is 96 out of 100. Nothing is overdue. Savings equal about 3.5 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 97 out of 100. Latest answer: 10 Oct 2026. On the topics both answers mention (resilience and confidence), the survey score went from 85 on 16 May 2026 to 96 on 10 Oct 2026. It rests on a few sentences, so read it as a rough signal."
+      "surveyNote": "Survey score is 97 out of 100. Latest answer: 10 Oct 2026. On the topics both answers mention (resilience and confidence), the survey score went from 85 on 16 May 2026 to 96 on 10 Oct 2026. It rests on a few sentences, so read it as a rough signal.",
+      "suggestions": []
     },
     {
       "id": "M021",
@@ -652,7 +754,8 @@
       "scoreChange": null,
       "reasonShort": "No overdue payments. Overall 99.",
       "transactionSummary": "Payment and savings score is 99 out of 100. Nothing is overdue. Savings equal about 20.5 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": []
     },
     {
       "id": "M022",
@@ -683,7 +786,14 @@
       "scoreChange": null,
       "reasonShort": "Savings cover under 1 month of installments. Overall 85.",
       "transactionSummary": "Payment and savings score is 85 out of 100. Nothing is overdue. Savings equal about 0.2 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": [
+        {
+          "serviceName": "Emergency Share Savings",
+          "reason": "Savings cover under 1 month of installments.",
+          "fee": 0
+        }
+      ]
     },
     {
       "id": "M023",
@@ -714,7 +824,19 @@
       "scoreChange": 25,
       "reasonShort": "Resilience (7) and confidence (9) are low. Overall 64.",
       "transactionSummary": "Payment and savings score is 90 out of 100. Nothing is overdue. Savings equal about 1.6 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 38 out of 100. Latest answer: 27 Aug 2026. This answer is more than 90 days old. On the topics both answers mention (day-to-day and goals), the survey score went from 43 on 4 Apr 2026 to 68 on 27 Aug 2026. It rests on a few sentences, so read it as a rough signal."
+      "surveyNote": "Survey score is 38 out of 100. Latest answer: 27 Aug 2026. This answer is more than 90 days old. On the topics both answers mention (day-to-day and goals), the survey score went from 43 on 4 Apr 2026 to 68 on 27 Aug 2026. It rests on a few sentences, so read it as a rough signal.",
+      "suggestions": [
+        {
+          "serviceName": "Emergency Share Savings",
+          "reason": "Resilience is 7.",
+          "fee": 0
+        },
+        {
+          "serviceName": "MBA Insurance",
+          "reason": "Resilience is 7, and savings cover 1 month or more.",
+          "fee": 600
+        }
+      ]
     },
     {
       "id": "M024",
@@ -745,7 +867,8 @@
       "scoreChange": null,
       "reasonShort": "No overdue payments. Overall 99.",
       "transactionSummary": "Payment and savings score is 99 out of 100. Nothing is overdue. Savings equal about 4 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": []
     },
     {
       "id": "M025",
@@ -776,7 +899,8 @@
       "scoreChange": null,
       "reasonShort": "No overdue payments. Overall 85.",
       "transactionSummary": "Payment and savings score is 85 out of 100. Nothing is overdue. Savings equal about 1.3 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": []
     },
     {
       "id": "M026",
@@ -807,7 +931,8 @@
       "scoreChange": null,
       "reasonShort": "No overdue payments. Overall 97.",
       "transactionSummary": "Payment and savings score is 97 out of 100. Nothing is overdue. Savings equal about 8.2 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": []
     },
     {
       "id": "M027",
@@ -838,7 +963,8 @@
       "scoreChange": null,
       "reasonShort": "No overdue payments. Overall 97.",
       "transactionSummary": "Payment and savings score is 97 out of 100. Nothing is overdue. Savings equal about 2.7 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": []
     },
     {
       "id": "M028",
@@ -869,7 +995,8 @@
       "scoreChange": null,
       "reasonShort": "No overdue payments. Overall 91.",
       "transactionSummary": "Payment and savings score is 91 out of 100. Nothing is overdue. Savings equal about 2.2 months of installments. Deposits in 3 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": []
     },
     {
       "id": "M029",
@@ -900,7 +1027,24 @@
       "scoreChange": null,
       "reasonShort": "Resilience is low (8). PHP 1,931 overdue. Savings cover under 1 month of installments. Overall 36.",
       "transactionSummary": "Payment and savings score is 63 out of 100. PHP 1,931 is overdue. Savings equal less than 0.1 months of installments. Deposits in 1 of the last 4 quarters.",
-      "surveyNote": "Survey score is 8 out of 100. Latest answer: 13 Jun 2026. This answer is more than 90 days old."
+      "surveyNote": "Survey score is 8 out of 100. Latest answer: 13 Jun 2026. This answer is more than 90 days old.",
+      "suggestions": [
+        {
+          "serviceName": "Debt Counselling",
+          "reason": "PHP 1,931 is overdue.",
+          "fee": 0
+        },
+        {
+          "serviceName": "Emergency Share Savings",
+          "reason": "Savings cover under 1 month of installments. Resilience is 8.",
+          "fee": 0
+        },
+        {
+          "serviceName": "Daily Savings",
+          "reason": "Deposits in 1 of the last 4 quarters.",
+          "fee": 0
+        }
+      ]
     },
     {
       "id": "M030",
@@ -931,7 +1075,19 @@
       "scoreChange": null,
       "reasonShort": "Day-to-day (21) and goals (4) are low. Savings cover under 1 month of installments. Overall 53.",
       "transactionSummary": "Payment and savings score is 84 out of 100. Nothing is overdue. Savings equal about 0.1 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 23 out of 100. Latest answer: 18 Apr 2026. This answer is more than 90 days old."
+      "surveyNote": "Survey score is 23 out of 100. Latest answer: 18 Apr 2026. This answer is more than 90 days old.",
+      "suggestions": [
+        {
+          "serviceName": "Emergency Share Savings",
+          "reason": "Savings cover under 1 month of installments.",
+          "fee": 0
+        },
+        {
+          "serviceName": "Financial Literacy Seminar",
+          "reason": "Day-to-day is 21. Goals is 4.",
+          "fee": 100
+        }
+      ]
     },
     {
       "id": "M031",
@@ -962,7 +1118,8 @@
       "scoreChange": 24,
       "reasonShort": "No part under 60. Overall 94.",
       "transactionSummary": "Payment and savings score is 99 out of 100. Nothing is overdue. Savings equal about 4.3 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 88 out of 100. Latest answer: 11 Nov 2026. On the topics both answers mention (day-to-day, goals, and confidence), the survey score went from 64 on 18 Mar 2026 to 88 on 11 Nov 2026. It rests on a few sentences, so read it as a rough signal."
+      "surveyNote": "Survey score is 88 out of 100. Latest answer: 11 Nov 2026. On the topics both answers mention (day-to-day, goals, and confidence), the survey score went from 64 on 18 Mar 2026 to 88 on 11 Nov 2026. It rests on a few sentences, so read it as a rough signal.",
+      "suggestions": []
     },
     {
       "id": "M032",
@@ -993,7 +1150,8 @@
       "scoreChange": null,
       "reasonShort": "No overdue payments. Overall 96.",
       "transactionSummary": "Payment and savings score is 96 out of 100. Nothing is overdue. Savings equal about 2.3 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": []
     },
     {
       "id": "M033",
@@ -1024,7 +1182,19 @@
       "scoreChange": null,
       "reasonShort": "Day-to-day (3) and confidence (6) are low. PHP 1,780 overdue. Overall 46.",
       "transactionSummary": "Payment and savings score is 66 out of 100. PHP 1,780 is overdue. Savings equal about 1.5 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 26 out of 100. Latest answer: 13 Aug 2026. This answer is more than 90 days old."
+      "surveyNote": "Survey score is 26 out of 100. Latest answer: 13 Aug 2026. This answer is more than 90 days old.",
+      "suggestions": [
+        {
+          "serviceName": "Debt Counselling",
+          "reason": "PHP 1,780 is overdue.",
+          "fee": 0
+        },
+        {
+          "serviceName": "Financial Literacy Seminar",
+          "reason": "Day-to-day is 3.",
+          "fee": 100
+        }
+      ]
     },
     {
       "id": "M034",
@@ -1055,7 +1225,8 @@
       "scoreChange": -3,
       "reasonShort": "No part under 60. Overall 96.",
       "transactionSummary": "Payment and savings score is 98 out of 100. Nothing is overdue. Savings equal about 6.9 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 93 out of 100. Latest answer: 31 Jan 2026. This answer is more than 90 days old. On the topics both answers mention (goals and confidence), the survey score went from 94 on 1 Dec 2025 to 91 on 31 Jan 2026. It rests on a few sentences, so read it as a rough signal."
+      "surveyNote": "Survey score is 93 out of 100. Latest answer: 31 Jan 2026. This answer is more than 90 days old. On the topics both answers mention (goals and confidence), the survey score went from 94 on 1 Dec 2025 to 91 on 31 Jan 2026. It rests on a few sentences, so read it as a rough signal.",
+      "suggestions": []
     },
     {
       "id": "M035",
@@ -1086,7 +1257,14 @@
       "scoreChange": null,
       "reasonShort": "PHP 515 overdue. Overall 94.",
       "transactionSummary": "Payment and savings score is 94 out of 100. PHP 515 is overdue. Savings equal about 3.6 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": [
+        {
+          "serviceName": "Debt Counselling",
+          "reason": "PHP 515 is overdue.",
+          "fee": 0
+        }
+      ]
     },
     {
       "id": "M036",
@@ -1117,7 +1295,8 @@
       "scoreChange": null,
       "reasonShort": "No overdue payments. Overall 90.",
       "transactionSummary": "Payment and savings score is 90 out of 100. Nothing is overdue. Savings equal about 5 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": []
     },
     {
       "id": "M037",
@@ -1148,7 +1327,14 @@
       "scoreChange": null,
       "reasonShort": "PHP 1,820 overdue. Overall 86.",
       "transactionSummary": "Payment and savings score is 86 out of 100. PHP 1,820 is overdue. Savings equal about 3 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": [
+        {
+          "serviceName": "Debt Counselling",
+          "reason": "PHP 1,820 is overdue.",
+          "fee": 0
+        }
+      ]
     },
     {
       "id": "M038",
@@ -1179,7 +1365,8 @@
       "scoreChange": null,
       "reasonShort": "No part under 60. Overall 90.",
       "transactionSummary": "Payment and savings score is 98 out of 100. Nothing is overdue. Savings equal about 38.5 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 82 out of 100. Latest answer: 4 Sep 2026."
+      "surveyNote": "Survey score is 82 out of 100. Latest answer: 4 Sep 2026.",
+      "suggestions": []
     },
     {
       "id": "M039",
@@ -1210,7 +1397,19 @@
       "scoreChange": null,
       "reasonShort": "PHP 2,048 overdue. Savings cover under 1 month of installments. Overall 50.",
       "transactionSummary": "Payment and savings score is 50 out of 100. PHP 2,048 is overdue. Savings equal about 0.9 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": [
+        {
+          "serviceName": "Debt Counselling",
+          "reason": "PHP 2,048 is overdue.",
+          "fee": 0
+        },
+        {
+          "serviceName": "Emergency Share Savings",
+          "reason": "Savings cover under 1 month of installments.",
+          "fee": 0
+        }
+      ]
     },
     {
       "id": "M040",
@@ -1241,7 +1440,14 @@
       "scoreChange": null,
       "reasonShort": "PHP 2,277 overdue. Overall 77.",
       "transactionSummary": "Payment and savings score is 63 out of 100. PHP 2,277 is overdue. Savings equal about 4.7 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 91 out of 100. Latest answer: 28 Nov 2026. The last two answers share fewer than two topics, so no change is shown."
+      "surveyNote": "Survey score is 91 out of 100. Latest answer: 28 Nov 2026. The last two answers share fewer than two topics, so no change is shown.",
+      "suggestions": [
+        {
+          "serviceName": "Debt Counselling",
+          "reason": "PHP 2,277 is overdue.",
+          "fee": 0
+        }
+      ]
     },
     {
       "id": "M041",
@@ -1272,7 +1478,14 @@
       "scoreChange": null,
       "reasonShort": "Day-to-day is low (4). Overall 77.",
       "transactionSummary": "Payment and savings score is 96 out of 100. Nothing is overdue. Savings equal about 3.1 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 58 out of 100. Latest answer: 7 Aug 2026. This answer is more than 90 days old."
+      "surveyNote": "Survey score is 58 out of 100. Latest answer: 7 Aug 2026. This answer is more than 90 days old.",
+      "suggestions": [
+        {
+          "serviceName": "Financial Literacy Seminar",
+          "reason": "Day-to-day is 4.",
+          "fee": 100
+        }
+      ]
     },
     {
       "id": "M042",
@@ -1303,7 +1516,19 @@
       "scoreChange": null,
       "reasonShort": "PHP 2,486 overdue. Savings cover under 1 month of installments. Overall 70.",
       "transactionSummary": "Payment and savings score is 49 out of 100. PHP 2,486 is overdue. Savings equal about 0.4 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 92 out of 100. Latest answer: 14 Jul 2026. This answer is more than 90 days old."
+      "surveyNote": "Survey score is 92 out of 100. Latest answer: 14 Jul 2026. This answer is more than 90 days old.",
+      "suggestions": [
+        {
+          "serviceName": "Debt Counselling",
+          "reason": "PHP 2,486 is overdue.",
+          "fee": 0
+        },
+        {
+          "serviceName": "Emergency Share Savings",
+          "reason": "Savings cover under 1 month of installments.",
+          "fee": 0
+        }
+      ]
     },
     {
       "id": "M043",
@@ -1334,7 +1559,14 @@
       "scoreChange": null,
       "reasonShort": "No overdue payments. Overall 92.",
       "transactionSummary": "Payment and savings score is 92 out of 100. Nothing is overdue. Savings equal about 3.6 months of installments. Deposits in 2 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": [
+        {
+          "serviceName": "Daily Savings",
+          "reason": "Deposits in 2 of the last 4 quarters.",
+          "fee": 0
+        }
+      ]
     },
     {
       "id": "M044",
@@ -1365,7 +1597,14 @@
       "scoreChange": null,
       "reasonShort": "Savings cover under 1 month of installments. Overall 82.",
       "transactionSummary": "Payment and savings score is 82 out of 100. Nothing is overdue. Savings equal about 0.2 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": [
+        {
+          "serviceName": "Emergency Share Savings",
+          "reason": "Savings cover under 1 month of installments.",
+          "fee": 0
+        }
+      ]
     },
     {
       "id": "M045",
@@ -1396,7 +1635,8 @@
       "scoreChange": null,
       "reasonShort": "Weakest part: day-to-day (58). Overall 88.",
       "transactionSummary": "Payment and savings score is 99 out of 100. Nothing is overdue. Savings equal about 4.1 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 78 out of 100. Latest answer: 9 Mar 2026. This answer is more than 90 days old."
+      "surveyNote": "Survey score is 78 out of 100. Latest answer: 9 Mar 2026. This answer is more than 90 days old.",
+      "suggestions": []
     },
     {
       "id": "M046",
@@ -1427,7 +1667,8 @@
       "scoreChange": null,
       "reasonShort": "No overdue payments. Overall 92.",
       "transactionSummary": "Payment and savings score is 92 out of 100. Nothing is overdue. Savings equal about 1.6 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": []
     },
     {
       "id": "M047",
@@ -1458,7 +1699,19 @@
       "scoreChange": 17,
       "reasonShort": "Day-to-day is low (20). PHP 1,020 overdue. Overall 65.",
       "transactionSummary": "Payment and savings score is 69 out of 100. PHP 1,020 is overdue. Savings equal about 1.8 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 61 out of 100. Latest answer: 13 Nov 2026. On the topics both answers mention (day-to-day, goals, and confidence), the survey score went from 39 on 17 Apr 2026 to 56 on 13 Nov 2026. It rests on a few sentences, so read it as a rough signal."
+      "surveyNote": "Survey score is 61 out of 100. Latest answer: 13 Nov 2026. On the topics both answers mention (day-to-day, goals, and confidence), the survey score went from 39 on 17 Apr 2026 to 56 on 13 Nov 2026. It rests on a few sentences, so read it as a rough signal.",
+      "suggestions": [
+        {
+          "serviceName": "Debt Counselling",
+          "reason": "PHP 1,020 is overdue.",
+          "fee": 0
+        },
+        {
+          "serviceName": "Financial Literacy Seminar",
+          "reason": "Day-to-day is 20. Goals is 53.",
+          "fee": 100
+        }
+      ]
     },
     {
       "id": "M048",
@@ -1489,7 +1742,8 @@
       "scoreChange": null,
       "reasonShort": "No overdue payments. Overall 99.",
       "transactionSummary": "Payment and savings score is 99 out of 100. Nothing is overdue. Savings equal about 7.4 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": []
     },
     {
       "id": "M049",
@@ -1520,7 +1774,14 @@
       "scoreChange": null,
       "reasonShort": "Goals is low (26). Overall 76.",
       "transactionSummary": "Payment and savings score is 97 out of 100. Nothing is overdue. Savings equal about 21 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 56 out of 100. Latest answer: 1 Sep 2026. The last two answers share fewer than two topics, so no change is shown."
+      "surveyNote": "Survey score is 56 out of 100. Latest answer: 1 Sep 2026. The last two answers share fewer than two topics, so no change is shown.",
+      "suggestions": [
+        {
+          "serviceName": "Financial Literacy Seminar",
+          "reason": "Goals is 26.",
+          "fee": 100
+        }
+      ]
     },
     {
       "id": "M050",
@@ -1551,7 +1812,8 @@
       "scoreChange": null,
       "reasonShort": "No part under 60. Overall 98.",
       "transactionSummary": "Payment and savings score is 97 out of 100. Nothing is overdue. Savings equal about 2.7 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 99 out of 100. Latest answer: 10 May 2026. This answer is more than 90 days old. The last two answers share fewer than two topics, so no change is shown."
+      "surveyNote": "Survey score is 99 out of 100. Latest answer: 10 May 2026. This answer is more than 90 days old. The last two answers share fewer than two topics, so no change is shown.",
+      "suggestions": []
     },
     {
       "id": "M051",
@@ -1582,7 +1844,8 @@
       "scoreChange": -2,
       "reasonShort": "No part under 60. Overall 96.",
       "transactionSummary": "Payment and savings score is 98 out of 100. Nothing is overdue. Savings equal about 6.9 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 94 out of 100. Latest answer: 18 Nov 2026. On the topics both answers mention (day-to-day and goals), the survey score went from 96 on 25 Sep 2026 to 94 on 18 Nov 2026. It rests on a few sentences, so read it as a rough signal."
+      "surveyNote": "Survey score is 94 out of 100. Latest answer: 18 Nov 2026. On the topics both answers mention (day-to-day and goals), the survey score went from 96 on 25 Sep 2026 to 94 on 18 Nov 2026. It rests on a few sentences, so read it as a rough signal.",
+      "suggestions": []
     },
     {
       "id": "M052",
@@ -1613,7 +1876,8 @@
       "scoreChange": null,
       "reasonShort": "No part under 60. Overall 93.",
       "transactionSummary": "Payment and savings score is 98 out of 100. Nothing is overdue. Savings equal about 2.8 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 89 out of 100. Latest answer: 13 Jul 2026. This answer is more than 90 days old. The last two answers share fewer than two topics, so no change is shown."
+      "surveyNote": "Survey score is 89 out of 100. Latest answer: 13 Jul 2026. This answer is more than 90 days old. The last two answers share fewer than two topics, so no change is shown.",
+      "suggestions": []
     },
     {
       "id": "M053",
@@ -1644,7 +1908,8 @@
       "scoreChange": null,
       "reasonShort": "No overdue payments. Overall 97.",
       "transactionSummary": "Payment and savings score is 97 out of 100. Nothing is overdue. Savings equal about 5.7 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": []
     },
     {
       "id": "M054",
@@ -1675,7 +1940,8 @@
       "scoreChange": null,
       "reasonShort": "No part under 60. Overall 96.",
       "transactionSummary": "Payment and savings score is 98 out of 100. Nothing is overdue. Savings equal about 6.1 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 93 out of 100. Latest answer: 4 Sep 2026. The last two answers share fewer than two topics, so no change is shown."
+      "surveyNote": "Survey score is 93 out of 100. Latest answer: 4 Sep 2026. The last two answers share fewer than two topics, so no change is shown.",
+      "suggestions": []
     },
     {
       "id": "M055",
@@ -1706,7 +1972,14 @@
       "scoreChange": null,
       "reasonShort": "Goals is low (6). Overall 75.",
       "transactionSummary": "Payment and savings score is 97 out of 100. Nothing is overdue. Savings equal about 6.8 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 53 out of 100. Latest answer: 14 Sep 2026. The last two answers share fewer than two topics, so no change is shown."
+      "surveyNote": "Survey score is 53 out of 100. Latest answer: 14 Sep 2026. The last two answers share fewer than two topics, so no change is shown.",
+      "suggestions": [
+        {
+          "serviceName": "Financial Literacy Seminar",
+          "reason": "Goals is 6.",
+          "fee": 100
+        }
+      ]
     },
     {
       "id": "M056",
@@ -1737,7 +2010,8 @@
       "scoreChange": null,
       "reasonShort": "No overdue payments. Overall 99.",
       "transactionSummary": "Payment and savings score is 99 out of 100. Nothing is overdue. Savings equal about 7.5 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": []
     },
     {
       "id": "M057",
@@ -1768,7 +2042,14 @@
       "scoreChange": null,
       "reasonShort": "Day-to-day is low (31). Overall 75.",
       "transactionSummary": "Payment and savings score is 91 out of 100. Nothing is overdue. Savings equal about 1.4 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 60 out of 100. Latest answer: 14 Nov 2026."
+      "surveyNote": "Survey score is 60 out of 100. Latest answer: 14 Nov 2026.",
+      "suggestions": [
+        {
+          "serviceName": "Financial Literacy Seminar",
+          "reason": "Day-to-day is 31.",
+          "fee": 100
+        }
+      ]
     },
     {
       "id": "M058",
@@ -1799,7 +2080,14 @@
       "scoreChange": null,
       "reasonShort": "PHP 2,355 overdue. Overall 71.",
       "transactionSummary": "Payment and savings score is 66 out of 100. PHP 2,355 is overdue. Savings equal about 5.5 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 76 out of 100. Latest answer: 5 Nov 2026."
+      "surveyNote": "Survey score is 76 out of 100. Latest answer: 5 Nov 2026.",
+      "suggestions": [
+        {
+          "serviceName": "Debt Counselling",
+          "reason": "PHP 2,355 is overdue.",
+          "fee": 0
+        }
+      ]
     },
     {
       "id": "M059",
@@ -1830,7 +2118,14 @@
       "scoreChange": null,
       "reasonShort": "Goals is low (2). Overall 76.",
       "transactionSummary": "Payment and savings score is 92 out of 100. Nothing is overdue. Savings equal about 1.7 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 60 out of 100. Latest answer: 18 Oct 2026."
+      "surveyNote": "Survey score is 60 out of 100. Latest answer: 18 Oct 2026.",
+      "suggestions": [
+        {
+          "serviceName": "Financial Literacy Seminar",
+          "reason": "Goals is 2.",
+          "fee": 100
+        }
+      ]
     },
     {
       "id": "M060",
@@ -1861,7 +2156,24 @@
       "scoreChange": null,
       "reasonShort": "PHP 1,430 overdue. Savings cover under 1 month of installments. Overall 61.",
       "transactionSummary": "Payment and savings score is 61 out of 100. PHP 1,430 is overdue. Savings equal about 0.2 months of installments. Deposits in 2 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": [
+        {
+          "serviceName": "Debt Counselling",
+          "reason": "PHP 1,430 is overdue.",
+          "fee": 0
+        },
+        {
+          "serviceName": "Emergency Share Savings",
+          "reason": "Savings cover under 1 month of installments.",
+          "fee": 0
+        },
+        {
+          "serviceName": "Daily Savings",
+          "reason": "Deposits in 2 of the last 4 quarters.",
+          "fee": 0
+        }
+      ]
     },
     {
       "id": "M061",
@@ -1892,7 +2204,8 @@
       "scoreChange": null,
       "reasonShort": "No part under 60. Overall 88.",
       "transactionSummary": "Payment and savings score is 96 out of 100. Nothing is overdue. Savings equal about 20.7 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 80 out of 100. Latest answer: 9 Nov 2026."
+      "surveyNote": "Survey score is 80 out of 100. Latest answer: 9 Nov 2026.",
+      "suggestions": []
     },
     {
       "id": "M062",
@@ -1923,7 +2236,8 @@
       "scoreChange": null,
       "reasonShort": "No overdue payments. Overall 97.",
       "transactionSummary": "Payment and savings score is 97 out of 100. Nothing is overdue. Savings equal about 2.8 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": []
     },
     {
       "id": "M063",
@@ -1954,7 +2268,14 @@
       "scoreChange": null,
       "reasonShort": "PHP 1,949 overdue. Overall 86.",
       "transactionSummary": "Payment and savings score is 80 out of 100. PHP 1,949 is overdue. Savings equal about 6.1 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 93 out of 100. Latest answer: 14 Nov 2026."
+      "surveyNote": "Survey score is 93 out of 100. Latest answer: 14 Nov 2026.",
+      "suggestions": [
+        {
+          "serviceName": "Debt Counselling",
+          "reason": "PHP 1,949 is overdue.",
+          "fee": 0
+        }
+      ]
     },
     {
       "id": "M064",
@@ -1985,7 +2306,8 @@
       "scoreChange": null,
       "reasonShort": "No overdue payments. Overall 99.",
       "transactionSummary": "Payment and savings score is 99 out of 100. Nothing is overdue. Savings equal about 4.1 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": []
     },
     {
       "id": "M065",
@@ -2016,7 +2338,8 @@
       "scoreChange": 35,
       "reasonShort": "No part under 60. Overall 87.",
       "transactionSummary": "Payment and savings score is 99 out of 100. Nothing is overdue. Savings equal about 4.6 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 76 out of 100. Latest answer: 11 Jul 2026. This answer is more than 90 days old. On the topics both answers mention (day-to-day, resilience, goals, and confidence), the survey score went from 41 on 27 Apr 2026 to 76 on 11 Jul 2026. It rests on a few sentences, so read it as a rough signal."
+      "surveyNote": "Survey score is 76 out of 100. Latest answer: 11 Jul 2026. This answer is more than 90 days old. On the topics both answers mention (day-to-day, resilience, goals, and confidence), the survey score went from 41 on 27 Apr 2026 to 76 on 11 Jul 2026. It rests on a few sentences, so read it as a rough signal.",
+      "suggestions": []
     },
     {
       "id": "M066",
@@ -2047,7 +2370,14 @@
       "scoreChange": null,
       "reasonShort": "Savings cover under 1 month of installments. Overall 84.",
       "transactionSummary": "Payment and savings score is 84 out of 100. Nothing is overdue. Savings equal about 0.5 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": [
+        {
+          "serviceName": "Emergency Share Savings",
+          "reason": "Savings cover under 1 month of installments.",
+          "fee": 0
+        }
+      ]
     },
     {
       "id": "M067",
@@ -2078,7 +2408,8 @@
       "scoreChange": null,
       "reasonShort": "No overdue payments. Overall 96.",
       "transactionSummary": "Payment and savings score is 96 out of 100. Nothing is overdue. Savings equal about 9.4 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": []
     },
     {
       "id": "M068",
@@ -2109,7 +2440,19 @@
       "scoreChange": null,
       "reasonShort": "PHP 1,053 overdue. Savings cover under 1 month of installments. Overall 69.",
       "transactionSummary": "Payment and savings score is 69 out of 100. PHP 1,053 is overdue. Savings equal about 0.4 months of installments. Deposits in 3 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": [
+        {
+          "serviceName": "Debt Counselling",
+          "reason": "PHP 1,053 is overdue.",
+          "fee": 0
+        },
+        {
+          "serviceName": "Emergency Share Savings",
+          "reason": "Savings cover under 1 month of installments.",
+          "fee": 0
+        }
+      ]
     },
     {
       "id": "M069",
@@ -2140,7 +2483,8 @@
       "scoreChange": null,
       "reasonShort": "No overdue payments. Overall 94.",
       "transactionSummary": "Payment and savings score is 94 out of 100. Nothing is overdue. Savings equal about 6.9 months of installments. Deposits in 3 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": []
     },
     {
       "id": "M070",
@@ -2171,7 +2515,8 @@
       "scoreChange": null,
       "reasonShort": "Weakest part: day-to-day (55). Overall 89.",
       "transactionSummary": "Payment and savings score is 95 out of 100. Nothing is overdue. Savings equal about 8 months of installments. Deposits in 3 of the last 4 quarters.",
-      "surveyNote": "Survey score is 84 out of 100. Latest answer: 23 Sep 2026."
+      "surveyNote": "Survey score is 84 out of 100. Latest answer: 23 Sep 2026.",
+      "suggestions": []
     },
     {
       "id": "M071",
@@ -2202,7 +2547,14 @@
       "scoreChange": null,
       "reasonShort": "PHP 2,950 overdue. Overall 64.",
       "transactionSummary": "Payment and savings score is 64 out of 100. PHP 2,950 is overdue. Savings equal about 7.6 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": [
+        {
+          "serviceName": "Debt Counselling",
+          "reason": "PHP 2,950 is overdue.",
+          "fee": 0
+        }
+      ]
     },
     {
       "id": "M072",
@@ -2233,7 +2585,14 @@
       "scoreChange": null,
       "reasonShort": "PHP 1,517 overdue. Overall 71.",
       "transactionSummary": "Payment and savings score is 71 out of 100. PHP 1,517 is overdue. Savings equal about 3.3 months of installments. Deposits in 3 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": [
+        {
+          "serviceName": "Debt Counselling",
+          "reason": "PHP 1,517 is overdue.",
+          "fee": 0
+        }
+      ]
     },
     {
       "id": "M073",
@@ -2264,7 +2623,8 @@
       "scoreChange": null,
       "reasonShort": "No overdue payments. Overall 98.",
       "transactionSummary": "Payment and savings score is 98 out of 100. Nothing is overdue. Savings equal about 3.4 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": []
     },
     {
       "id": "M074",
@@ -2295,7 +2655,8 @@
       "scoreChange": null,
       "reasonShort": "No overdue payments. Overall 99.",
       "transactionSummary": "Payment and savings score is 99 out of 100. Nothing is overdue. Savings equal about 8.4 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": []
     },
     {
       "id": "M075",
@@ -2326,7 +2687,14 @@
       "scoreChange": 51,
       "reasonShort": "PHP 657 overdue. Savings cover under 1 month of installments. Overall 80.",
       "transactionSummary": "Payment and savings score is 81 out of 100. PHP 657 is overdue. Savings equal about 0.4 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 80 out of 100. Latest answer: 26 Aug 2026. This answer is more than 90 days old. On the topics both answers mention (day-to-day and goals), the survey score went from 31 on 4 Jun 2026 to 82 on 26 Aug 2026. It rests on a few sentences, so read it as a rough signal."
+      "surveyNote": "Survey score is 80 out of 100. Latest answer: 26 Aug 2026. This answer is more than 90 days old. On the topics both answers mention (day-to-day and goals), the survey score went from 31 on 4 Jun 2026 to 82 on 26 Aug 2026. It rests on a few sentences, so read it as a rough signal.",
+      "suggestions": [
+        {
+          "serviceName": "Emergency Share Savings",
+          "reason": "Savings cover under 1 month of installments.",
+          "fee": 0
+        }
+      ]
     },
     {
       "id": "M076",
@@ -2357,7 +2725,8 @@
       "scoreChange": null,
       "reasonShort": "No overdue payments. Overall 98.",
       "transactionSummary": "Payment and savings score is 98 out of 100. Nothing is overdue. Savings equal about 3.1 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": []
     },
     {
       "id": "M077",
@@ -2388,7 +2757,8 @@
       "scoreChange": null,
       "reasonShort": "No part under 60. Overall 95.",
       "transactionSummary": "Payment and savings score is 95 out of 100. No installments to judge yet. Savings equal about 11.5 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 95 out of 100. Latest answer: 19 Oct 2026."
+      "surveyNote": "Survey score is 95 out of 100. Latest answer: 19 Oct 2026.",
+      "suggestions": []
     },
     {
       "id": "M078",
@@ -2419,7 +2789,8 @@
       "scoreChange": null,
       "reasonShort": "No part under 60. Overall 90.",
       "transactionSummary": "Payment and savings score is 98 out of 100. Nothing is overdue. Savings equal about 20.9 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 83 out of 100. Latest answer: 31 Aug 2026. This answer is more than 90 days old."
+      "surveyNote": "Survey score is 83 out of 100. Latest answer: 31 Aug 2026. This answer is more than 90 days old.",
+      "suggestions": []
     },
     {
       "id": "M079",
@@ -2450,7 +2821,8 @@
       "scoreChange": null,
       "reasonShort": "No overdue payments. Overall 98.",
       "transactionSummary": "Payment and savings score is 98 out of 100. Nothing is overdue. Savings equal about 6.3 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": []
     },
     {
       "id": "M080",
@@ -2481,7 +2853,14 @@
       "scoreChange": -48,
       "reasonShort": "Day-to-day is low (6). Overall 79.",
       "transactionSummary": "Payment and savings score is 99 out of 100. Nothing is overdue. Savings equal about 8.8 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 59 out of 100. Latest answer: 21 Oct 2026. On the topics both answers mention (day-to-day and resilience), the survey score went from 75 on 5 Jun 2026 to 27 on 21 Oct 2026. It rests on a few sentences, so read it as a rough signal."
+      "surveyNote": "Survey score is 59 out of 100. Latest answer: 21 Oct 2026. On the topics both answers mention (day-to-day and resilience), the survey score went from 75 on 5 Jun 2026 to 27 on 21 Oct 2026. It rests on a few sentences, so read it as a rough signal.",
+      "suggestions": [
+        {
+          "serviceName": "Financial Literacy Seminar",
+          "reason": "Day-to-day is 6.",
+          "fee": 100
+        }
+      ]
     },
     {
       "id": "M081",
@@ -2512,7 +2891,24 @@
       "scoreChange": 14,
       "reasonShort": "Day-to-day (29), resilience (29), and confidence (23) are low. PHP 1,673 overdue. Savings cover under 1 month of installments. Overall 46.",
       "transactionSummary": "Payment and savings score is 54 out of 100. PHP 1,673 is overdue. Savings equal less than 0.1 months of installments. Deposits in 1 of the last 4 quarters.",
-      "surveyNote": "Survey score is 39 out of 100. Latest answer: 13 Nov 2026. On the topics both answers mention (day-to-day, goals, and confidence), the survey score went from 28 on 20 Sep 2026 to 42 on 13 Nov 2026. It rests on a few sentences, so read it as a rough signal."
+      "surveyNote": "Survey score is 39 out of 100. Latest answer: 13 Nov 2026. On the topics both answers mention (day-to-day, goals, and confidence), the survey score went from 28 on 20 Sep 2026 to 42 on 13 Nov 2026. It rests on a few sentences, so read it as a rough signal.",
+      "suggestions": [
+        {
+          "serviceName": "Debt Counselling",
+          "reason": "PHP 1,673 is overdue.",
+          "fee": 0
+        },
+        {
+          "serviceName": "Emergency Share Savings",
+          "reason": "Savings cover under 1 month of installments. Resilience is 29.",
+          "fee": 0
+        },
+        {
+          "serviceName": "Financial Literacy Seminar",
+          "reason": "Day-to-day is 29.",
+          "fee": 100
+        }
+      ]
     },
     {
       "id": "M082",
@@ -2543,7 +2939,14 @@
       "scoreChange": null,
       "reasonShort": "Savings cover under 1 month of installments. Overall 85.",
       "transactionSummary": "Payment and savings score is 85 out of 100. Nothing is overdue. Savings equal about 0.2 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": [
+        {
+          "serviceName": "Emergency Share Savings",
+          "reason": "Savings cover under 1 month of installments.",
+          "fee": 0
+        }
+      ]
     },
     {
       "id": "M083",
@@ -2574,7 +2977,14 @@
       "scoreChange": null,
       "reasonShort": "Goals is low (26). Overall 79.",
       "transactionSummary": "Payment and savings score is 89 out of 100. Nothing is overdue. Savings equal about 1.3 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 69 out of 100. Latest answer: 10 Jul 2026. This answer is more than 90 days old."
+      "surveyNote": "Survey score is 69 out of 100. Latest answer: 10 Jul 2026. This answer is more than 90 days old.",
+      "suggestions": [
+        {
+          "serviceName": "Financial Literacy Seminar",
+          "reason": "Goals is 26.",
+          "fee": 100
+        }
+      ]
     },
     {
       "id": "M084",
@@ -2605,7 +3015,8 @@
       "scoreChange": null,
       "reasonShort": "No overdue payments. Overall 96.",
       "transactionSummary": "Payment and savings score is 96 out of 100. Nothing is overdue. Savings equal about 4.4 months of installments. Deposits in 3 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": []
     },
     {
       "id": "M085",
@@ -2636,7 +3047,8 @@
       "scoreChange": null,
       "reasonShort": "No part under 60. Overall 94.",
       "transactionSummary": "Payment and savings score is 97 out of 100. Nothing is overdue. Savings equal about 3.6 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 90 out of 100. Latest answer: 18 Nov 2026."
+      "surveyNote": "Survey score is 90 out of 100. Latest answer: 18 Nov 2026.",
+      "suggestions": []
     },
     {
       "id": "M086",
@@ -2667,7 +3079,8 @@
       "scoreChange": null,
       "reasonShort": "No overdue payments. Overall 99.",
       "transactionSummary": "Payment and savings score is 99 out of 100. Nothing is overdue. Savings equal about 7.3 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": []
     },
     {
       "id": "M087",
@@ -2698,7 +3111,8 @@
       "scoreChange": null,
       "reasonShort": "Weakest part: day-to-day (55). Overall 90.",
       "transactionSummary": "Payment and savings score is 99 out of 100. Nothing is overdue. Savings equal about 4.1 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 81 out of 100. Latest answer: 5 Oct 2026."
+      "surveyNote": "Survey score is 81 out of 100. Latest answer: 5 Oct 2026.",
+      "suggestions": []
     },
     {
       "id": "M088",
@@ -2729,7 +3143,14 @@
       "scoreChange": -46,
       "reasonShort": "Goals is low (12). Overall 82.",
       "transactionSummary": "Payment and savings score is 99 out of 100. Nothing is overdue. Savings equal about 4.2 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 66 out of 100. Latest answer: 17 Nov 2026. On the topics both answers mention (day-to-day and goals), the survey score went from 90 on 7 Oct 2026 to 44 on 17 Nov 2026. It rests on a few sentences, so read it as a rough signal."
+      "surveyNote": "Survey score is 66 out of 100. Latest answer: 17 Nov 2026. On the topics both answers mention (day-to-day and goals), the survey score went from 90 on 7 Oct 2026 to 44 on 17 Nov 2026. It rests on a few sentences, so read it as a rough signal.",
+      "suggestions": [
+        {
+          "serviceName": "Financial Literacy Seminar",
+          "reason": "Goals is 12.",
+          "fee": 100
+        }
+      ]
     },
     {
       "id": "M089",
@@ -2760,7 +3181,14 @@
       "scoreChange": 22,
       "reasonShort": "PHP 1,840 overdue. Overall 74.",
       "transactionSummary": "Payment and savings score is 66 out of 100. PHP 1,840 is overdue. Savings equal about 11.4 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 81 out of 100. Latest answer: 9 Feb 2026. This answer is more than 90 days old. On the topics both answers mention (day-to-day and resilience), the survey score went from 69 on 17 Dec 2025 to 91 on 9 Feb 2026. It rests on a few sentences, so read it as a rough signal."
+      "surveyNote": "Survey score is 81 out of 100. Latest answer: 9 Feb 2026. This answer is more than 90 days old. On the topics both answers mention (day-to-day and resilience), the survey score went from 69 on 17 Dec 2025 to 91 on 9 Feb 2026. It rests on a few sentences, so read it as a rough signal.",
+      "suggestions": [
+        {
+          "serviceName": "Debt Counselling",
+          "reason": "PHP 1,840 is overdue.",
+          "fee": 0
+        }
+      ]
     },
     {
       "id": "M090",
@@ -2791,7 +3219,8 @@
       "scoreChange": null,
       "reasonShort": "No overdue payments. Overall 87.",
       "transactionSummary": "Payment and savings score is 87 out of 100. Nothing is overdue. Savings equal about 1.2 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": []
     },
     {
       "id": "M091",
@@ -2822,7 +3251,14 @@
       "scoreChange": null,
       "reasonShort": "Goals is low (34). Overall 77.",
       "transactionSummary": "Payment and savings score is 99 out of 100. Nothing is overdue. Savings equal about 4 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 56 out of 100. Latest answer: 4 Feb 2026. This answer is more than 90 days old."
+      "surveyNote": "Survey score is 56 out of 100. Latest answer: 4 Feb 2026. This answer is more than 90 days old.",
+      "suggestions": [
+        {
+          "serviceName": "Financial Literacy Seminar",
+          "reason": "Goals is 34.",
+          "fee": 100
+        }
+      ]
     },
     {
       "id": "M092",
@@ -2853,7 +3289,8 @@
       "scoreChange": null,
       "reasonShort": "No overdue payments. Overall 97.",
       "transactionSummary": "Payment and savings score is 97 out of 100. Nothing is overdue. Savings equal about 12.9 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": []
     },
     {
       "id": "M093",
@@ -2884,7 +3321,19 @@
       "scoreChange": null,
       "reasonShort": "Resilience is low (36). Overall 84.",
       "transactionSummary": "Payment and savings score is 96 out of 100. Nothing is overdue. Savings equal about 2.8 months of installments. Deposits in 3 of the last 4 quarters.",
-      "surveyNote": "Survey score is 72 out of 100. Latest answer: 20 May 2026. This answer is more than 90 days old. The last two answers share fewer than two topics, so no change is shown."
+      "surveyNote": "Survey score is 72 out of 100. Latest answer: 20 May 2026. This answer is more than 90 days old. The last two answers share fewer than two topics, so no change is shown.",
+      "suggestions": [
+        {
+          "serviceName": "Emergency Share Savings",
+          "reason": "Resilience is 36.",
+          "fee": 0
+        },
+        {
+          "serviceName": "MBA Insurance",
+          "reason": "Resilience is 36, and savings cover 1 month or more.",
+          "fee": 600
+        }
+      ]
     },
     {
       "id": "M094",
@@ -2915,7 +3364,14 @@
       "scoreChange": null,
       "reasonShort": "PHP 819 overdue. Overall 74.",
       "transactionSummary": "Payment and savings score is 74 out of 100. PHP 819 is overdue. Savings equal about 5.5 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": [
+        {
+          "serviceName": "Debt Counselling",
+          "reason": "PHP 819 is overdue.",
+          "fee": 0
+        }
+      ]
     },
     {
       "id": "M095",
@@ -2946,7 +3402,14 @@
       "scoreChange": null,
       "reasonShort": "No overdue payments. Overall 94.",
       "transactionSummary": "Payment and savings score is 94 out of 100. Nothing is overdue. Savings equal about 3.7 months of installments. Deposits in 2 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": [
+        {
+          "serviceName": "Daily Savings",
+          "reason": "Deposits in 2 of the last 4 quarters.",
+          "fee": 0
+        }
+      ]
     },
     {
       "id": "M096",
@@ -2977,7 +3440,8 @@
       "scoreChange": -23,
       "reasonShort": "Weakest part: confidence (48). Overall 87.",
       "transactionSummary": "Payment and savings score is 98 out of 100. Nothing is overdue. Savings equal about 43.4 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 76 out of 100. Latest answer: 27 Feb 2026. This answer is more than 90 days old. On the topics both answers mention (day-to-day, resilience, and confidence), the survey score went from 93 on 2 Jan 2026 to 70 on 27 Feb 2026. It rests on a few sentences, so read it as a rough signal."
+      "surveyNote": "Survey score is 76 out of 100. Latest answer: 27 Feb 2026. This answer is more than 90 days old. On the topics both answers mention (day-to-day, resilience, and confidence), the survey score went from 93 on 2 Jan 2026 to 70 on 27 Feb 2026. It rests on a few sentences, so read it as a rough signal.",
+      "suggestions": []
     },
     {
       "id": "M097",
@@ -3008,7 +3472,8 @@
       "scoreChange": null,
       "reasonShort": "No overdue payments. Overall 99.",
       "transactionSummary": "Payment and savings score is 99 out of 100. Nothing is overdue. Savings equal about 3.9 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": []
     },
     {
       "id": "M098",
@@ -3039,7 +3504,14 @@
       "scoreChange": null,
       "reasonShort": "PHP 672 overdue. Overall 81.",
       "transactionSummary": "Payment and savings score is 81 out of 100. PHP 672 is overdue. Savings equal about 4.2 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": [
+        {
+          "serviceName": "Debt Counselling",
+          "reason": "PHP 672 is overdue.",
+          "fee": 0
+        }
+      ]
     },
     {
       "id": "M099",
@@ -3070,7 +3542,14 @@
       "scoreChange": null,
       "reasonShort": "PHP 2,100 overdue. Overall 70.",
       "transactionSummary": "Payment and savings score is 70 out of 100. PHP 2,100 is overdue. Savings equal about 1 month of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": [
+        {
+          "serviceName": "Debt Counselling",
+          "reason": "PHP 2,100 is overdue.",
+          "fee": 0
+        }
+      ]
     },
     {
       "id": "M100",
@@ -3101,7 +3580,24 @@
       "scoreChange": null,
       "reasonShort": "Day-to-day (7) and resilience (16) are low. PHP 7,216 overdue. Savings cover under 1 month of installments. Overall 42.",
       "transactionSummary": "Payment and savings score is 43 out of 100. PHP 7,216 is overdue. Savings equal less than 0.1 months of installments. Deposits in 3 of the last 4 quarters.",
-      "surveyNote": "Survey score is 41 out of 100. Latest answer: 26 Feb 2026. This answer is more than 90 days old. The last two answers share fewer than two topics, so no change is shown."
+      "surveyNote": "Survey score is 41 out of 100. Latest answer: 26 Feb 2026. This answer is more than 90 days old. The last two answers share fewer than two topics, so no change is shown.",
+      "suggestions": [
+        {
+          "serviceName": "Debt Counselling",
+          "reason": "PHP 7,216 is overdue.",
+          "fee": 0
+        },
+        {
+          "serviceName": "Emergency Share Savings",
+          "reason": "Savings cover under 1 month of installments. Resilience is 16.",
+          "fee": 0
+        },
+        {
+          "serviceName": "Financial Literacy Seminar",
+          "reason": "Day-to-day is 7. Goals is 55.",
+          "fee": 100
+        }
+      ]
     },
     {
       "id": "M101",
@@ -3132,7 +3628,8 @@
       "scoreChange": null,
       "reasonShort": "No overdue payments. Overall 99.",
       "transactionSummary": "Payment and savings score is 99 out of 100. Nothing is overdue. Savings equal about 6.3 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": []
     },
     {
       "id": "M102",
@@ -3163,7 +3660,19 @@
       "scoreChange": -28,
       "reasonShort": "Day-to-day is low (25). PHP 3,254 overdue. Overall 66.",
       "transactionSummary": "Payment and savings score is 75 out of 100. PHP 3,254 is overdue. Savings equal about 2.6 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 58 out of 100. Latest answer: 6 Nov 2026. On the topics both answers mention (day-to-day and resilience), the survey score went from 65 on 6 Oct 2026 to 37 on 6 Nov 2026. It rests on a few sentences, so read it as a rough signal."
+      "surveyNote": "Survey score is 58 out of 100. Latest answer: 6 Nov 2026. On the topics both answers mention (day-to-day and resilience), the survey score went from 65 on 6 Oct 2026 to 37 on 6 Nov 2026. It rests on a few sentences, so read it as a rough signal.",
+      "suggestions": [
+        {
+          "serviceName": "Debt Counselling",
+          "reason": "PHP 3,254 is overdue.",
+          "fee": 0
+        },
+        {
+          "serviceName": "Financial Literacy Seminar",
+          "reason": "Day-to-day is 25.",
+          "fee": 100
+        }
+      ]
     },
     {
       "id": "M103",
@@ -3194,7 +3703,8 @@
       "scoreChange": null,
       "reasonShort": "No part under 60. Overall 99.",
       "transactionSummary": "Payment and savings score is 99 out of 100. Nothing is overdue. Savings equal about 6.1 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 99 out of 100. Latest answer: 30 Sep 2026."
+      "surveyNote": "Survey score is 99 out of 100. Latest answer: 30 Sep 2026.",
+      "suggestions": []
     },
     {
       "id": "M104",
@@ -3225,7 +3735,8 @@
       "scoreChange": -7,
       "reasonShort": "Confidence is low (5). Overall 83.",
       "transactionSummary": "Payment and savings score is 98 out of 100. Nothing is overdue. Savings equal about 46.7 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 68 out of 100. Latest answer: 21 Nov 2026. On the topics both answers mention (resilience and goals), the survey score went from 93 on 21 Aug 2026 to 86 on 21 Nov 2026. It rests on a few sentences, so read it as a rough signal."
+      "surveyNote": "Survey score is 68 out of 100. Latest answer: 21 Nov 2026. On the topics both answers mention (resilience and goals), the survey score went from 93 on 21 Aug 2026 to 86 on 21 Nov 2026. It rests on a few sentences, so read it as a rough signal.",
+      "suggestions": []
     },
     {
       "id": "M105",
@@ -3256,7 +3767,14 @@
       "scoreChange": null,
       "reasonShort": "Weakest part: resilience (48). Overall 87.",
       "transactionSummary": "Payment and savings score is 94 out of 100. Nothing is overdue. Savings equal about 7.2 months of installments. Deposits in 2 of the last 4 quarters.",
-      "surveyNote": "Survey score is 81 out of 100. Latest answer: 8 Dec 2025. This answer is more than 90 days old."
+      "surveyNote": "Survey score is 81 out of 100. Latest answer: 8 Dec 2025. This answer is more than 90 days old.",
+      "suggestions": [
+        {
+          "serviceName": "Daily Savings",
+          "reason": "Deposits in 2 of the last 4 quarters.",
+          "fee": 0
+        }
+      ]
     },
     {
       "id": "M106",
@@ -3287,7 +3805,14 @@
       "scoreChange": null,
       "reasonShort": "No part under 60. Overall 84.",
       "transactionSummary": "Payment and savings score is 80 out of 100. Nothing is overdue. Savings equal about 1.6 months of installments. Deposits in 2 of the last 4 quarters.",
-      "surveyNote": "Survey score is 88 out of 100. Latest answer: 24 Sep 2026. The last two answers share fewer than two topics, so no change is shown."
+      "surveyNote": "Survey score is 88 out of 100. Latest answer: 24 Sep 2026. The last two answers share fewer than two topics, so no change is shown.",
+      "suggestions": [
+        {
+          "serviceName": "Daily Savings",
+          "reason": "Deposits in 2 of the last 4 quarters.",
+          "fee": 0
+        }
+      ]
     },
     {
       "id": "M107",
@@ -3318,7 +3843,8 @@
       "scoreChange": 13,
       "reasonShort": "No part under 60. Overall 91.",
       "transactionSummary": "Payment and savings score is 99 out of 100. Nothing is overdue. Savings equal about 5.2 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 83 out of 100. Latest answer: 13 May 2026. This answer is more than 90 days old. On the topics both answers mention (day-to-day, resilience, and confidence), the survey score went from 73 on 18 Jan 2026 to 86 on 13 May 2026. It rests on a few sentences, so read it as a rough signal."
+      "surveyNote": "Survey score is 83 out of 100. Latest answer: 13 May 2026. This answer is more than 90 days old. On the topics both answers mention (day-to-day, resilience, and confidence), the survey score went from 73 on 18 Jan 2026 to 86 on 13 May 2026. It rests on a few sentences, so read it as a rough signal.",
+      "suggestions": []
     },
     {
       "id": "M108",
@@ -3349,7 +3875,8 @@
       "scoreChange": null,
       "reasonShort": "No overdue payments. Overall 96.",
       "transactionSummary": "Payment and savings score is 96 out of 100. Nothing is overdue. Savings equal about 6.3 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": []
     },
     {
       "id": "M109",
@@ -3380,7 +3907,8 @@
       "scoreChange": null,
       "reasonShort": "No overdue payments. Overall 95.",
       "transactionSummary": "Payment and savings score is 95 out of 100. Nothing is overdue. Savings equal about 7.3 months of installments. Deposits in 3 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": []
     },
     {
       "id": "M110",
@@ -3411,7 +3939,14 @@
       "scoreChange": -9,
       "reasonShort": "Weakest part: goals (58). Overall 92.",
       "transactionSummary": "Payment and savings score is 97 out of 100. Nothing is overdue. Savings equal about 3.7 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 88 out of 100. Latest answer: 16 Nov 2026. On the topics both answers mention (day-to-day and goals), the survey score went from 85 on 23 Sep 2026 to 76 on 16 Nov 2026. It rests on a few sentences, so read it as a rough signal."
+      "surveyNote": "Survey score is 88 out of 100. Latest answer: 16 Nov 2026. On the topics both answers mention (day-to-day and goals), the survey score went from 85 on 23 Sep 2026 to 76 on 16 Nov 2026. It rests on a few sentences, so read it as a rough signal.",
+      "suggestions": [
+        {
+          "serviceName": "Financial Literacy Seminar",
+          "reason": "Goals is 58.",
+          "fee": 100
+        }
+      ]
     },
     {
       "id": "M111",
@@ -3442,7 +3977,8 @@
       "scoreChange": null,
       "reasonShort": "No part under 60. Overall 91.",
       "transactionSummary": "Payment and savings score is 97 out of 100. Nothing is overdue. Savings equal about 7.3 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 85 out of 100. Latest answer: 25 Dec 2025. This answer is more than 90 days old."
+      "surveyNote": "Survey score is 85 out of 100. Latest answer: 25 Dec 2025. This answer is more than 90 days old.",
+      "suggestions": []
     },
     {
       "id": "M112",
@@ -3473,7 +4009,8 @@
       "scoreChange": null,
       "reasonShort": "No overdue payments. Overall 99.",
       "transactionSummary": "Payment and savings score is 99 out of 100. Nothing is overdue. Savings equal about 6.9 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": []
     },
     {
       "id": "M113",
@@ -3504,7 +4041,14 @@
       "scoreChange": null,
       "reasonShort": "PHP 1,720 overdue. Overall 72.",
       "transactionSummary": "Payment and savings score is 72 out of 100. PHP 1,720 is overdue. Savings equal about 9.5 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": [
+        {
+          "serviceName": "Debt Counselling",
+          "reason": "PHP 1,720 is overdue.",
+          "fee": 0
+        }
+      ]
     },
     {
       "id": "M114",
@@ -3535,7 +4079,8 @@
       "scoreChange": null,
       "reasonShort": "Confidence is low (38). Overall 88.",
       "transactionSummary": "Payment and savings score is 99 out of 100. Nothing is overdue. Savings equal about 3.3 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 77 out of 100. Latest answer: 17 Jul 2026. This answer is more than 90 days old."
+      "surveyNote": "Survey score is 77 out of 100. Latest answer: 17 Jul 2026. This answer is more than 90 days old.",
+      "suggestions": []
     },
     {
       "id": "M115",
@@ -3566,7 +4111,14 @@
       "scoreChange": null,
       "reasonShort": "No overdue payments. Overall 93.",
       "transactionSummary": "Payment and savings score is 93 out of 100. Nothing is overdue. Savings equal about 3 months of installments. Deposits in 2 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": [
+        {
+          "serviceName": "Daily Savings",
+          "reason": "Deposits in 2 of the last 4 quarters.",
+          "fee": 0
+        }
+      ]
     },
     {
       "id": "M116",
@@ -3597,7 +4149,19 @@
       "scoreChange": null,
       "reasonShort": "PHP 2,650 overdue. Overall 74.",
       "transactionSummary": "Payment and savings score is 74 out of 100. PHP 2,650 is overdue. Savings equal about 3.9 months of installments. Deposits in 2 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": [
+        {
+          "serviceName": "Debt Counselling",
+          "reason": "PHP 2,650 is overdue.",
+          "fee": 0
+        },
+        {
+          "serviceName": "Daily Savings",
+          "reason": "Deposits in 2 of the last 4 quarters.",
+          "fee": 0
+        }
+      ]
     },
     {
       "id": "M117",
@@ -3628,7 +4192,8 @@
       "scoreChange": -21,
       "reasonShort": "Weakest part: day-to-day (49). Overall 87.",
       "transactionSummary": "Payment and savings score is 99 out of 100. Nothing is overdue. Savings equal about 18.9 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 75 out of 100. Latest answer: 29 Mar 2026. This answer is more than 90 days old. On the topics both answers mention (day-to-day and resilience), the survey score went from 76 on 27 Dec 2025 to 55 on 29 Mar 2026. It rests on a few sentences, so read it as a rough signal."
+      "surveyNote": "Survey score is 75 out of 100. Latest answer: 29 Mar 2026. This answer is more than 90 days old. On the topics both answers mention (day-to-day and resilience), the survey score went from 76 on 27 Dec 2025 to 55 on 29 Mar 2026. It rests on a few sentences, so read it as a rough signal.",
+      "suggestions": []
     },
     {
       "id": "M118",
@@ -3659,7 +4224,8 @@
       "scoreChange": null,
       "reasonShort": "No overdue payments. Overall 96.",
       "transactionSummary": "Payment and savings score is 96 out of 100. Nothing is overdue. Savings equal about 2.5 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": []
     },
     {
       "id": "M119",
@@ -3690,7 +4256,14 @@
       "scoreChange": null,
       "reasonShort": "No overdue payments. Overall 92.",
       "transactionSummary": "Payment and savings score is 92 out of 100. Nothing is overdue. Savings equal about 3.9 months of installments. Deposits in 2 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": [
+        {
+          "serviceName": "Daily Savings",
+          "reason": "Deposits in 2 of the last 4 quarters.",
+          "fee": 0
+        }
+      ]
     },
     {
       "id": "M120",
@@ -3721,7 +4294,8 @@
       "scoreChange": null,
       "reasonShort": "No overdue payments. Overall 93.",
       "transactionSummary": "Payment and savings score is 93 out of 100. Nothing is overdue. Savings equal about 2 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": []
     },
     {
       "id": "M121",
@@ -3752,7 +4326,24 @@
       "scoreChange": null,
       "reasonShort": "Day-to-day (13) and resilience (3) are low. PHP 8,360 overdue. Overall 53.",
       "transactionSummary": "Payment and savings score is 53 out of 100. PHP 8,360 is overdue. Savings equal about 1.1 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 52 out of 100. Latest answer: 23 Nov 2026."
+      "surveyNote": "Survey score is 52 out of 100. Latest answer: 23 Nov 2026.",
+      "suggestions": [
+        {
+          "serviceName": "Debt Counselling",
+          "reason": "PHP 8,360 is overdue.",
+          "fee": 0
+        },
+        {
+          "serviceName": "Emergency Share Savings",
+          "reason": "Resilience is 3.",
+          "fee": 0
+        },
+        {
+          "serviceName": "Financial Literacy Seminar",
+          "reason": "Day-to-day is 13.",
+          "fee": 100
+        }
+      ]
     },
     {
       "id": "M122",
@@ -3783,7 +4374,8 @@
       "scoreChange": null,
       "reasonShort": "No overdue payments. Overall 98.",
       "transactionSummary": "Payment and savings score is 98 out of 100. Nothing is overdue. Savings equal about 6.8 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": []
     },
     {
       "id": "M123",
@@ -3814,7 +4406,8 @@
       "scoreChange": null,
       "reasonShort": "No overdue payments. Overall 99.",
       "transactionSummary": "Payment and savings score is 99 out of 100. Nothing is overdue. Savings equal about 6.4 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": []
     },
     {
       "id": "M124",
@@ -3845,7 +4438,19 @@
       "scoreChange": null,
       "reasonShort": "Weakest part: goals (48). Savings cover under 1 month of installments. Overall 84.",
       "transactionSummary": "Payment and savings score is 87 out of 100. Nothing is overdue. Savings equal about 0.9 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 81 out of 100. Latest answer: 19 Sep 2026."
+      "surveyNote": "Survey score is 81 out of 100. Latest answer: 19 Sep 2026.",
+      "suggestions": [
+        {
+          "serviceName": "Emergency Share Savings",
+          "reason": "Savings cover under 1 month of installments.",
+          "fee": 0
+        },
+        {
+          "serviceName": "Financial Literacy Seminar",
+          "reason": "Goals is 48.",
+          "fee": 100
+        }
+      ]
     },
     {
       "id": "M125",
@@ -3876,7 +4481,8 @@
       "scoreChange": null,
       "reasonShort": "Confidence is low (13). Overall 77.",
       "transactionSummary": "Payment and savings score is 98 out of 100. Nothing is overdue. Savings equal about 3.5 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 57 out of 100. Latest answer: 2 Aug 2026. This answer is more than 90 days old. The last two answers share fewer than two topics, so no change is shown."
+      "surveyNote": "Survey score is 57 out of 100. Latest answer: 2 Aug 2026. This answer is more than 90 days old. The last two answers share fewer than two topics, so no change is shown.",
+      "suggestions": []
     },
     {
       "id": "M126",
@@ -3907,7 +4513,14 @@
       "scoreChange": -20,
       "reasonShort": "Weakest part: confidence (42). Overall 76.",
       "transactionSummary": "Payment and savings score is 93 out of 100. Nothing is overdue. Savings equal about 3.5 months of installments. Deposits in 2 of the last 4 quarters.",
-      "surveyNote": "Survey score is 59 out of 100. Latest answer: 4 Sep 2026. On the topics both answers mention (day-to-day and confidence), the survey score went from 79 on 1 May 2026 to 59 on 4 Sep 2026. It rests on a few sentences, so read it as a rough signal."
+      "surveyNote": "Survey score is 59 out of 100. Latest answer: 4 Sep 2026. On the topics both answers mention (day-to-day and confidence), the survey score went from 79 on 1 May 2026 to 59 on 4 Sep 2026. It rests on a few sentences, so read it as a rough signal.",
+      "suggestions": [
+        {
+          "serviceName": "Daily Savings",
+          "reason": "Deposits in 2 of the last 4 quarters.",
+          "fee": 0
+        }
+      ]
     },
     {
       "id": "M127",
@@ -3938,7 +4551,14 @@
       "scoreChange": null,
       "reasonShort": "PHP 2,022 overdue. Overall 66.",
       "transactionSummary": "Payment and savings score is 62 out of 100. PHP 2,022 is overdue. Savings equal about 7.2 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 70 out of 100. Latest answer: 3 Sep 2026."
+      "surveyNote": "Survey score is 70 out of 100. Latest answer: 3 Sep 2026.",
+      "suggestions": [
+        {
+          "serviceName": "Debt Counselling",
+          "reason": "PHP 2,022 is overdue.",
+          "fee": 0
+        }
+      ]
     },
     {
       "id": "M128",
@@ -3969,7 +4589,8 @@
       "scoreChange": null,
       "reasonShort": "Weakest part: confidence (50). Overall 87.",
       "transactionSummary": "Payment and savings score is 94 out of 100. Nothing is overdue. Savings equal about 3.5 months of installments. Deposits in 3 of the last 4 quarters.",
-      "surveyNote": "Survey score is 81 out of 100. Latest answer: 23 Oct 2026."
+      "surveyNote": "Survey score is 81 out of 100. Latest answer: 23 Oct 2026.",
+      "suggestions": []
     },
     {
       "id": "M129",
@@ -4000,7 +4621,8 @@
       "scoreChange": null,
       "reasonShort": "No overdue payments. Overall 99.",
       "transactionSummary": "Payment and savings score is 99 out of 100. Nothing is overdue. Savings equal about 5.1 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": []
     },
     {
       "id": "M130",
@@ -4031,7 +4653,8 @@
       "scoreChange": null,
       "reasonShort": "No overdue payments. Overall 99.",
       "transactionSummary": "Payment and savings score is 99 out of 100. Nothing is overdue. Savings equal about 13.1 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": []
     },
     {
       "id": "M131",
@@ -4062,7 +4685,24 @@
       "scoreChange": null,
       "reasonShort": "PHP 1,660 overdue. Savings cover under 1 month of installments. Overall 45.",
       "transactionSummary": "Payment and savings score is 45 out of 100. PHP 1,660 is overdue. Savings equal less than 0.1 months of installments. Deposits in 2 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": [
+        {
+          "serviceName": "Debt Counselling",
+          "reason": "PHP 1,660 is overdue.",
+          "fee": 0
+        },
+        {
+          "serviceName": "Emergency Share Savings",
+          "reason": "Savings cover under 1 month of installments.",
+          "fee": 0
+        },
+        {
+          "serviceName": "Daily Savings",
+          "reason": "Deposits in 2 of the last 4 quarters.",
+          "fee": 0
+        }
+      ]
     },
     {
       "id": "M132",
@@ -4093,7 +4733,19 @@
       "scoreChange": null,
       "reasonShort": "Resilience (31) and confidence (3) are low. Overall 66.",
       "transactionSummary": "Payment and savings score is 90 out of 100. Nothing is overdue. Savings equal about 3.4 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 43 out of 100. Latest answer: 22 Oct 2026."
+      "surveyNote": "Survey score is 43 out of 100. Latest answer: 22 Oct 2026.",
+      "suggestions": [
+        {
+          "serviceName": "Emergency Share Savings",
+          "reason": "Resilience is 31.",
+          "fee": 0
+        },
+        {
+          "serviceName": "MBA Insurance",
+          "reason": "Resilience is 31, and savings cover 1 month or more.",
+          "fee": 600
+        }
+      ]
     },
     {
       "id": "M133",
@@ -4124,7 +4776,14 @@
       "scoreChange": null,
       "reasonShort": "Goals is low (1). Overall 78.",
       "transactionSummary": "Payment and savings score is 98 out of 100. Nothing is overdue. Savings equal about 3.7 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 57 out of 100. Latest answer: 6 Sep 2026."
+      "surveyNote": "Survey score is 57 out of 100. Latest answer: 6 Sep 2026.",
+      "suggestions": [
+        {
+          "serviceName": "Financial Literacy Seminar",
+          "reason": "Goals is 1.",
+          "fee": 100
+        }
+      ]
     },
     {
       "id": "M134",
@@ -4155,7 +4814,19 @@
       "scoreChange": -41,
       "reasonShort": "Day-to-day (9), resilience (10), goals (25), and confidence (1) are low. Savings cover under 1 month of installments. Overall 48.",
       "transactionSummary": "Payment and savings score is 84 out of 100. Nothing is overdue. Savings equal about 0.1 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 11 out of 100. Latest answer: 23 Aug 2026. This answer is more than 90 days old. On the topics both answers mention (day-to-day, resilience, goals, and confidence), the survey score went from 52 on 22 Dec 2025 to 11 on 23 Aug 2026. It rests on a few sentences, so read it as a rough signal."
+      "surveyNote": "Survey score is 11 out of 100. Latest answer: 23 Aug 2026. This answer is more than 90 days old. On the topics both answers mention (day-to-day, resilience, goals, and confidence), the survey score went from 52 on 22 Dec 2025 to 11 on 23 Aug 2026. It rests on a few sentences, so read it as a rough signal.",
+      "suggestions": [
+        {
+          "serviceName": "Emergency Share Savings",
+          "reason": "Savings cover under 1 month of installments. Resilience is 10.",
+          "fee": 0
+        },
+        {
+          "serviceName": "Financial Literacy Seminar",
+          "reason": "Day-to-day is 9. Goals is 25.",
+          "fee": 100
+        }
+      ]
     },
     {
       "id": "M135",
@@ -4186,7 +4857,8 @@
       "scoreChange": null,
       "reasonShort": "No overdue payments. Overall 95.",
       "transactionSummary": "Payment and savings score is 95 out of 100. No installments to judge yet. Savings equal about 16.3 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": []
     },
     {
       "id": "M136",
@@ -4217,7 +4889,8 @@
       "scoreChange": 28,
       "reasonShort": "No part under 60. Overall 88.",
       "transactionSummary": "Payment and savings score is 98 out of 100. Nothing is overdue. Savings equal about 9.7 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 79 out of 100. Latest answer: 5 Jun 2026. This answer is more than 90 days old. On the topics both answers mention (goals and confidence), the survey score went from 51 on 9 Apr 2026 to 79 on 5 Jun 2026. It rests on a few sentences, so read it as a rough signal."
+      "surveyNote": "Survey score is 79 out of 100. Latest answer: 5 Jun 2026. This answer is more than 90 days old. On the topics both answers mention (goals and confidence), the survey score went from 51 on 9 Apr 2026 to 79 on 5 Jun 2026. It rests on a few sentences, so read it as a rough signal.",
+      "suggestions": []
     },
     {
       "id": "M137",
@@ -4248,7 +4921,8 @@
       "scoreChange": -36,
       "reasonShort": "Day-to-day is low (20). Overall 69.",
       "transactionSummary": "Payment and savings score is 93 out of 100. Nothing is overdue. Savings equal about 2 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 44 out of 100. Latest answer: 10 Oct 2026. On the topics both answers mention (day-to-day and confidence), the survey score went from 75 on 15 Jun 2026 to 39 on 10 Oct 2026. It rests on a few sentences, so read it as a rough signal."
+      "surveyNote": "Survey score is 44 out of 100. Latest answer: 10 Oct 2026. On the topics both answers mention (day-to-day and confidence), the survey score went from 75 on 15 Jun 2026 to 39 on 10 Oct 2026. It rests on a few sentences, so read it as a rough signal.",
+      "suggestions": []
     },
     {
       "id": "M138",
@@ -4279,7 +4953,14 @@
       "scoreChange": null,
       "reasonShort": "PHP 2,763 overdue. Overall 73.",
       "transactionSummary": "Payment and savings score is 73 out of 100. PHP 2,763 is overdue. Savings equal about 1.8 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": [
+        {
+          "serviceName": "Debt Counselling",
+          "reason": "PHP 2,762 is overdue.",
+          "fee": 0
+        }
+      ]
     },
     {
       "id": "M139",
@@ -4310,7 +4991,14 @@
       "scoreChange": null,
       "reasonShort": "PHP 4,744 overdue. Overall 73.",
       "transactionSummary": "Payment and savings score is 58 out of 100. PHP 4,744 is overdue. Savings equal about 6.7 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 89 out of 100. Latest answer: 22 Oct 2026."
+      "surveyNote": "Survey score is 89 out of 100. Latest answer: 22 Oct 2026.",
+      "suggestions": [
+        {
+          "serviceName": "Debt Counselling",
+          "reason": "PHP 4,744 is overdue.",
+          "fee": 0
+        }
+      ]
     },
     {
       "id": "M140",
@@ -4341,7 +5029,8 @@
       "scoreChange": null,
       "reasonShort": "Weakest part: resilience (41). Overall 85.",
       "transactionSummary": "Payment and savings score is 98 out of 100. Nothing is overdue. Savings equal about 5 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 72 out of 100. Latest answer: 15 Jun 2026. This answer is more than 90 days old."
+      "surveyNote": "Survey score is 72 out of 100. Latest answer: 15 Jun 2026. This answer is more than 90 days old.",
+      "suggestions": []
     },
     {
       "id": "M141",
@@ -4372,7 +5061,24 @@
       "scoreChange": null,
       "reasonShort": "PHP 11,160 overdue. Savings cover under 1 month of installments. Overall 48.",
       "transactionSummary": "Payment and savings score is 48 out of 100. PHP 11,160 is overdue. Savings equal less than 0.1 months of installments. Deposits in 2 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": [
+        {
+          "serviceName": "Debt Counselling",
+          "reason": "PHP 11,160 is overdue.",
+          "fee": 0
+        },
+        {
+          "serviceName": "Emergency Share Savings",
+          "reason": "Savings cover under 1 month of installments.",
+          "fee": 0
+        },
+        {
+          "serviceName": "Daily Savings",
+          "reason": "Deposits in 2 of the last 4 quarters.",
+          "fee": 0
+        }
+      ]
     },
     {
       "id": "M142",
@@ -4403,7 +5109,8 @@
       "scoreChange": 27,
       "reasonShort": "No part under 60. Overall 90.",
       "transactionSummary": "Payment and savings score is 99 out of 100. Nothing is overdue. Savings equal about 6.1 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 82 out of 100. Latest answer: 31 Oct 2026. On the topics both answers mention (day-to-day, resilience, and confidence), the survey score went from 55 on 21 Sep 2026 to 82 on 31 Oct 2026. It rests on a few sentences, so read it as a rough signal."
+      "surveyNote": "Survey score is 82 out of 100. Latest answer: 31 Oct 2026. On the topics both answers mention (day-to-day, resilience, and confidence), the survey score went from 55 on 21 Sep 2026 to 82 on 31 Oct 2026. It rests on a few sentences, so read it as a rough signal.",
+      "suggestions": []
     },
     {
       "id": "M143",
@@ -4434,7 +5141,14 @@
       "scoreChange": null,
       "reasonShort": "Savings cover under 1 month of installments. Overall 70.",
       "transactionSummary": "Payment and savings score is 70 out of 100. Nothing is overdue. Savings equal about 0.8 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": [
+        {
+          "serviceName": "Emergency Share Savings",
+          "reason": "Savings cover under 1 month of installments.",
+          "fee": 0
+        }
+      ]
     },
     {
       "id": "M144",
@@ -4465,7 +5179,8 @@
       "scoreChange": null,
       "reasonShort": "No overdue payments. Overall 88.",
       "transactionSummary": "Payment and savings score is 88 out of 100. Nothing is overdue. Savings equal about 1.1 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": []
     },
     {
       "id": "M145",
@@ -4496,7 +5211,8 @@
       "scoreChange": null,
       "reasonShort": "No overdue payments. Overall 98.",
       "transactionSummary": "Payment and savings score is 98 out of 100. Nothing is overdue. Savings equal about 40.9 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": []
     },
     {
       "id": "M146",
@@ -4527,7 +5243,8 @@
       "scoreChange": null,
       "reasonShort": "No part under 60. Overall 84.",
       "transactionSummary": "Payment and savings score is 98 out of 100. Nothing is overdue. Savings equal about 9.6 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 69 out of 100. Latest answer: 28 Nov 2026. The last two answers share fewer than two topics, so no change is shown."
+      "surveyNote": "Survey score is 69 out of 100. Latest answer: 28 Nov 2026. The last two answers share fewer than two topics, so no change is shown.",
+      "suggestions": []
     },
     {
       "id": "M147",
@@ -4558,7 +5275,8 @@
       "scoreChange": null,
       "reasonShort": "No part under 60. Overall 92.",
       "transactionSummary": "Payment and savings score is 97 out of 100. Nothing is overdue. Savings equal about 3.8 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 87 out of 100. Latest answer: 19 Nov 2026."
+      "surveyNote": "Survey score is 87 out of 100. Latest answer: 19 Nov 2026.",
+      "suggestions": []
     },
     {
       "id": "M148",
@@ -4589,7 +5307,14 @@
       "scoreChange": null,
       "reasonShort": "PHP 1,517 overdue. Overall 64.",
       "transactionSummary": "Payment and savings score is 64 out of 100. PHP 1,517 is overdue. Savings equal about 1.2 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": [
+        {
+          "serviceName": "Debt Counselling",
+          "reason": "PHP 1,517 is overdue.",
+          "fee": 0
+        }
+      ]
     },
     {
       "id": "M149",
@@ -4620,7 +5345,14 @@
       "scoreChange": null,
       "reasonShort": "Weakest part: goals (59). Overall 83.",
       "transactionSummary": "Payment and savings score is 93 out of 100. Nothing is overdue. Savings equal about 4.5 months of installments. Deposits in 3 of the last 4 quarters.",
-      "surveyNote": "Survey score is 73 out of 100. Latest answer: 15 Feb 2026. This answer is more than 90 days old."
+      "surveyNote": "Survey score is 73 out of 100. Latest answer: 15 Feb 2026. This answer is more than 90 days old.",
+      "suggestions": [
+        {
+          "serviceName": "Financial Literacy Seminar",
+          "reason": "Goals is 59.",
+          "fee": 100
+        }
+      ]
     },
     {
       "id": "M150",
@@ -4651,7 +5383,24 @@
       "scoreChange": -22,
       "reasonShort": "Day-to-day (33) and resilience (35) are low. Overall 81.",
       "transactionSummary": "Payment and savings score is 97 out of 100. Nothing is overdue. Savings equal about 4.9 months of installments. Deposits in 3 of the last 4 quarters.",
-      "surveyNote": "Survey score is 64 out of 100. Latest answer: 21 Nov 2026. On the topics both answers mention (day-to-day and goals), the survey score went from 84 on 8 Sep 2026 to 62 on 21 Nov 2026. It rests on a few sentences, so read it as a rough signal."
+      "surveyNote": "Survey score is 64 out of 100. Latest answer: 21 Nov 2026. On the topics both answers mention (day-to-day and goals), the survey score went from 84 on 8 Sep 2026 to 62 on 21 Nov 2026. It rests on a few sentences, so read it as a rough signal.",
+      "suggestions": [
+        {
+          "serviceName": "Emergency Share Savings",
+          "reason": "Resilience is 35.",
+          "fee": 0
+        },
+        {
+          "serviceName": "Financial Literacy Seminar",
+          "reason": "Day-to-day is 33.",
+          "fee": 100
+        },
+        {
+          "serviceName": "MBA Insurance",
+          "reason": "Resilience is 35, and savings cover 1 month or more.",
+          "fee": 600
+        }
+      ]
     },
     {
       "id": "M151",
@@ -4682,7 +5431,8 @@
       "scoreChange": null,
       "reasonShort": "No part under 60. Overall 97.",
       "transactionSummary": "Payment and savings score is 99 out of 100. Nothing is overdue. Savings equal about 4.6 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 95 out of 100. Latest answer: 7 Feb 2026. This answer is more than 90 days old."
+      "surveyNote": "Survey score is 95 out of 100. Latest answer: 7 Feb 2026. This answer is more than 90 days old.",
+      "suggestions": []
     },
     {
       "id": "M152",
@@ -4713,7 +5463,19 @@
       "scoreChange": null,
       "reasonShort": "PHP 1,650 overdue. Overall 69.",
       "transactionSummary": "Payment and savings score is 69 out of 100. PHP 1,650 is overdue. Savings equal about 2.4 months of installments. Deposits in 2 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": [
+        {
+          "serviceName": "Debt Counselling",
+          "reason": "PHP 1,650 is overdue.",
+          "fee": 0
+        },
+        {
+          "serviceName": "Daily Savings",
+          "reason": "Deposits in 2 of the last 4 quarters.",
+          "fee": 0
+        }
+      ]
     },
     {
       "id": "M153",
@@ -4744,7 +5506,8 @@
       "scoreChange": 26,
       "reasonShort": "No part under 60. Overall 93.",
       "transactionSummary": "Payment and savings score is 96 out of 100. Nothing is overdue. Savings equal about 5.7 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 90 out of 100. Latest answer: 30 Oct 2026. On the topics both answers mention (resilience, goals, and confidence), the survey score went from 64 on 28 Mar 2026 to 90 on 30 Oct 2026. It rests on a few sentences, so read it as a rough signal."
+      "surveyNote": "Survey score is 90 out of 100. Latest answer: 30 Oct 2026. On the topics both answers mention (resilience, goals, and confidence), the survey score went from 64 on 28 Mar 2026 to 90 on 30 Oct 2026. It rests on a few sentences, so read it as a rough signal.",
+      "suggestions": []
     },
     {
       "id": "M154",
@@ -4775,7 +5538,8 @@
       "scoreChange": null,
       "reasonShort": "No overdue payments. Overall 98.",
       "transactionSummary": "Payment and savings score is 98 out of 100. Nothing is overdue. Savings equal about 5.5 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": []
     },
     {
       "id": "M155",
@@ -4806,7 +5570,8 @@
       "scoreChange": null,
       "reasonShort": "No overdue payments. Overall 96.",
       "transactionSummary": "Payment and savings score is 96 out of 100. Nothing is overdue. Savings equal about 4.6 months of installments. Deposits in 3 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": []
     },
     {
       "id": "M156",
@@ -4837,7 +5602,14 @@
       "scoreChange": null,
       "reasonShort": "No overdue payments. Overall 93.",
       "transactionSummary": "Payment and savings score is 93 out of 100. Nothing is overdue. Savings equal about 7.7 months of installments. Deposits in 2 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": [
+        {
+          "serviceName": "Daily Savings",
+          "reason": "Deposits in 2 of the last 4 quarters.",
+          "fee": 0
+        }
+      ]
     },
     {
       "id": "M157",
@@ -4868,7 +5640,24 @@
       "scoreChange": null,
       "reasonShort": "Goals is low (35). PHP 1,211 overdue. Savings cover under 1 month of installments. Overall 68.",
       "transactionSummary": "Payment and savings score is 69 out of 100. PHP 1,211 is overdue. Savings equal about 0.3 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 67 out of 100. Latest answer: 9 Apr 2026. This answer is more than 90 days old."
+      "surveyNote": "Survey score is 67 out of 100. Latest answer: 9 Apr 2026. This answer is more than 90 days old.",
+      "suggestions": [
+        {
+          "serviceName": "Debt Counselling",
+          "reason": "PHP 1,211 is overdue.",
+          "fee": 0
+        },
+        {
+          "serviceName": "Emergency Share Savings",
+          "reason": "Savings cover under 1 month of installments.",
+          "fee": 0
+        },
+        {
+          "serviceName": "Financial Literacy Seminar",
+          "reason": "Goals is 35.",
+          "fee": 100
+        }
+      ]
     },
     {
       "id": "M158",
@@ -4899,7 +5688,8 @@
       "scoreChange": null,
       "reasonShort": "No overdue payments. Overall 92.",
       "transactionSummary": "Payment and savings score is 92 out of 100. Nothing is overdue. Savings equal about 1.6 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": []
     },
     {
       "id": "M159",
@@ -4930,7 +5720,14 @@
       "scoreChange": -27,
       "reasonShort": "Weakest part: goals (58). Overall 81.",
       "transactionSummary": "Payment and savings score is 99 out of 100. Nothing is overdue. Savings equal about 3.3 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 64 out of 100. Latest answer: 10 Nov 2026. On the topics both answers mention (day-to-day and confidence), the survey score went from 95 on 11 Sep 2026 to 68 on 10 Nov 2026. It rests on a few sentences, so read it as a rough signal."
+      "surveyNote": "Survey score is 64 out of 100. Latest answer: 10 Nov 2026. On the topics both answers mention (day-to-day and confidence), the survey score went from 95 on 11 Sep 2026 to 68 on 10 Nov 2026. It rests on a few sentences, so read it as a rough signal.",
+      "suggestions": [
+        {
+          "serviceName": "Financial Literacy Seminar",
+          "reason": "Goals is 58.",
+          "fee": 100
+        }
+      ]
     },
     {
       "id": "M160",
@@ -4961,7 +5758,8 @@
       "scoreChange": null,
       "reasonShort": "No part under 60. Overall 88.",
       "transactionSummary": "Payment and savings score is 96 out of 100. Nothing is overdue. Savings equal about 15 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 79 out of 100. Latest answer: 7 Sep 2026."
+      "surveyNote": "Survey score is 79 out of 100. Latest answer: 7 Sep 2026.",
+      "suggestions": []
     },
     {
       "id": "M161",
@@ -4992,7 +5790,8 @@
       "scoreChange": null,
       "reasonShort": "No overdue payments. Overall 99.",
       "transactionSummary": "Payment and savings score is 99 out of 100. Nothing is overdue. Savings equal about 11.4 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": []
     },
     {
       "id": "M162",
@@ -5023,7 +5822,8 @@
       "scoreChange": null,
       "reasonShort": "No overdue payments. Overall 90.",
       "transactionSummary": "Payment and savings score is 90 out of 100. Nothing is overdue. Savings equal about 1.2 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": []
     },
     {
       "id": "M163",
@@ -5054,7 +5854,8 @@
       "scoreChange": null,
       "reasonShort": "No overdue payments. Overall 97.",
       "transactionSummary": "Payment and savings score is 97 out of 100. Nothing is overdue. Savings equal about 4.2 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": []
     },
     {
       "id": "M164",
@@ -5085,7 +5886,8 @@
       "scoreChange": null,
       "reasonShort": "No part under 60. Overall 92.",
       "transactionSummary": "Payment and savings score is 95 out of 100. Nothing is overdue. Savings equal about 4.8 months of installments. Deposits in 3 of the last 4 quarters.",
-      "surveyNote": "Survey score is 90 out of 100. Latest answer: 10 Oct 2026."
+      "surveyNote": "Survey score is 90 out of 100. Latest answer: 10 Oct 2026.",
+      "suggestions": []
     },
     {
       "id": "M165",
@@ -5116,7 +5918,19 @@
       "scoreChange": null,
       "reasonShort": "PHP 8,272 overdue. Savings cover under 1 month of installments. Overall 42.",
       "transactionSummary": "Payment and savings score is 42 out of 100. PHP 8,272 is overdue. Savings equal about 0.5 months of installments. Deposits in 3 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": [
+        {
+          "serviceName": "Debt Counselling",
+          "reason": "PHP 8,272 is overdue.",
+          "fee": 0
+        },
+        {
+          "serviceName": "Emergency Share Savings",
+          "reason": "Savings cover under 1 month of installments.",
+          "fee": 0
+        }
+      ]
     },
     {
       "id": "M166",
@@ -5147,7 +5961,14 @@
       "scoreChange": -14,
       "reasonShort": "Day-to-day is low (32). Overall 83.",
       "transactionSummary": "Payment and savings score is 99 out of 100. Nothing is overdue. Savings equal about 9.7 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 66 out of 100. Latest answer: 24 Nov 2026. On the topics both answers mention (day-to-day, resilience, and goals), the survey score went from 80 on 19 Sep 2026 to 66 on 24 Nov 2026. It rests on a few sentences, so read it as a rough signal."
+      "surveyNote": "Survey score is 66 out of 100. Latest answer: 24 Nov 2026. On the topics both answers mention (day-to-day, resilience, and goals), the survey score went from 80 on 19 Sep 2026 to 66 on 24 Nov 2026. It rests on a few sentences, so read it as a rough signal.",
+      "suggestions": [
+        {
+          "serviceName": "Financial Literacy Seminar",
+          "reason": "Day-to-day is 32.",
+          "fee": 100
+        }
+      ]
     },
     {
       "id": "M167",
@@ -5178,7 +5999,14 @@
       "scoreChange": -20,
       "reasonShort": "Day-to-day is low (4). Overall 77.",
       "transactionSummary": "Payment and savings score is 99 out of 100. Nothing is overdue. Savings equal about 3.6 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 55 out of 100. Latest answer: 4 Feb 2026. This answer is more than 90 days old. On the topics both answers mention (day-to-day and confidence), the survey score went from 69 on 18 Dec 2025 to 49 on 4 Feb 2026. It rests on a few sentences, so read it as a rough signal."
+      "surveyNote": "Survey score is 55 out of 100. Latest answer: 4 Feb 2026. This answer is more than 90 days old. On the topics both answers mention (day-to-day and confidence), the survey score went from 69 on 18 Dec 2025 to 49 on 4 Feb 2026. It rests on a few sentences, so read it as a rough signal.",
+      "suggestions": [
+        {
+          "serviceName": "Financial Literacy Seminar",
+          "reason": "Day-to-day is 4.",
+          "fee": 100
+        }
+      ]
     },
     {
       "id": "M168",
@@ -5209,7 +6037,19 @@
       "scoreChange": null,
       "reasonShort": "PHP 3,024 overdue. Savings cover under 1 month of installments. Overall 65.",
       "transactionSummary": "Payment and savings score is 65 out of 100. PHP 3,024 is overdue. Savings equal about 0.2 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": [
+        {
+          "serviceName": "Debt Counselling",
+          "reason": "PHP 3,024 is overdue.",
+          "fee": 0
+        },
+        {
+          "serviceName": "Emergency Share Savings",
+          "reason": "Savings cover under 1 month of installments.",
+          "fee": 0
+        }
+      ]
     },
     {
       "id": "M169",
@@ -5240,7 +6080,14 @@
       "scoreChange": null,
       "reasonShort": "PHP 5,265 overdue. Overall 67.",
       "transactionSummary": "Payment and savings score is 67 out of 100. PHP 5,265 is overdue. Savings equal about 1.9 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": [
+        {
+          "serviceName": "Debt Counselling",
+          "reason": "PHP 5,265 is overdue.",
+          "fee": 0
+        }
+      ]
     },
     {
       "id": "M170",
@@ -5271,7 +6118,8 @@
       "scoreChange": null,
       "reasonShort": "No overdue payments. Overall 99.",
       "transactionSummary": "Payment and savings score is 99 out of 100. Nothing is overdue. Savings equal about 9 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": []
     },
     {
       "id": "M171",
@@ -5302,7 +6150,14 @@
       "scoreChange": null,
       "reasonShort": "Day-to-day is low (32). Overall 74.",
       "transactionSummary": "Payment and savings score is 86 out of 100. Nothing is overdue. Savings equal about 6.6 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 61 out of 100. Latest answer: 19 Jun 2026. This answer is more than 90 days old."
+      "surveyNote": "Survey score is 61 out of 100. Latest answer: 19 Jun 2026. This answer is more than 90 days old.",
+      "suggestions": [
+        {
+          "serviceName": "Financial Literacy Seminar",
+          "reason": "Day-to-day is 32.",
+          "fee": 100
+        }
+      ]
     },
     {
       "id": "M172",
@@ -5333,7 +6188,8 @@
       "scoreChange": null,
       "reasonShort": "No overdue payments. Overall 97.",
       "transactionSummary": "Payment and savings score is 97 out of 100. Nothing is overdue. Savings equal about 10.9 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": []
     },
     {
       "id": "M173",
@@ -5364,7 +6220,8 @@
       "scoreChange": null,
       "reasonShort": "No overdue payments. Overall 88.",
       "transactionSummary": "Payment and savings score is 88 out of 100. Nothing is overdue. Savings equal about 4.8 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": []
     },
     {
       "id": "M174",
@@ -5395,7 +6252,8 @@
       "scoreChange": 31,
       "reasonShort": "No part under 60. Overall 85.",
       "transactionSummary": "Payment and savings score is 82 out of 100. Nothing is overdue. Savings equal about 8.5 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 88 out of 100. Latest answer: 30 Nov 2026. On the topics both answers mention (day-to-day, resilience, and confidence), the survey score went from 57 on 5 Sep 2026 to 88 on 30 Nov 2026. It rests on a few sentences, so read it as a rough signal."
+      "surveyNote": "Survey score is 88 out of 100. Latest answer: 30 Nov 2026. On the topics both answers mention (day-to-day, resilience, and confidence), the survey score went from 57 on 5 Sep 2026 to 88 on 30 Nov 2026. It rests on a few sentences, so read it as a rough signal.",
+      "suggestions": []
     },
     {
       "id": "M175",
@@ -5426,7 +6284,8 @@
       "scoreChange": null,
       "reasonShort": "No overdue payments. Overall 98.",
       "transactionSummary": "Payment and savings score is 98 out of 100. Nothing is overdue. Savings equal about 12.5 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": []
     },
     {
       "id": "M176",
@@ -5457,7 +6316,8 @@
       "scoreChange": null,
       "reasonShort": "No overdue payments. Overall 99.",
       "transactionSummary": "Payment and savings score is 99 out of 100. Nothing is overdue. Savings equal about 3 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": []
     },
     {
       "id": "M177",
@@ -5488,7 +6348,14 @@
       "scoreChange": null,
       "reasonShort": "Day-to-day is low (7). Overall 75.",
       "transactionSummary": "Payment and savings score is 86 out of 100. Nothing is overdue. Savings equal about 4.1 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 65 out of 100. Latest answer: 21 Jun 2026. This answer is more than 90 days old."
+      "surveyNote": "Survey score is 65 out of 100. Latest answer: 21 Jun 2026. This answer is more than 90 days old.",
+      "suggestions": [
+        {
+          "serviceName": "Financial Literacy Seminar",
+          "reason": "Day-to-day is 7.",
+          "fee": 100
+        }
+      ]
     },
     {
       "id": "M178",
@@ -5519,7 +6386,8 @@
       "scoreChange": -6,
       "reasonShort": "No part under 60. Overall 90.",
       "transactionSummary": "Payment and savings score is 94 out of 100. Nothing is overdue. Savings equal about 2 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 85 out of 100. Latest answer: 24 Oct 2026. On the topics both answers mention (day-to-day, resilience, and confidence), the survey score went from 96 on 8 Feb 2026 to 90 on 24 Oct 2026. It rests on a few sentences, so read it as a rough signal."
+      "surveyNote": "Survey score is 85 out of 100. Latest answer: 24 Oct 2026. On the topics both answers mention (day-to-day, resilience, and confidence), the survey score went from 96 on 8 Feb 2026 to 90 on 24 Oct 2026. It rests on a few sentences, so read it as a rough signal.",
+      "suggestions": []
     },
     {
       "id": "M179",
@@ -5550,7 +6418,14 @@
       "scoreChange": null,
       "reasonShort": "PHP 1,468 overdue. Overall 84.",
       "transactionSummary": "Payment and savings score is 70 out of 100. PHP 1,468 is overdue. Savings equal about 5.1 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 98 out of 100. Latest answer: 25 Nov 2026."
+      "surveyNote": "Survey score is 98 out of 100. Latest answer: 25 Nov 2026.",
+      "suggestions": [
+        {
+          "serviceName": "Debt Counselling",
+          "reason": "PHP 1,468 is overdue.",
+          "fee": 0
+        }
+      ]
     },
     {
       "id": "M180",
@@ -5581,7 +6456,14 @@
       "scoreChange": null,
       "reasonShort": "Savings cover under 1 month of installments. Overall 86.",
       "transactionSummary": "Payment and savings score is 86 out of 100. Nothing is overdue. Savings equal about 0.8 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 87 out of 100. Latest answer: 16 Nov 2026."
+      "surveyNote": "Survey score is 87 out of 100. Latest answer: 16 Nov 2026.",
+      "suggestions": [
+        {
+          "serviceName": "Emergency Share Savings",
+          "reason": "Savings cover under 1 month of installments.",
+          "fee": 0
+        }
+      ]
     },
     {
       "id": "M181",
@@ -5612,7 +6494,14 @@
       "scoreChange": null,
       "reasonShort": "PHP 4,461 overdue. Overall 59.",
       "transactionSummary": "Payment and savings score is 59 out of 100. PHP 4,461 is overdue. Savings equal about 1.3 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": [
+        {
+          "serviceName": "Debt Counselling",
+          "reason": "PHP 4,461 is overdue.",
+          "fee": 0
+        }
+      ]
     },
     {
       "id": "M182",
@@ -5643,7 +6532,14 @@
       "scoreChange": 15,
       "reasonShort": "Confidence is low (30). Overall 83.",
       "transactionSummary": "Payment and savings score is 94 out of 100. Nothing is overdue. Savings equal about 7.5 months of installments. Deposits in 2 of the last 4 quarters.",
-      "surveyNote": "Survey score is 72 out of 100. Latest answer: 17 Jun 2026. This answer is more than 90 days old. On the topics both answers mention (day-to-day and goals), the survey score went from 78 on 31 Mar 2026 to 93 on 17 Jun 2026. It rests on a few sentences, so read it as a rough signal."
+      "surveyNote": "Survey score is 72 out of 100. Latest answer: 17 Jun 2026. This answer is more than 90 days old. On the topics both answers mention (day-to-day and goals), the survey score went from 78 on 31 Mar 2026 to 93 on 17 Jun 2026. It rests on a few sentences, so read it as a rough signal.",
+      "suggestions": [
+        {
+          "serviceName": "Daily Savings",
+          "reason": "Deposits in 2 of the last 4 quarters.",
+          "fee": 0
+        }
+      ]
     },
     {
       "id": "M183",
@@ -5674,7 +6570,14 @@
       "scoreChange": null,
       "reasonShort": "Savings cover under 1 month of installments. Overall 86.",
       "transactionSummary": "Payment and savings score is 86 out of 100. Nothing is overdue. Savings equal about 0.5 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": [
+        {
+          "serviceName": "Emergency Share Savings",
+          "reason": "Savings cover under 1 month of installments.",
+          "fee": 0
+        }
+      ]
     },
     {
       "id": "M184",
@@ -5705,7 +6608,8 @@
       "scoreChange": null,
       "reasonShort": "No overdue payments. Overall 89.",
       "transactionSummary": "Payment and savings score is 89 out of 100. Nothing is overdue. Savings equal about 1.4 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": []
     },
     {
       "id": "M185",
@@ -5736,7 +6640,8 @@
       "scoreChange": null,
       "reasonShort": "No part under 60. Overall 95.",
       "transactionSummary": "Payment and savings score is 99 out of 100. Nothing is overdue. Savings equal about 11.3 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 91 out of 100. Latest answer: 7 Nov 2026. The last two answers share fewer than two topics, so no change is shown."
+      "surveyNote": "Survey score is 91 out of 100. Latest answer: 7 Nov 2026. The last two answers share fewer than two topics, so no change is shown.",
+      "suggestions": []
     },
     {
       "id": "M186",
@@ -5767,7 +6672,8 @@
       "scoreChange": null,
       "reasonShort": "Weakest part: day-to-day (59). Overall 87.",
       "transactionSummary": "Payment and savings score is 99 out of 100. Nothing is overdue. Savings equal about 3.5 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 74 out of 100. Latest answer: 24 Dec 2025. This answer is more than 90 days old."
+      "surveyNote": "Survey score is 74 out of 100. Latest answer: 24 Dec 2025. This answer is more than 90 days old.",
+      "suggestions": []
     },
     {
       "id": "M187",
@@ -5798,7 +6704,19 @@
       "scoreChange": 1,
       "reasonShort": "Weakest part: resilience (50). PHP 60 overdue. Overall 82.",
       "transactionSummary": "Payment and savings score is 96 out of 100. PHP 60 is overdue. Savings equal about 6 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 68 out of 100. Latest answer: 27 Oct 2026. On the topics both answers mention (resilience, goals, and confidence), the survey score went from 62 on 29 Jul 2026 to 63 on 27 Oct 2026. It rests on a few sentences, so read it as a rough signal."
+      "surveyNote": "Survey score is 68 out of 100. Latest answer: 27 Oct 2026. On the topics both answers mention (resilience, goals, and confidence), the survey score went from 62 on 29 Jul 2026 to 63 on 27 Oct 2026. It rests on a few sentences, so read it as a rough signal.",
+      "suggestions": [
+        {
+          "serviceName": "Debt Counselling",
+          "reason": "PHP 60 is overdue.",
+          "fee": 0
+        },
+        {
+          "serviceName": "Financial Literacy Seminar",
+          "reason": "Goals is 56.",
+          "fee": 100
+        }
+      ]
     },
     {
       "id": "M188",
@@ -5829,7 +6747,14 @@
       "scoreChange": null,
       "reasonShort": "Weakest part: confidence (48). Overall 82.",
       "transactionSummary": "Payment and savings score is 91 out of 100. Nothing is overdue. Savings equal about 4.4 months of installments. Deposits in 2 of the last 4 quarters.",
-      "surveyNote": "Survey score is 72 out of 100. Latest answer: 28 Sep 2026."
+      "surveyNote": "Survey score is 72 out of 100. Latest answer: 28 Sep 2026.",
+      "suggestions": [
+        {
+          "serviceName": "Daily Savings",
+          "reason": "Deposits in 2 of the last 4 quarters.",
+          "fee": 0
+        }
+      ]
     },
     {
       "id": "M189",
@@ -5860,7 +6785,14 @@
       "scoreChange": null,
       "reasonShort": "Resilience is low (5). Savings cover under 1 month of installments. Overall 69.",
       "transactionSummary": "Payment and savings score is 85 out of 100. Nothing is overdue. Savings equal about 0.4 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 52 out of 100. Latest answer: 5 Nov 2026. The last two answers share fewer than two topics, so no change is shown."
+      "surveyNote": "Survey score is 52 out of 100. Latest answer: 5 Nov 2026. The last two answers share fewer than two topics, so no change is shown.",
+      "suggestions": [
+        {
+          "serviceName": "Emergency Share Savings",
+          "reason": "Savings cover under 1 month of installments. Resilience is 5.",
+          "fee": 0
+        }
+      ]
     },
     {
       "id": "M190",
@@ -5891,7 +6823,14 @@
       "scoreChange": null,
       "reasonShort": "Weakest part: confidence (51). Overall 76.",
       "transactionSummary": "Payment and savings score is 91 out of 100. Nothing is overdue. Savings equal about 6.8 months of installments. Deposits in 2 of the last 4 quarters.",
-      "surveyNote": "Survey score is 62 out of 100. Latest answer: 15 Sep 2026."
+      "surveyNote": "Survey score is 62 out of 100. Latest answer: 15 Sep 2026.",
+      "suggestions": [
+        {
+          "serviceName": "Daily Savings",
+          "reason": "Deposits in 2 of the last 4 quarters.",
+          "fee": 0
+        }
+      ]
     },
     {
       "id": "M191",
@@ -5922,7 +6861,8 @@
       "scoreChange": null,
       "reasonShort": "No part under 60. Overall 92.",
       "transactionSummary": "Payment and savings score is 95 out of 100. Nothing is overdue. Savings equal about 2.6 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 88 out of 100. Latest answer: 12 Oct 2026."
+      "surveyNote": "Survey score is 88 out of 100. Latest answer: 12 Oct 2026.",
+      "suggestions": []
     },
     {
       "id": "M192",
@@ -5953,7 +6893,8 @@
       "scoreChange": null,
       "reasonShort": "No overdue payments. Overall 94.",
       "transactionSummary": "Payment and savings score is 94 out of 100. Nothing is overdue. Savings equal about 4.5 months of installments. Deposits in 3 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": []
     },
     {
       "id": "M193",
@@ -5984,7 +6925,14 @@
       "scoreChange": null,
       "reasonShort": "Weakest part: goals (50). Overall 81.",
       "transactionSummary": "Payment and savings score is 99 out of 100. Nothing is overdue. Savings equal about 4 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 63 out of 100. Latest answer: 16 Oct 2026. The last two answers share fewer than two topics, so no change is shown."
+      "surveyNote": "Survey score is 63 out of 100. Latest answer: 16 Oct 2026. The last two answers share fewer than two topics, so no change is shown.",
+      "suggestions": [
+        {
+          "serviceName": "Financial Literacy Seminar",
+          "reason": "Goals is 50.",
+          "fee": 100
+        }
+      ]
     },
     {
       "id": "M194",
@@ -6015,7 +6963,8 @@
       "scoreChange": null,
       "reasonShort": "No overdue payments. Overall 93.",
       "transactionSummary": "Payment and savings score is 93 out of 100. Nothing is overdue. Savings equal about 2.4 months of installments. Deposits in 3 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": []
     },
     {
       "id": "M195",
@@ -6046,7 +6995,8 @@
       "scoreChange": null,
       "reasonShort": "No overdue payments. Overall 99.",
       "transactionSummary": "Payment and savings score is 99 out of 100. Nothing is overdue. Savings equal about 3.3 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": []
     },
     {
       "id": "M196",
@@ -6077,7 +7027,8 @@
       "scoreChange": null,
       "reasonShort": "No part under 60. Overall 90.",
       "transactionSummary": "Payment and savings score is 97 out of 100. Nothing is overdue. Savings equal about 4.7 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 83 out of 100. Latest answer: 9 Jun 2026. This answer is more than 90 days old."
+      "surveyNote": "Survey score is 83 out of 100. Latest answer: 9 Jun 2026. This answer is more than 90 days old.",
+      "suggestions": []
     },
     {
       "id": "M197",
@@ -6108,7 +7059,14 @@
       "scoreChange": null,
       "reasonShort": "Savings cover under 1 month of installments. Overall 87.",
       "transactionSummary": "Payment and savings score is 87 out of 100. Nothing is overdue. Savings equal about 0.8 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": [
+        {
+          "serviceName": "Emergency Share Savings",
+          "reason": "Savings cover under 1 month of installments.",
+          "fee": 0
+        }
+      ]
     },
     {
       "id": "M198",
@@ -6139,7 +7097,8 @@
       "scoreChange": null,
       "reasonShort": "No overdue payments. Overall 98.",
       "transactionSummary": "Payment and savings score is 98 out of 100. Nothing is overdue. Savings equal about 8 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": []
     },
     {
       "id": "M199",
@@ -6170,7 +7129,8 @@
       "scoreChange": null,
       "reasonShort": "Weakest part: day-to-day (52). Overall 83.",
       "transactionSummary": "Payment and savings score is 94 out of 100. Nothing is overdue. Savings equal about 9.5 months of installments. Deposits in 3 of the last 4 quarters.",
-      "surveyNote": "Survey score is 72 out of 100. Latest answer: 24 Sep 2026."
+      "surveyNote": "Survey score is 72 out of 100. Latest answer: 24 Sep 2026.",
+      "suggestions": []
     },
     {
       "id": "M200",
@@ -6201,7 +7161,14 @@
       "scoreChange": null,
       "reasonShort": "PHP 423 overdue. Overall 78.",
       "transactionSummary": "Payment and savings score is 78 out of 100. PHP 423 is overdue. Savings equal about 3.3 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": [
+        {
+          "serviceName": "Debt Counselling",
+          "reason": "PHP 423 is overdue.",
+          "fee": 0
+        }
+      ]
     },
     {
       "id": "M201",
@@ -6232,7 +7199,14 @@
       "scoreChange": null,
       "reasonShort": "Day-to-day (1) and goals (12) are low. Overall 62.",
       "transactionSummary": "Payment and savings score is 92 out of 100. Nothing is overdue. Savings equal about 1.6 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 32 out of 100. Latest answer: 10 Sep 2026."
+      "surveyNote": "Survey score is 32 out of 100. Latest answer: 10 Sep 2026.",
+      "suggestions": [
+        {
+          "serviceName": "Financial Literacy Seminar",
+          "reason": "Day-to-day is 1. Goals is 12.",
+          "fee": 100
+        }
+      ]
     },
     {
       "id": "M202",
@@ -6263,7 +7237,24 @@
       "scoreChange": 28,
       "reasonShort": "Resilience (24) and confidence (11) are low. PHP 537 overdue. Savings cover under 1 month of installments. Overall 52.",
       "transactionSummary": "Payment and savings score is 73 out of 100. PHP 537 is overdue. Savings equal less than 0.1 months of installments. Deposits in 2 of the last 4 quarters.",
-      "surveyNote": "Survey score is 32 out of 100. Latest answer: 22 Aug 2026. This answer is more than 90 days old. On the topics both answers mention (day-to-day, resilience, and goals), the survey score went from 11 on 6 Jan 2026 to 39 on 22 Aug 2026. It rests on a few sentences, so read it as a rough signal."
+      "surveyNote": "Survey score is 32 out of 100. Latest answer: 22 Aug 2026. This answer is more than 90 days old. On the topics both answers mention (day-to-day, resilience, and goals), the survey score went from 11 on 6 Jan 2026 to 39 on 22 Aug 2026. It rests on a few sentences, so read it as a rough signal.",
+      "suggestions": [
+        {
+          "serviceName": "Debt Counselling",
+          "reason": "PHP 537 is overdue.",
+          "fee": 0
+        },
+        {
+          "serviceName": "Emergency Share Savings",
+          "reason": "Savings cover under 1 month of installments. Resilience is 24.",
+          "fee": 0
+        },
+        {
+          "serviceName": "Financial Literacy Seminar",
+          "reason": "Goals is 47.",
+          "fee": 100
+        }
+      ]
     },
     {
       "id": "M203",
@@ -6294,7 +7285,19 @@
       "scoreChange": null,
       "reasonShort": "PHP 3,073 overdue. Savings cover under 1 month of installments. Overall 63.",
       "transactionSummary": "Payment and savings score is 63 out of 100. PHP 3,073 is overdue. Savings equal about 0.4 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": [
+        {
+          "serviceName": "Debt Counselling",
+          "reason": "PHP 3,073 is overdue.",
+          "fee": 0
+        },
+        {
+          "serviceName": "Emergency Share Savings",
+          "reason": "Savings cover under 1 month of installments.",
+          "fee": 0
+        }
+      ]
     },
     {
       "id": "M204",
@@ -6325,7 +7328,14 @@
       "scoreChange": null,
       "reasonShort": "No part under 60. Overall 86.",
       "transactionSummary": "Payment and savings score is 89 out of 100. Nothing is overdue. Savings equal about 2 months of installments. Deposits in 2 of the last 4 quarters.",
-      "surveyNote": "Survey score is 82 out of 100. Latest answer: 12 Mar 2026. This answer is more than 90 days old."
+      "surveyNote": "Survey score is 82 out of 100. Latest answer: 12 Mar 2026. This answer is more than 90 days old.",
+      "suggestions": [
+        {
+          "serviceName": "Daily Savings",
+          "reason": "Deposits in 2 of the last 4 quarters.",
+          "fee": 0
+        }
+      ]
     },
     {
       "id": "M205",
@@ -6356,7 +7366,14 @@
       "scoreChange": null,
       "reasonShort": "Goals is low (7). Overall 77.",
       "transactionSummary": "Payment and savings score is 96 out of 100. Nothing is overdue. Savings equal about 14.3 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 57 out of 100. Latest answer: 13 Sep 2026."
+      "surveyNote": "Survey score is 57 out of 100. Latest answer: 13 Sep 2026.",
+      "suggestions": [
+        {
+          "serviceName": "Financial Literacy Seminar",
+          "reason": "Goals is 7.",
+          "fee": 100
+        }
+      ]
     },
     {
       "id": "M206",
@@ -6387,7 +7404,19 @@
       "scoreChange": null,
       "reasonShort": "Goals is low (37). Savings cover under 1 month of installments. Overall 76.",
       "transactionSummary": "Payment and savings score is 86 out of 100. Nothing is overdue. Savings equal about 0.4 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 65 out of 100. Latest answer: 26 Nov 2026. The last two answers share fewer than two topics, so no change is shown."
+      "surveyNote": "Survey score is 65 out of 100. Latest answer: 26 Nov 2026. The last two answers share fewer than two topics, so no change is shown.",
+      "suggestions": [
+        {
+          "serviceName": "Emergency Share Savings",
+          "reason": "Savings cover under 1 month of installments.",
+          "fee": 0
+        },
+        {
+          "serviceName": "Financial Literacy Seminar",
+          "reason": "Goals is 37.",
+          "fee": 100
+        }
+      ]
     },
     {
       "id": "M207",
@@ -6418,7 +7447,8 @@
       "scoreChange": null,
       "reasonShort": "No overdue payments. Overall 88.",
       "transactionSummary": "Payment and savings score is 88 out of 100. Nothing is overdue. Savings equal about 3.6 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": []
     },
     {
       "id": "M208",
@@ -6449,7 +7479,8 @@
       "scoreChange": null,
       "reasonShort": "No part under 60. Overall 99.",
       "transactionSummary": "Payment and savings score is 99 out of 100. Nothing is overdue. Savings equal about 4.4 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 99 out of 100. Latest answer: 11 Nov 2026. The last two answers share fewer than two topics, so no change is shown."
+      "surveyNote": "Survey score is 99 out of 100. Latest answer: 11 Nov 2026. The last two answers share fewer than two topics, so no change is shown.",
+      "suggestions": []
     },
     {
       "id": "M209",
@@ -6480,7 +7511,8 @@
       "scoreChange": null,
       "reasonShort": "Weakest part: resilience (56). Overall 88.",
       "transactionSummary": "Payment and savings score is 97 out of 100. Nothing is overdue. Savings equal about 7.6 months of installments. Deposits in 3 of the last 4 quarters.",
-      "surveyNote": "Survey score is 78 out of 100. Latest answer: 27 Jun 2026. This answer is more than 90 days old. The last two answers share fewer than two topics, so no change is shown."
+      "surveyNote": "Survey score is 78 out of 100. Latest answer: 27 Jun 2026. This answer is more than 90 days old. The last two answers share fewer than two topics, so no change is shown.",
+      "suggestions": []
     },
     {
       "id": "M210",
@@ -6511,7 +7543,14 @@
       "scoreChange": null,
       "reasonShort": "PHP 1,266 overdue. Overall 78.",
       "transactionSummary": "Payment and savings score is 78 out of 100. PHP 1,266 is overdue. Savings equal about 5 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": [
+        {
+          "serviceName": "Debt Counselling",
+          "reason": "PHP 1,266 is overdue.",
+          "fee": 0
+        }
+      ]
     },
     {
       "id": "M211",
@@ -6542,7 +7581,8 @@
       "scoreChange": null,
       "reasonShort": "No overdue payments. Overall 93.",
       "transactionSummary": "Payment and savings score is 93 out of 100. Nothing is overdue. Savings equal about 2 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": []
     },
     {
       "id": "M212",
@@ -6573,7 +7613,14 @@
       "scoreChange": null,
       "reasonShort": "Savings cover under 1 month of installments. Overall 84.",
       "transactionSummary": "Payment and savings score is 84 out of 100. Nothing is overdue. Savings equal less than 0.1 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": [
+        {
+          "serviceName": "Emergency Share Savings",
+          "reason": "Savings cover under 1 month of installments.",
+          "fee": 0
+        }
+      ]
     },
     {
       "id": "M213",
@@ -6604,7 +7651,14 @@
       "scoreChange": null,
       "reasonShort": "Day-to-day is low (25). Overall 80.",
       "transactionSummary": "Payment and savings score is 96 out of 100. Nothing is overdue. Savings equal about 5.9 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 63 out of 100. Latest answer: 18 Nov 2026."
+      "surveyNote": "Survey score is 63 out of 100. Latest answer: 18 Nov 2026.",
+      "suggestions": [
+        {
+          "serviceName": "Financial Literacy Seminar",
+          "reason": "Day-to-day is 25.",
+          "fee": 100
+        }
+      ]
     },
     {
       "id": "M214",
@@ -6635,7 +7689,14 @@
       "scoreChange": null,
       "reasonShort": "Day-to-day is low (9). Overall 68.",
       "transactionSummary": "Payment and savings score is 94 out of 100. Nothing is overdue. Savings equal about 2.4 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 42 out of 100. Latest answer: 18 Aug 2026. This answer is more than 90 days old."
+      "surveyNote": "Survey score is 42 out of 100. Latest answer: 18 Aug 2026. This answer is more than 90 days old.",
+      "suggestions": [
+        {
+          "serviceName": "Financial Literacy Seminar",
+          "reason": "Day-to-day is 9.",
+          "fee": 100
+        }
+      ]
     },
     {
       "id": "M215",
@@ -6666,7 +7727,8 @@
       "scoreChange": null,
       "reasonShort": "No part under 60. Overall 96.",
       "transactionSummary": "Payment and savings score is 99 out of 100. Nothing is overdue. Savings equal about 4.2 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 94 out of 100. Latest answer: 17 May 2026. This answer is more than 90 days old."
+      "surveyNote": "Survey score is 94 out of 100. Latest answer: 17 May 2026. This answer is more than 90 days old.",
+      "suggestions": []
     },
     {
       "id": "M216",
@@ -6697,7 +7759,14 @@
       "scoreChange": null,
       "reasonShort": "Weakest part: goals (50). Overall 88.",
       "transactionSummary": "Payment and savings score is 99 out of 100. Nothing is overdue. Savings equal about 4.2 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 78 out of 100. Latest answer: 30 Nov 2026."
+      "surveyNote": "Survey score is 78 out of 100. Latest answer: 30 Nov 2026.",
+      "suggestions": [
+        {
+          "serviceName": "Financial Literacy Seminar",
+          "reason": "Goals is 50.",
+          "fee": 100
+        }
+      ]
     },
     {
       "id": "M217",
@@ -6728,7 +7797,8 @@
       "scoreChange": null,
       "reasonShort": "Weakest part: day-to-day (58). Overall 77.",
       "transactionSummary": "Payment and savings score is 89 out of 100. Nothing is overdue. Savings equal about 1.1 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 65 out of 100. Latest answer: 29 Oct 2026."
+      "surveyNote": "Survey score is 65 out of 100. Latest answer: 29 Oct 2026.",
+      "suggestions": []
     },
     {
       "id": "M218",
@@ -6759,7 +7829,14 @@
       "scoreChange": null,
       "reasonShort": "Savings cover under 1 month of installments. Overall 86.",
       "transactionSummary": "Payment and savings score is 86 out of 100. Nothing is overdue. Savings equal about 1 month of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": [
+        {
+          "serviceName": "Emergency Share Savings",
+          "reason": "Savings cover under 1 month of installments.",
+          "fee": 0
+        }
+      ]
     },
     {
       "id": "M219",
@@ -6790,7 +7867,14 @@
       "scoreChange": null,
       "reasonShort": "Savings cover under 1 month of installments. Overall 86.",
       "transactionSummary": "Payment and savings score is 86 out of 100. Nothing is overdue. Savings equal about 0.3 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": [
+        {
+          "serviceName": "Emergency Share Savings",
+          "reason": "Savings cover under 1 month of installments.",
+          "fee": 0
+        }
+      ]
     },
     {
       "id": "M220",
@@ -6821,7 +7905,14 @@
       "scoreChange": null,
       "reasonShort": "PHP 2,197 overdue. Overall 63.",
       "transactionSummary": "Payment and savings score is 63 out of 100. PHP 2,197 is overdue. Savings equal about 7.1 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": [
+        {
+          "serviceName": "Debt Counselling",
+          "reason": "PHP 2,197 is overdue.",
+          "fee": 0
+        }
+      ]
     },
     {
       "id": "M221",
@@ -6852,7 +7943,8 @@
       "scoreChange": null,
       "reasonShort": "Weakest part: confidence (55). Overall 81.",
       "transactionSummary": "Payment and savings score is 89 out of 100. Nothing is overdue. Savings equal about 1.1 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 74 out of 100. Latest answer: 15 Jul 2026. This answer is more than 90 days old. The last two answers share fewer than two topics, so no change is shown."
+      "surveyNote": "Survey score is 74 out of 100. Latest answer: 15 Jul 2026. This answer is more than 90 days old. The last two answers share fewer than two topics, so no change is shown.",
+      "suggestions": []
     },
     {
       "id": "M222",
@@ -6883,7 +7975,8 @@
       "scoreChange": null,
       "reasonShort": "No overdue payments. Overall 97.",
       "transactionSummary": "Payment and savings score is 97 out of 100. Nothing is overdue. Savings equal about 9.2 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": ""
+      "surveyNote": "",
+      "suggestions": []
     },
     {
       "id": "M223",
@@ -6914,7 +8007,14 @@
       "scoreChange": 32,
       "reasonShort": "PHP 2,462 overdue. Overall 70.",
       "transactionSummary": "Payment and savings score is 61 out of 100. PHP 2,462 is overdue. Savings equal about 6.1 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 80 out of 100. Latest answer: 2 Sep 2026. On the topics both answers mention (resilience and goals), the survey score went from 54 on 12 Dec 2025 to 86 on 2 Sep 2026. It rests on a few sentences, so read it as a rough signal."
+      "surveyNote": "Survey score is 80 out of 100. Latest answer: 2 Sep 2026. On the topics both answers mention (resilience and goals), the survey score went from 54 on 12 Dec 2025 to 86 on 2 Sep 2026. It rests on a few sentences, so read it as a rough signal.",
+      "suggestions": [
+        {
+          "serviceName": "Debt Counselling",
+          "reason": "PHP 2,462 is overdue.",
+          "fee": 0
+        }
+      ]
     },
     {
       "id": "M224",
@@ -6945,7 +8045,8 @@
       "scoreChange": null,
       "reasonShort": "Weakest part: resilience (50). Overall 90.",
       "transactionSummary": "Payment and savings score is 98 out of 100. Nothing is overdue. Savings equal about 4.8 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 81 out of 100. Latest answer: 10 Jul 2026. This answer is more than 90 days old. The last two answers share fewer than two topics, so no change is shown."
+      "surveyNote": "Survey score is 81 out of 100. Latest answer: 10 Jul 2026. This answer is more than 90 days old. The last two answers share fewer than two topics, so no change is shown.",
+      "suggestions": []
     },
     {
       "id": "M225",
@@ -6976,7 +8077,8 @@
       "scoreChange": null,
       "reasonShort": "No part under 60. Overall 91.",
       "transactionSummary": "Payment and savings score is 97 out of 100. Nothing is overdue. Savings equal about 7.7 months of installments. Deposits in 4 of the last 4 quarters.",
-      "surveyNote": "Survey score is 86 out of 100. Latest answer: 20 Oct 2026. The last two answers share fewer than two topics, so no change is shown."
+      "surveyNote": "Survey score is 86 out of 100. Latest answer: 20 Oct 2026. The last two answers share fewer than two topics, so no change is shown.",
+      "suggestions": []
     }
   ]
 }

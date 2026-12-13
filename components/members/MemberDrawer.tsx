@@ -7,7 +7,7 @@
 import { useEffect, useRef, useState } from "react";
 
 import { loadMember } from "@/lib/data/actions";
-import { formatDate, formatMonthYear, isBlank, scoreColor } from "@/lib/format";
+import { formatDate, formatMonthYear, formatNumber, isBlank, scoreColor } from "@/lib/format";
 import type { MemberDetail, ScoreParts } from "@/lib/types";
 
 import DemoButton from "../ui/DemoButton";
@@ -222,6 +222,28 @@ export default function MemberDrawer({ memberId, onClose }: MemberDrawerProps) {
                 <p className="m-0 mb-3.5 text-[16px] leading-[1.6] text-muted">{member.surveyNote}</p>
               )}
             </div>
+
+            {member.suggestions && (
+              <div className={SECTION}>
+                <p className={LABEL}>Suggested services</p>
+                <p className="m-0 mb-2 text-[13px] text-muted">Recommended Services for the member.</p>
+                {member.suggestions.length === 0 ? (
+                  <p className="m-0 text-[16px] text-muted">The rules suggest nothing for this member</p>
+                ) : (
+                  <ul className="m-0 list-none p-0">
+                    {member.suggestions.map((suggestion) => (
+                      <li key={suggestion.serviceName} className="border-b border-rule py-3 last:border-b-0">
+                        <b className="block font-semibold">{suggestion.serviceName}</b>
+                        <span className="block text-[15px]">{suggestion.reason}</span>
+                        {suggestion.fee > 0 && (
+                          <span className="block text-[13px] text-muted">Usual fee: PHP {formatNumber(suggestion.fee)}</span>
+                        )}
+                      </li>
+                    ))}
+                  </ul>
+                )}
+              </div>
+            )}
 
             <div className={SECTION}>
               <p className={LABEL}>Recommendations and what came of them</p>

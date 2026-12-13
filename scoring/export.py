@@ -16,7 +16,7 @@ from pathlib import Path
 
 import pandas as pd
 
-from scoring import change, combine, credit, notes, survey
+from scoring import change, combine, credit, notes, suggest, survey
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data" / "synthetic" / "data"
@@ -83,6 +83,7 @@ def build(members, sentences, people, credit_scores):
     rows = members.merge(people, on="member_id", how="left", validate="one_to_one").sort_values("member_id")
     figures = credit_scores.set_index("member_id").to_dict("index")
     changes = change.survey_changes(sentences, survey.PARTS, credit.ASOF)
+    catalog, held = services()
     records = [
         {
             "id": r.member_id,
@@ -102,11 +103,21 @@ def build(members, sentences, people, credit_scores):
         }
         for r in rows.itertuples()
     ]
-    return [{**record, **notes.notes(record, figures[record["id"]], changes)} for record in records]
+    for record in records:
+        record.update(notes.notes(record, figures[record["id"]], changes))
+        record["suggestions"] = suggest.suggestions(record, figures[record["id"]], catalog, held)
+    return records
 
 
 def percent(part, total):
     return int(100 * part / total + 0.5)
+
+
+def services():
+    """The coop's catalog by id, and what each member already has."""
+    catalog = pd.read_csv(DATA / "services_catalog.csv").set_index("service_id").to_dict("index")
+    availed = pd.read_csv(DATA / "services_availed.csv").to_dict("records")
+    return catalog, suggest.has_already(availed, credit.ASOF)
 
 
 def help_requests(records, rows):
