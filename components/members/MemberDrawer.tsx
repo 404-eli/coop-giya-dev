@@ -7,7 +7,7 @@
 import { useEffect, useRef, useState } from "react";
 
 import { loadMember } from "@/lib/data/actions";
-import { formatMonthYear, isBlank, scoreColor } from "@/lib/format";
+import { formatDate, formatMonthYear, isBlank, scoreColor } from "@/lib/format";
 import type { MemberDetail, ScoreParts } from "@/lib/types";
 
 import Button from "../ui/Button";
@@ -15,6 +15,7 @@ import EmptyState from "../ui/EmptyState";
 import ErrorState from "../ui/ErrorState";
 import Skeleton from "../ui/Skeleton";
 import Tag from "../ui/Tag";
+import ScoreSummary from "./ScoreSummary";
 
 type MemberDrawerProps = {
   memberId: string;
@@ -169,10 +170,18 @@ export default function MemberDrawer({ memberId, onClose }: MemberDrawerProps) {
               ))}
             </div>
 
+            {member.overallScore !== undefined && (
+              <div className={SECTION}>
+                <p className={LABEL}>Overall score</p>
+                <ScoreSummary member={member} />
+              </div>
+            )}
+
             <div className={SECTION}>
               <p className={LABEL}>Four elements</p>
               {ELEMENTS.map(({ key, label }) => {
                 const value = member.scoreParts[key];
+                const answered = member.partDates?.[key];
                 return (
                   <div
                     key={key}
@@ -189,6 +198,11 @@ export default function MemberDrawer({ memberId, onClose }: MemberDrawerProps) {
                           style={{ width: `${value}%`, background: scoreColor(value) }}
                         />
                       </div>
+                    )}
+                    {answered && (
+                      <span className="col-start-1 mt-1.5 text-[13px] text-muted">
+                        Answered {formatDate(answered)}
+                      </span>
                     )}
                   </div>
                 );

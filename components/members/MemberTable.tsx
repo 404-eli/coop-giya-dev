@@ -5,13 +5,14 @@
 
 import { useRef, useState } from "react";
 
-import { formatChange, formatDate, isBlank } from "@/lib/format";
+import { formatChange, formatDate, isBlank, scoreColor } from "@/lib/format";
 import type { MemberRow } from "@/lib/types";
 
 import EmptyState from "../ui/EmptyState";
 import ListCard from "../ui/ListCard";
 import SearchBar from "../ui/SearchBar";
 import Tag from "../ui/Tag";
+import BasisTag from "./BasisTag";
 import MemberDrawer from "./MemberDrawer";
 import ScoreShape from "./ScoreShape";
 
@@ -26,11 +27,15 @@ const TH =
 // No font size here. Each cell sets its own, so two sizes never compete on one cell.
 const TD = "border-b border-rule px-[10px] py-4 align-top group-last/row:border-b-0";
 const HIDE_NARROW = "max-[900px]:hidden";
+// With the score column, the rank number also goes on a phone, so the row fits.
+const HIDE_PHONE = "max-[480px]:hidden";
 
 export default function MemberTable({ rows, subtitle, title = "Ranked by need" }: MemberTableProps) {
   const [query, setQuery] = useState("");
   const [openId, setOpenId] = useState<string | null>(null);
   const openerRef = useRef<HTMLElement | null>(null);
+  // Sample data has no overall score, so it gets no score column.
+  const hasScores = rows.some((row) => row.overallScore !== undefined);
 
   // Keep each member's place in the ranking, even when the search hides others.
   const needle = query.trim().toLowerCase();
@@ -67,11 +72,12 @@ export default function MemberTable({ rows, subtitle, title = "Ranked by need" }
           <table className="w-full border-collapse">
             <thead>
               <tr>
-                <th scope="col" className={`${TH} w-14 pl-[22px]`}>#</th>
+                <th scope="col" className={`${TH} w-14 pl-[22px] ${hasScores ? HIDE_PHONE : ""}`}>#</th>
                 <th scope="col" className={TH}>Member</th>
+                {hasScores && <th scope="col" className={TH}>Score</th>}
                 <th scope="col" className={TH}>Shape</th>
                 <th scope="col" className={`${TH} ${HIDE_NARROW}`}>Why they&apos;re here</th>
-                <th scope="col" className={TH}>Change</th>
+                <th scope="col" className={`${TH} ${hasScores ? HIDE_NARROW : ""}`}>Change</th>
                 <th scope="col" className={`${TH} ${HIDE_NARROW}`}>Last survey</th>
               </tr>
             </thead>
@@ -89,7 +95,9 @@ export default function MemberTable({ rows, subtitle, title = "Ranked by need" }
                   }}
                   className="group/row cursor-pointer hover:bg-bg/60 focus-visible:-outline-offset-2"
                 >
-                  <td className={`${TD} w-14 pt-[18px] pl-[22px] font-mono text-[13px] text-muted`}>
+                  <td
+                    className={`${TD} w-14 pt-[18px] pl-[22px] font-mono text-[13px] text-muted ${hasScores ? HIDE_PHONE : ""}`}
+                  >
                     {String(rank).padStart(2, "0")}
                   </td>
                   <td className={`${TD} text-[14px]`}>
@@ -101,6 +109,19 @@ export default function MemberTable({ rows, subtitle, title = "Ranked by need" }
                       <Tag key={tag} label={tag} />
                     ))}
                   </td>
+                  {hasScores && (
+                    <td className={`${TD} text-[14px] whitespace-nowrap`}>
+                      {row.overallScore !== undefined && (
+                        <b
+                          className="mb-1 block font-mono text-[18px] font-bold"
+                          style={{ color: scoreColor(row.overallScore) }}
+                        >
+                          {row.overallScore}
+                        </b>
+                      )}
+                      {row.basis && <BasisTag basis={row.basis} />}
+                    </td>
+                  )}
                   <td className={`${TD} text-[14px]`}>
                     <ScoreShape parts={row.scoreParts} />
                   </td>
@@ -112,7 +133,7 @@ export default function MemberTable({ rows, subtitle, title = "Ranked by need" }
                     )}
                   </td>
                   <td
-                    className={`${TD} pt-[18px] font-mono text-[15px] ${
+                    className={`${TD} pt-[18px] font-mono text-[15px] ${hasScores ? HIDE_NARROW : ""} ${
                       (row.scoreChange ?? 0) < 0
                         ? "text-bad"
                         : (row.scoreChange ?? 0) > 0
