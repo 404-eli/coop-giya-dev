@@ -8,15 +8,15 @@ Run `python3 generate_transactions.py` (numpy 2.5, pandas 3.0, seed 20261212). I
 
 | File | Columns |
 |---|---|
-| data/members.csv | member_id, full_name, sex, occupation, barangay, branch, join_date, latitude, longitude |
-| data/barangays.csv | barangay, city, province, latitude, longitude, member_count |
-| data/loans.csv | loan_id, member_id, product, principal, release_date, term_months, monthly_installment |
-| data/repayments.csv | loan_id, installment_no, due_date, amount_due, date_paid, amount_paid |
-| data/savings_transactions.csv | txn_id, member_id, date, type, amount, balance_after |
-| data/services_catalog.csv | service_id, service_name, category, description, typical_fee |
-| data/services_availed.csv | availed_id, member_id, service_id, availed_date, end_date, status, fee_paid, amount_per_period, remarks |
-| truth/member_truth_monthly.csv | member_id, month, day_to_day, resilience, goals, confidence, current_event, outside_debt, discipline |
-| truth/service_effects.csv | availed_id, parts_affected, effect_size, lag_months, applied |
+| synthetic/data/members.csv | member_id, full_name, sex, occupation, barangay, branch, join_date, latitude, longitude |
+| synthetic/data/barangays.csv | barangay, city, province, latitude, longitude, member_count |
+| synthetic/data/loans.csv | loan_id, member_id, product, principal, release_date, term_months, monthly_installment |
+| synthetic/data/repayments.csv | loan_id, installment_no, due_date, amount_due, date_paid, amount_paid |
+| synthetic/data/savings_transactions.csv | txn_id, member_id, date, type, amount, balance_after |
+| synthetic/data/services_catalog.csv | service_id, service_name, category, description, typical_fee |
+| synthetic/data/services_availed.csv | availed_id, member_id, service_id, availed_date, end_date, status, fee_paid, amount_per_period, remarks |
+| synthetic/truth/member_truth_monthly.csv | member_id, month, day_to_day, resilience, goals, confidence, current_event, outside_debt, discipline |
+| synthetic/truth/service_effects.csv | availed_id, parts_affected, effect_size, lag_months, applied |
 
 The `truth/` files are for writing survey answers and checking results. **They must never be an input to scoring.** `discipline` is 0 to 1.
 
