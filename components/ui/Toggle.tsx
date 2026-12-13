@@ -21,7 +21,7 @@ export default function Toggle({ options, label, value, defaultValue, onChange }
   const current = value ?? inner;
 
   return (
-    <div role="group" aria-label={label} className="flex gap-2">
+    <div role="group" aria-label={label} className="flex flex-wrap gap-2">
       {options.map((option) => {
         const on = option.value === current;
         return (

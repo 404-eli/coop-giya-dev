@@ -22,7 +22,7 @@ const spaceMono = Space_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "FinHealth Branch Dashboard",
+  title: { template: "%s | FinHealth Branch Dashboard", default: "FinHealth Branch Dashboard" },
   description: "Member financial health for cooperative branches.",
 };
 
@@ -33,11 +33,22 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       className={`${lexend.variable} ${inter.variable} ${spaceMono.variable} h-full antialiased`}
     >
       <body className="min-h-full">
+        {/* First stop for keyboard users: jumps past the nine menu links. Shows only when focused. */}
+        <a
+          href="#main"
+          className="sr-only z-[1000] rounded-control bg-card px-4 py-3 text-violet-ink focus:not-sr-only focus:fixed focus:top-3 focus:left-3"
+        >
+          Skip to main content
+        </a>
         <div className="grid min-h-screen grid-cols-[250px_minmax(0,1fr)] max-[900px]:grid-cols-1 max-[900px]:grid-rows-[auto_1fr]">
           <Sidebar />
           <div className="min-w-0">
             <Header />
-            <main className="max-w-[1400px] pt-[26px] pr-12 pb-[60px] pl-[60px] max-[900px]:px-5">
+            <main
+              id="main"
+              tabIndex={-1}
+              className="max-w-[1400px] pt-[26px] pr-12 pb-[60px] pl-[60px] focus:outline-none max-[900px]:px-5"
+            >
               {children}
               <SampleDataNote />
             </main>

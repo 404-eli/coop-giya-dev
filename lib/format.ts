@@ -29,6 +29,23 @@ export function formatNumber(n: number): string {
   return n.toLocaleString("en-PH");
 }
 
+/** A score gap in points to one decimal, with a real minus sign: "+6.8", "−4.6", or "0.0". */
+export function formatPoints(n: number): string {
+  const text = Math.abs(n).toFixed(1);
+  if (n > 0) return `+${text}`;
+  if (n < 0) return `−${text}`;
+  return text;
+}
+
+/** A peso amount in short form: 2400000 becomes "₱2.4M", 18500 becomes "₱18.5K". */
+export function formatPesoShort(n: number): string {
+  const short = (value: number, unit: string) =>
+    `₱${value.toLocaleString("en-PH", { maximumFractionDigits: 1 })}${unit}`;
+  if (Math.abs(n) >= 1_000_000) return short(n / 1_000_000, "M");
+  if (Math.abs(n) >= 1_000) return short(n / 1_000, "K");
+  return `₱${formatNumber(n)}`;
+}
+
 /** A score change as shown in the list: "-11", "+3", or "0". */
 export function formatChange(change: number): string {
   return change > 0 ? `+${change}` : String(change);
