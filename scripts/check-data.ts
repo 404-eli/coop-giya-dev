@@ -412,6 +412,13 @@ async function main() {
   check("engine help: late payment and low savings requests match the member's figures",
     asked.filter((h) => h.topic === "Late payment").every((h) => reasonOf(h.memberId).includes("overdue.")) &&
     asked.filter((h) => h.topic === "Low savings").every((h) => reasonOf(h.memberId).includes("Savings cover under 1 month")));
+  const moved = engineBoard.filter((r) => r.scoreChange !== null);
+  check("engine survey change: whole numbers, only for surveyed members, at most 62",
+    moved.length <= 62 && moved.every((r) => Number.isInteger(r.scoreChange) && r.basis !== "credit only"));
+  const dropped = applyView(engineBoard.slice(), { ...DEFAULT_VIEW, survey: "all", sort: "drop" });
+  check("board sort by drop: smallest change first, members without one last",
+    dropped.every((r, i) => i === 0 || (r.scoreChange === null) || (dropped[i - 1].scoreChange !== null && dropped[i - 1].scoreChange! <= r.scoreChange)));
+  console.log(`  note  ${moved.length} members have a survey change (0 until the export is run again)`);
   const open = asked.find((h) => h.status === "unanswered")!;
   const after = applyChanges(asked, { answered: [open.id], added: [{ ...open, id: "local-1" }] });
   check("help changes: a logged request is listed first and a marked one reads answered",

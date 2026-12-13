@@ -67,19 +67,39 @@ def payments(record, figures):
             f"Deposits in {int(figures['quarters_with_deposit'])} of the last 4 quarters.")
 
 
-def survey_note(record):
+def day_month_year(iso):
+    d = date.fromisoformat(iso)
+    return f"{d.day} {d:%b %Y}"
+
+
+def change_note(changes, member):
+    """What changed between the last two answers. Blank for members with one answer."""
+    if member not in changes:
+        return ""
+    c = changes[member]
+    if c is None:
+        return "The last two answers share fewer than two topics, so no change is shown."
+    topics = listed([PART_NAMES[p].lower() for p in c["parts"]])
+    then, now = day_month_year(c["earlierDate"]), day_month_year(c["laterDate"])
+    if c["change"] == 0:
+        moved = f"stayed at {c['later']} from {then} to {now}"
+    else:
+        moved = f"went from {c['earlier']} on {then} to {c['later']} on {now}"
+    return f"On the topics both answers mention ({topics}), the survey score {moved}. It rests on a few sentences, so read it as a rough signal."
+
+
+def survey_note(record, changes):
     """Blank when there is no survey. The dashboard says so itself."""
     if record["surveyScore"] is None:
         return ""
-    answered = date.fromisoformat(record["lastSurveyDate"])
     text = (f"Survey score is {record['surveyScore']} out of 100. "
-            f"Latest answer: {answered.day} {answered:%b %Y}.")
+            f"Latest answer: {day_month_year(record['lastSurveyDate'])}.")
     if record["basis"] == "credit + old survey":
         text += " This answer is more than 90 days old."
-    return text
+    return " ".join(filter(None, [text, change_note(changes, record["id"])]))
 
 
-def notes(record, figures):
+def notes(record, figures, changes):
     return {"reasonShort": reason(record, figures),
             "transactionSummary": payments(record, figures),
-            "surveyNote": survey_note(record)}
+            "surveyNote": survey_note(record, changes)}

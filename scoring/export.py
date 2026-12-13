@@ -16,7 +16,7 @@ from pathlib import Path
 
 import pandas as pd
 
-from scoring import combine, credit, notes, survey
+from scoring import change, combine, credit, notes, survey
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data" / "synthetic" / "data"
@@ -82,6 +82,7 @@ def build(members, sentences, people, credit_scores):
     dates = {(t.member_id, t.part): day(t.date) for t in survey.part_scores(sentences).itertuples()}
     rows = members.merge(people, on="member_id", how="left", validate="one_to_one").sort_values("member_id")
     figures = credit_scores.set_index("member_id").to_dict("index")
+    changes = change.survey_changes(sentences, survey.PARTS, credit.ASOF)
     records = [
         {
             "id": r.member_id,
@@ -97,10 +98,11 @@ def build(members, sentences, people, credit_scores):
             "scoreParts": {p: whole(getattr(r, p)) for p in combine.PARTS},
             "partDates": {p: dates.get((r.member_id, p)) for p in combine.PARTS},
             "lastSurveyDate": day(r.newest_answer),
+            "scoreChange": (changes.get(r.member_id) or {}).get("change"),
         }
         for r in rows.itertuples()
     ]
-    return [{**record, **notes.notes(record, figures[record["id"]])} for record in records]
+    return [{**record, **notes.notes(record, figures[record["id"]], changes)} for record in records]
 
 
 def percent(part, total):
@@ -206,6 +208,9 @@ def main():
     write_json(SUMMARY, {"synthetic": True, "note": NOTE, "asOf": credit.ASOF, **summary(records, requests),
                          **areas(records, barangays.to_dict("records"), branches)})
     write_json(HELP, {"synthetic": True, "note": NOTE, "asOf": credit.ASOF, "data": requests})
+    moved = [r["scoreChange"] for r in records if r["scoreChange"] is not None]
+    print(f"Survey change for {len(moved)} members: {sum(c < 0 for c in moved)} down, "
+          f"{sum(c > 0 for c in moved)} up, {sum(c == 0 for c in moved)} unchanged.")
     print(f"Scores match {CSV.name}. Wrote {len(records)} members to {OUT.relative_to(ROOT)}.")
 
 

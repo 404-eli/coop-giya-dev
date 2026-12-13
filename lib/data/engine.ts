@@ -1,8 +1,8 @@
 // Scoring engine data source. Reads the files in data/engine/, written by
 // `python -m scoring.export`. All of it is synthetic. Only lib/data may import it.
 // Reasons and notes are fixed sentences filled in by scoring/notes.py. Help requests
-// are made up by scoring/help_requests.py. The engine has no score history or staff
-// records yet, so those stay empty.
+// are made up by scoring/help_requests.py. scoreChange is how the survey score moved
+// between two answers. There are no staff records yet, so those stay empty.
 // Nothing here is taken from the sample files.
 
 import type {
@@ -25,7 +25,7 @@ import summaryFile from "@/data/engine/summary.json";
 /** The date the scores were worked out for. */
 export const asOf: string = membersFile.asOf;
 
-type EngineRecord = Omit<MemberDetail, "scoreChange" | "recommendations">;
+type EngineRecord = Omit<MemberDetail, "recommendations">;
 
 const records = membersFile.data as EngineRecord[];
 
@@ -34,7 +34,7 @@ function toRow(record: EngineRecord): MemberRow {
   const row = structuredClone(record) as Partial<EngineRecord>;
   delete row.transactionSummary;
   delete row.surveyNote;
-  return { ...(row as Omit<EngineRecord, "transactionSummary" | "surveyNote">), scoreChange: null };
+  return { ...(row as Omit<EngineRecord, "transactionSummary" | "surveyNote">), scoreChange: record.scoreChange ?? null };
 }
 
 export async function getStats(): Promise<Stats | null> {

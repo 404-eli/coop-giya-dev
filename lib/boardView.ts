@@ -22,7 +22,7 @@ export type BoardView = {
   barangay: string; // "" means all
   occupation: string; // "" means all
   shortHistory: boolean;
-  sort: "low" | "high" | Part | "oldest" | "newest" | "name";
+  sort: "low" | "high" | "drop" | Part | "oldest" | "newest" | "name";
 };
 
 export const DEFAULT_VIEW: BoardView = {
@@ -74,6 +74,7 @@ function blanksLast<T>(a: T | null | undefined, b: T | null | undefined, compare
 function order(sort: BoardView["sort"]): ((a: MemberRow, b: MemberRow) => number) | null {
   if (sort === "low") return (a, b) => blanksLast(a.overallScore, b.overallScore, (x, y) => x - y);
   if (sort === "high") return (a, b) => blanksLast(a.overallScore, b.overallScore, (x, y) => y - x);
+  if (sort === "drop") return (a, b) => blanksLast(a.scoreChange, b.scoreChange, (x, y) => x - y);
   if (sort === "oldest") return (a, b) => blanksLast(a.lastSurveyDate, b.lastSurveyDate, (x, y) => x.localeCompare(y));
   if (sort === "newest") return (a, b) => blanksLast(a.lastSurveyDate, b.lastSurveyDate, (x, y) => y.localeCompare(x));
   if (sort === "name") return (a, b) => a.name.localeCompare(b.name);

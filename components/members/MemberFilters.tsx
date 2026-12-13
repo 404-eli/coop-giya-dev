@@ -104,6 +104,7 @@ export default function MemberFilters({ rows, view, onChange, onClear }: MemberF
         <select className={select} value={view.sort} onChange={(e) => set("sort", e.target.value as BoardView["sort"])}>
           <option value="low">Score, lowest first</option>
           <option value="high">Score, highest first</option>
+          {rows.some((row) => row.scoreChange !== null) && <option value="drop">Survey score, biggest drop</option>}
           {PARTS.map((part) => (
             <option key={part.key} value={part.key}>
               {part.label}, lowest first

@@ -30,6 +30,8 @@ const TH =
 // No font size here. Each cell sets its own, so two sizes never compete on one cell.
 const TD = "border-b border-rule px-[10px] py-4 align-top group-last/row:border-b-0";
 const HIDE_NARROW = "max-[900px]:hidden";
+// The survey change column needs more room than the others.
+const HIDE_MEDIUM = "max-[1100px]:hidden";
 // With the score column, the rank number also goes on a phone, so the row fits.
 const HIDE_PHONE = "max-[480px]:hidden";
 
@@ -117,7 +119,9 @@ export default function MemberTable({ rows, subtitle, title = "Ranked by need" }
                 {hasScores && <th scope="col" className={TH}>Score</th>}
                 <th scope="col" className={TH}>Shape</th>
                 <th scope="col" className={`${TH} ${HIDE_NARROW}`}>Why they&apos;re here</th>
-                {!hasScores && <th scope="col" className={TH}>Change</th>}
+                <th scope="col" className={`${TH} ${hasScores ? HIDE_MEDIUM : ""}`}>
+                  {hasScores ? "Survey change" : "Change"}
+                </th>
                 <th scope="col" className={`${TH} ${HIDE_NARROW}`}>Last survey</th>
               </tr>
             </thead>
@@ -175,19 +179,17 @@ export default function MemberTable({ rows, subtitle, title = "Ranked by need" }
                       row.reasonShort
                     )}
                   </td>
-                  {!hasScores && (
-                    <td
-                      className={`${TD} pt-[18px] font-mono text-[15px] ${
-                        (row.scoreChange ?? 0) < 0
-                          ? "text-bad"
-                          : (row.scoreChange ?? 0) > 0
-                            ? "text-good"
-                            : "text-muted"
-                      }`}
-                    >
-                      {row.scoreChange === null ? "n/a" : formatChange(row.scoreChange)}
-                    </td>
-                  )}
+                  <td
+                    className={`${TD} ${hasScores ? HIDE_MEDIUM : ""} pt-[18px] font-mono text-[15px] ${
+                      (row.scoreChange ?? 0) < 0
+                        ? "text-bad"
+                        : (row.scoreChange ?? 0) > 0
+                          ? "text-good"
+                          : "text-muted"
+                    }`}
+                  >
+                    {row.scoreChange === null ? "n/a" : formatChange(row.scoreChange)}
+                  </td>
                   <td
                     className={`${TD} ${HIDE_NARROW} pt-[18px] font-mono text-[12.5px] whitespace-nowrap text-muted`}
                   >
