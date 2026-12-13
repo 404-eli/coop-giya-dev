@@ -430,6 +430,14 @@ async function main() {
     asked.every((h, i) => i === 0 || Date.parse(asked[i - 1].createdAt) >= Date.parse(h.createdAt)) &&
     new Set(asked.map((h) => h.memberId)).size === asked.length);
   const saysOverdue = (text: string) => /overdue/i.test(text) && !/no overdue/i.test(text);
+  const uses = await engine.getServiceUse();
+  const taken = readFileSync(join(process.cwd(), "data", "synthetic", "data", "services_availed.csv"), "utf-8").trim().split(/\r?\n/).length - 1;
+  check("engine services: every availed record is counted once",
+    uses.reduce((n, s) => n + s.active + s.completed + s.stopped, 0) === taken);
+  check("engine services: a change is shown exactly when there is a record to compare",
+    uses.every((s) => (s.savingsChange === null) === (s.comparedSavings === 0) && (s.onTimeChange === null) === (s.comparedPayments === 0)));
+  check("engine services: nothing is compared that was not taken",
+    uses.every((s) => s.comparedSavings <= s.active + s.completed + s.stopped && s.comparedPayments <= s.comparedSavings));
   const reasonOf = (id: string) => engineBoard.find((r) => r.id === id)!.reasonShort;
   check("engine help: late payment and low savings requests match the member's figures",
     asked.filter((h) => h.topic === "Late payment").every((h) => saysOverdue(reasonOf(h.memberId))) &&

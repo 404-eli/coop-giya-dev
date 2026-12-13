@@ -1,0 +1,96 @@
+{
+  "synthetic": true,
+  "asOf": "2026-11-30",
+  "data": [
+    {
+      "serviceName": "Debt Counselling",
+      "active": 4,
+      "completed": 10,
+      "stopped": 4,
+      "comparedSavings": 6,
+      "savingsChange": 2008,
+      "comparedPayments": 4,
+      "onTimeChange": 0
+    },
+    {
+      "serviceName": "Financial Literacy Seminar",
+      "active": 0,
+      "completed": 13,
+      "stopped": 0,
+      "comparedSavings": 3,
+      "savingsChange": 2667,
+      "comparedPayments": 1,
+      "onTimeChange": 0
+    },
+    {
+      "serviceName": "Ancillary Rental",
+      "active": 7,
+      "completed": 0,
+      "stopped": 1,
+      "comparedSavings": 1,
+      "savingsChange": 2933,
+      "comparedPayments": 1,
+      "onTimeChange": 33
+    },
+    {
+      "serviceName": "Emergency Share Savings",
+      "active": 5,
+      "completed": 0,
+      "stopped": 2,
+      "comparedSavings": 0,
+      "savingsChange": null,
+      "comparedPayments": 0,
+      "onTimeChange": null
+    },
+    {
+      "serviceName": "Livelihood Loan Referral",
+      "active": 1,
+      "completed": 5,
+      "stopped": 1,
+      "comparedSavings": 3,
+      "savingsChange": 2900,
+      "comparedPayments": 2,
+      "onTimeChange": 0
+    },
+    {
+      "serviceName": "FuneCare",
+      "active": 4,
+      "completed": 1,
+      "stopped": 1,
+      "comparedSavings": 2,
+      "savingsChange": 1167,
+      "comparedPayments": 1,
+      "onTimeChange": 0
+    },
+    {
+      "serviceName": "GAD Livelihood Training",
+      "active": 1,
+      "completed": 2,
+      "stopped": 1,
+      "comparedSavings": 1,
+      "savingsChange": 100,
+      "comparedPayments": 0,
+      "onTimeChange": null
+    },
+    {
+      "serviceName": "MBA Insurance",
+      "active": 0,
+      "completed": 1,
+      "stopped": 3,
+      "comparedSavings": 1,
+      "savingsChange": 2133,
+      "comparedPayments": 0,
+      "onTimeChange": null
+    },
+    {
+      "serviceName": "Daily Savings",
+      "active": 2,
+      "completed": 0,
+      "stopped": 0,
+      "comparedSavings": 1,
+      "savingsChange": 1733,
+      "comparedPayments": 1,
+      "onTimeChange": -50
+    }
+  ]
+}

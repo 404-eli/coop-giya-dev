@@ -24,6 +24,8 @@ export const getBoard = source.getBoard;
 export const getMember = source.getMember;
 export const getHelpRequests = source.getHelpRequests;
 export const getDidItWork = source.getDidItWork;
+/** Only the engine has this. Pages ask for it when usingEngineData is true. */
+export const getServiceUse = engine.getServiceUse;
 export const getCoverage = source.getCoverage;
 export const getAreaStats = source.getAreaStats;
 export const getBranches = source.getBranches;

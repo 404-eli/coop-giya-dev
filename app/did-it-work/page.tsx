@@ -2,20 +2,23 @@ import type { Metadata } from "next";
 import { connection } from "next/server";
 
 import PageTitle from "@/components/layout/PageTitle";
-import PlaceholderCard from "@/components/layout/PlaceholderCard";
 import ProductTable from "@/components/results/ProductTable";
 import ResultsStats from "@/components/results/ResultsStats";
-import { getDidItWork, usingEngineData } from "@/lib/data";
+import ServiceUseTable from "@/components/results/ServiceUseTable";
+import { getDidItWork, getServiceUse, usingEngineData } from "@/lib/data";
 
 export const metadata: Metadata = { title: "Did it Work" };
 
 export default async function DidItWorkPage() {
-  // The scoring engine has no results for this page yet, so it does not ask for them.
+  // The scoring engine has no matched effects, so it shows service use instead.
   if (usingEngineData) {
     return (
       <>
-        <PageTitle title="Did it work?" />
-        <PlaceholderCard message="Not in this demo yet" />
+        <PageTitle
+          title="Did it work?"
+          subtitle="Too few records to judge. This shows what changed, not what the service caused. All data is synthetic."
+        />
+        <ServiceUseTable services={await getServiceUse()} />
       </>
     );
   }

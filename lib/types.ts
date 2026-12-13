@@ -68,6 +68,13 @@ export type DidItWorkSummary = {
   lossesAvoided: number; productsDragging: number;               // all Derived
 };
 
+// Scoring engine only, written by scoring/services.py. Counts are records.
+export type ServiceUse = {
+  serviceName: string; active: number; completed: number; stopped: number;  // Raw
+  comparedSavings: number; savingsChange: number | null;            // Derived, PHP. null: none to compare
+  comparedPayments: number; onTimeChange: number | null;            // Derived, percentage points
+};
+
 export type CoverageRow = {
   barangay: string; members: number;                              // Raw
   surveyedPct: number;                                            // Derived

@@ -17,12 +17,14 @@ import type {
   MemberDetail,
   MemberRow,
   ProductResult,
+  ServiceUse,
   Stats,
 } from "@/lib/types";
 
 import aiTextFile from "@/data/engine/ai_text.json";
 import helpFile from "@/data/engine/help.json";
 import membersFile from "@/data/engine/members.json";
+import servicesFile from "@/data/engine/services.json";
 import summaryFile from "@/data/engine/summary.json";
 
 /** The date the scores were worked out for. */
@@ -87,6 +89,11 @@ export async function getDidItWork(): Promise<{
   products: ProductResult[];
 }> {
   throw new Error("The scoring engine has no results for this yet.");
+}
+
+/** Service use, most records first. The sample shape (getDidItWork) needs a matched effect. */
+export async function getServiceUse(): Promise<ServiceUse[]> {
+  return structuredClone(servicesFile.data);
 }
 
 /** Lowest share surveyed first. */
