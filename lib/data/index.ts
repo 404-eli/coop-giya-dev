@@ -26,6 +26,9 @@ export const getHelpRequests = source.getHelpRequests;
 export const getDidItWork = source.getDidItWork;
 /** Only the engine has this. Pages ask for it when usingEngineData is true. */
 export const getServiceUse = engine.getServiceUse;
+export const getScoreHistory = engine.getScoreHistory;
+/** Made up product results, shown beside engine data only under an "Example" label. */
+export const getExampleProducts = async () => (await sample.getDidItWork()).products;
 export const getBandCounts = engine.getBandCounts;
 export const getStatDetails = engine.getStatDetails;
 export const getCoverage = source.getCoverage;

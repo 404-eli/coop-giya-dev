@@ -16,6 +16,9 @@ import Sparkline from "./Sparkline";
 
 type ProductTableProps = {
   products: ProductResult[];
+  /** Made up figures shown to explain the report. Labels them, and leaves out
+   *  the search box, holder counts, and alerts, which would read as real. */
+  example?: boolean;
 };
 
 const TH =
@@ -30,7 +33,7 @@ const CONFIDENCE_KIND: Record<ProductResult["confidence"], TagKind> = {
   Low: "low",
 };
 
-export default function ProductTable({ products }: ProductTableProps) {
+export default function ProductTable({ products, example = false }: ProductTableProps) {
   const [query, setQuery] = useState("");
 
   // Keep each product's place in the list, even when the search hides others.
@@ -40,19 +43,26 @@ export default function ProductTable({ products }: ProductTableProps) {
     .filter(({ product }) =>
       needle === "" ? true : `${product.name} ${product.type}`.toLowerCase().includes(needle),
     );
-  const flagged = visible.filter(({ product }) => product.flagged);
+  const flagged = example ? [] : visible.filter(({ product }) => product.flagged);
 
   return (
     <>
-      <SearchBar
-        aria-label="Search products"
-        value={query}
-        onChange={(event) => setQuery(event.target.value)}
-      />
+      {example ? null : (
+        <SearchBar
+          aria-label="Search products"
+          value={query}
+          onChange={(event) => setQuery(event.target.value)}
+        />
+      )}
 
       <ListCard
         title="What each product does to health, month by month"
-        subtitle="Each product's takers, against similar members who didn't take it"
+        subtitle={
+          example
+            ? "Example only. These numbers are made up to show the report a cooperative could get once it has enough real records."
+            : "Each product's takers, against similar members who didn't take it"
+        }
+        action={example ? <Tag label="Example numbers" kind="estimated" /> : undefined}
       >
         {products.length === 0 ? (
           <EmptyState message="No product results yet" />
@@ -79,8 +89,12 @@ export default function ProductTable({ products }: ProductTableProps) {
                     <div className="text-[16px] font-semibold text-ink">{product.name}</div>
                     <div className="mt-0.5 mb-1.5 text-[13.5px] leading-[1.7] text-muted">
                       {product.type}
-                      <br />
-                      {formatNumber(product.holders)} holders
+                      {example ? null : (
+                        <>
+                          <br />
+                          {formatNumber(product.holders)} holders
+                        </>
+                      )}
                     </div>
                   </td>
                   <td className={`${TD} text-[14px]`}>

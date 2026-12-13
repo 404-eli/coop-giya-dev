@@ -82,6 +82,23 @@ export type SurveyExcerpt = {
   rating: number;                                                   // Derived, 0 to 100
 };
 
+// Scoring engine only. Month-end history behind the Did it Work charts.
+export type MemberHistory = {
+  memberId: string; name: string;                                  // Raw
+  scores: (number | null)[];          // Derived, credit score per month. null: too little history
+  surveys: { date: string; score: number | null }[];    // date Raw. score Derived, null: not available
+  services: { name: string; date: string }[];                      // Raw
+};
+
+export type ScoreHistory = {
+  months: string[];                                      // "2026-06"
+  branch: {                                              // one fixed group of members
+    members: number; average: number[];                  // Derived
+    servicesStarted: number[];                           // Derived
+  };
+  members: MemberHistory[];
+};
+
 export type CoverageRow = {
   barangay: string; members: number;                              // Raw
   surveyedPct: number;                                            // Derived

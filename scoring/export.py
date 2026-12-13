@@ -1,5 +1,6 @@
 """Write the engine results as JSON for the dashboard, in data/engine/:
-members.json (one record per member), summary.json (branch and map counts), and
+members.json (one record per member), summary.json (branch and map counts),
+answers.json (a score for each survey answer, for the Did it Work charts), and
 help.json (the made up help requests from data/synthetic/data/help_requests.csv).
 
 Run from the repo folder:  python -m scoring.export
@@ -26,6 +27,8 @@ OUT = ROOT / "data" / "engine" / "members.json"
 SUMMARY = ROOT / "data" / "engine" / "summary.json"
 HELP = ROOT / "data" / "engine" / "help.json"
 HELP_CSV = DATA / "help_requests.csv"
+ANSWERS = ROOT / "data" / "engine" / "answers.json"
+MIN_ANSWER_PARTS = 2           # one part often rests on one sentence, so no score for it
 
 # PSGC codes (region, province, city) as used by the map files in public/geo/.
 CITY_CODES = {"Davao City": (1100000000, 1102400000, 1130700000)}
@@ -196,6 +199,15 @@ def areas(records, barangays, branches):
     }
 
 
+def answer_scores(sentences):
+    """Survey score of each single answer, scored like the survey score: sentence
+    sentiment averaged per part, then the parts averaged. For the charts only."""
+    seen = sentences[(sentences.predicted != "OTHER") & (sentences.date <= pd.Timestamp(credit.ASOF))]
+    parts = (50 + 50 * seen.groupby(["response_id", "predicted"]).sentiment.mean()).round()
+    by_answer = parts.groupby("response_id").agg(["mean", "size"])
+    return {i: whole(r["mean"]) for i, r in by_answer.iterrows() if r["size"] >= MIN_ANSWER_PARTS}
+
+
 def write_json(path, content):
     path.write_text(json.dumps(content, indent=2, ensure_ascii=False, allow_nan=False) + "\n", encoding="utf-8")
 
@@ -220,6 +232,7 @@ def main():
     write_json(OUT, content)
     write_json(SUMMARY, {"synthetic": True, "note": NOTE, "asOf": credit.ASOF, **summary(records, requests),
                          **areas(records, barangays.to_dict("records"), branches)})
+    write_json(ANSWERS, {"synthetic": True, "note": NOTE, "asOf": credit.ASOF, "data": answer_scores(sentences)})
     write_json(HELP, {"synthetic": True, "note": NOTE, "asOf": credit.ASOF, "data": requests})
     moved = [r["scoreChange"] for r in records if r["scoreChange"] is not None]
     print(f"Survey change for {len(moved)} members: {sum(c < 0 for c in moved)} down, "

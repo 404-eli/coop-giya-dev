@@ -16,6 +16,7 @@ import type {
   HelpRequest,
   MemberDetail,
   MemberRow,
+  ScoreHistory,
   ProductResult,
   ServiceUse,
   Stats,
@@ -23,7 +24,9 @@ import type {
 } from "@/lib/types";
 
 import aiTextFile from "@/data/engine/ai_text.json";
+import answersFile from "@/data/engine/answers.json";
 import helpFile from "@/data/engine/help.json";
+import historyFile from "@/data/engine/history.json";
 import membersFile from "@/data/engine/members.json";
 import servicesFile from "@/data/engine/services.json";
 import summaryFile from "@/data/engine/summary.json";
@@ -121,6 +124,25 @@ export async function getDidItWork(): Promise<{
 /** Service use, most records first. The sample shape (getDidItWork) needs a matched effect. */
 export async function getServiceUse(): Promise<ServiceUse[]> {
   return structuredClone(servicesFile.data);
+}
+
+/**
+ * Monthly credit scores, from scoring/history.py. The survey score on each answer
+ * comes from the export, and stays empty until an export has written it.
+ */
+export async function getScoreHistory(): Promise<ScoreHistory> {
+  const answers = answersFile.data as Record<string, number | undefined>;
+  return {
+    months: [...historyFile.months],
+    branch: structuredClone(historyFile.branch),
+    members: historyFile.members.map((m) => ({
+      memberId: m.memberId,
+      name: m.name,
+      scores: [...m.scores],
+      surveys: m.surveys.map((s) => ({ date: s.date, score: answers[s.id] ?? null })),
+      services: structuredClone(m.services),
+    })),
+  };
 }
 
 /** Lowest share surveyed first. */

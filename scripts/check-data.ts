@@ -477,6 +477,23 @@ async function main() {
     after.length === asked.length + 1 && after[0].id === "local-1" &&
     after.find((h) => h.id === open.id)!.status === "answered" && applyChanges(asked, NO_CHANGES).length === asked.length);
 
+  console.log("\nScore history (Did it Work charts)");
+  {
+    const engine = await import("../lib/data/engine");
+    const history = await engine.getScoreHistory();
+    const last = history.months.length - 1;
+    const board = new Map((await engine.getBoard()).map((m) => [m.id, m]));
+    check("six months, ending at the as of month", history.months.length === 6 && engine.asOf.startsWith(history.months[last]));
+    check("every member has one value per month", history.members.every((m) => m.scores.length === history.months.length));
+    check("latest point equals the member's credit score", history.members.every((m) => m.scores[last] === board.get(m.memberId)!.creditScore));
+    check("scores are empty or 0 to 100", history.members.every((m) => m.scores.every((v) => v === null || (v >= 0 && v <= 100))));
+    const full = history.members.filter((m) => m.scores.every((v) => v !== null));
+    check("branch line is the members with every month", history.branch.members === full.length);
+    check("branch average matches the members", history.branch.average.every((v, i) =>
+      Math.abs(v - full.reduce((sum, m) => sum + m.scores[i]!, 0) / full.length) < 0.051));
+    check("survey scores are empty or 0 to 100", history.members.every((m) => m.surveys.every((s) => s.score === null || (s.score >= 0 && s.score <= 100))));
+  }
+
   console.log("\nlib/data/index.ts follows the switch");
   const asLive = process.argv.includes("--live-index");
   const index = await import("../lib/data/index");
