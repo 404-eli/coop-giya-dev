@@ -187,5 +187,5 @@ export function getBranches(): Promise<Branch[]> {
 
 /** The sample data has no barangay points. */
 export function getBarangayStats(): Promise<BarangayStat[]> {
-  return respond<BarangayStat[]>([]);
+  return respond<BarangayStat[]>([], { empty: [] });
 }
