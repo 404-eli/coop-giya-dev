@@ -44,7 +44,7 @@ export default async function HomePage() {
       {bands && <HealthBar counts={bands} />}
       <HomeMap stats={areas} branches={branches} barangays={barangays} />
       <p className="mt-4 mb-0 text-[13px] text-muted">
-        Boundaries: NAMRIA and PSA, through OCHA COD-AB (CC BY-IGO), PSGC 3Q 2026.
+        Boundaries: NAMRIA and PSA, through OCHA COD-AB (CC BY-IGO), PSGC 3Q 2026. Roads and landmarks: © OpenStreetMap contributors.
       </p>
       {first.length > 0 && <PriorityList rows={first} />}
     </>

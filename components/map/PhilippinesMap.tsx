@@ -1,9 +1,10 @@
 "use client";
 
 // The Leaflet map. Load it with dynamic(..., { ssr: false }): Leaflet needs the
-// browser. No map tiles are fetched, so it works without a connection.
+// browser. No map tiles are fetched, so it works without a connection. At
+// barangay level it draws saved roads, when public/geo/roads.json is there.
 
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
 import L from "leaflet";
 import { CircleMarker, GeoJSON, MapContainer, Tooltip, useMap } from "react-leaflet";
 
@@ -11,6 +12,8 @@ import "leaflet/dist/leaflet.css";
 
 import { countFor, share, type Count, type GeoArea, type Scale, type Selection } from "@/lib/mapView";
 import type { AreaStat, BarangayStat, Branch } from "@/lib/types";
+
+import RoadLayer, { type Roads } from "./RoadLayer";
 
 type PhilippinesMapProps = {
   areas: GeoArea[]; // the areas to draw
@@ -78,6 +81,16 @@ export default function PhilippinesMap(props: PhilippinesMapProps) {
   // Layers do not restyle themselves, so a new key redraws them.
   const key = `${level}-${scale.steps.map((s) => s.color + s.label).join()}`;
 
+  const [roads, setRoads] = useState<Roads | null>(null);
+  useEffect(() => {
+    // Without the file, the map keeps its area shapes.
+    fetch("/geo/roads.json")
+      .then((response) => (response.ok ? response.json() : null))
+      .then(setRoads, () => setRoads(null));
+  }, []);
+  // The rough area shapes do not line up with real roads and coast, so they give way.
+  const streets = barangays.length > 0 ? roads : null;
+
   return (
     <MapContainer
       center={[12.3, 122.6]}
@@ -89,7 +102,9 @@ export default function PhilippinesMap(props: PhilippinesMapProps) {
     >
       <Fit areas={areas} at={at} barangays={barangays} />
 
-      {context.length > 0 && (
+      {streets && <RoadLayer roads={streets} token={token} />}
+
+      {!streets && context.length > 0 && (
         <GeoJSON
           key={`context-${level}`}
           data={collection(context)}
@@ -98,30 +113,32 @@ export default function PhilippinesMap(props: PhilippinesMapProps) {
         />
       )}
 
-      <GeoJSON
-        key={key}
-        data={collection(areas)}
-        style={(feature) => {
-          const code = feature?.properties.c as number;
-          const count = countFor(stats, code);
-          const picked = code === at.c;
-          return {
-            fillColor: token(count.members ? scale.color(count) : "--color-map-empty"),
-            color: token(picked ? "--color-ink" : "--color-card"),
-            weight: picked ? 2.5 : 1,
-            // Let the barangay points stand out on top of their city.
-            fillOpacity: picked && barangays.length ? 0.45 : 1,
-          };
-        }}
-        onEachFeature={(feature, layer) => {
-          const { c, n } = feature.properties as { c: number; n: string };
-          const count = countFor(stats, c);
-          const text = count.members ? `<b>${n}</b><br>${summary(count)}` : `<b>${n}</b><br>No Tagum Coop members`;
-          // The city under the barangay points has no tooltip of its own.
-          if (!(c === at.c && barangays.length)) layer.bindTooltip(text, { className: "map-tip", sticky: true });
-          layer.on("click", () => onPick(c));
-        }}
-      />
+      {!streets && (
+        <GeoJSON
+          key={key}
+          data={collection(areas)}
+          style={(feature) => {
+            const code = feature?.properties.c as number;
+            const count = countFor(stats, code);
+            const picked = code === at.c;
+            return {
+              fillColor: token(count.members ? scale.color(count) : "--color-map-empty"),
+              color: token(picked ? "--color-ink" : "--color-card"),
+              weight: picked ? 2.5 : 1,
+              // Let the barangay points stand out on top of their city.
+              fillOpacity: picked && barangays.length ? 0.45 : 1,
+            };
+          }}
+          onEachFeature={(feature, layer) => {
+            const { c, n } = feature.properties as { c: number; n: string };
+            const count = countFor(stats, c);
+            const text = count.members ? `<b>${n}</b><br>${summary(count)}` : `<b>${n}</b><br>No Tagum Coop members`;
+            // The city under the barangay points has no tooltip of its own.
+            if (!(c === at.c && barangays.length)) layer.bindTooltip(text, { className: "map-tip", sticky: true });
+            layer.on("click", () => onPick(c));
+          }}
+        />
+      )}
 
       {barangays.map((b) => (
         <CircleMarker
