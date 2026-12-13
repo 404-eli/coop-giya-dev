@@ -2,24 +2,28 @@
 
 // Client component: it needs the current route to pick the active tab.
 
+import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 
-type NavItem = { href: string; label: string };
+import logo from "@/assets/logo.png";
+import NavIcon, { type NavIconName } from "@/components/layout/NavIcon";
+
+type NavItem = { href: string; label: string; icon: NavIconName };
 
 const MAIN_ITEMS: NavItem[] = [
-  { href: "/home", label: "Home" },
-  { href: "/board", label: "FinHealth Board" },
-  { href: "/help", label: "Asked for Help" },
-  { href: "/did-it-work", label: "Did it Work" },
-  { href: "/coverage", label: "Coverage" },
+  { href: "/home", label: "Home", icon: "home" },
+  { href: "/board", label: "FinHealth Board", icon: "board" },
+  { href: "/help", label: "Asked for Help", icon: "help" },
+  { href: "/did-it-work", label: "Did it Work", icon: "results" },
+  { href: "/coverage", label: "Coverage", icon: "coverage" },
 ];
 
 const FOOTER_ITEMS: NavItem[] = [
-  { href: "/settings", label: "Settings" },
-  { href: "/payment", label: "Payment" },
-  { href: "/accounts", label: "Accounts" },
-  { href: "/help-center", label: "Help" },
+  { href: "/settings", label: "Settings", icon: "settings" },
+  { href: "/payment", label: "Payment", icon: "payment" },
+  { href: "/accounts", label: "Accounts", icon: "accounts" },
+  { href: "/help-center", label: "Help", icon: "helpCenter" },
 ];
 
 // Curved corners above and below the active tab (hidden on narrow screens).
@@ -35,7 +39,7 @@ function isActive(pathname: string, href: string) {
 export default function Sidebar() {
   const pathname = usePathname();
 
-  const renderItem = ({ href, label }: NavItem) => {
+  const renderItem = ({ href, label, icon }: NavItem) => {
     const active = isActive(pathname, href);
     return (
       <Link
@@ -43,7 +47,7 @@ export default function Sidebar() {
         href={href}
         aria-current={active ? "page" : undefined}
         className={[
-          "relative flex h-[46px] items-center gap-3.5 rounded-l-tab px-5 transition-[background-color,color,padding] duration-200",
+          "group relative flex h-[46px] items-center gap-3.5 rounded-l-tab px-5 transition-[background-color,color,padding] duration-200",
           "font-head text-[14px] leading-none font-medium tracking-[0.02em] no-underline",
           "max-[900px]:h-11 max-[900px]:rounded-[24px]",
           // Inset ring: the default outside ring would blend into the violet menu.
@@ -54,19 +58,11 @@ export default function Sidebar() {
         ].join(" ")}
       >
         <span
-          className={`grid size-5 flex-none place-items-center rounded-[5px] ${
-            active ? "bg-violet-ink" : "bg-card"
+          className={`grid size-7 flex-none place-items-center rounded-[8px] transition-transform duration-200 motion-safe:group-hover:scale-110 ${
+            active ? "bg-violet-ink text-card" : "bg-card text-violet"
           }`}
         >
-          <svg
-            viewBox="0 0 14 14"
-            aria-hidden="true"
-            className={`size-3.5 ${active ? "fill-card" : "fill-violet"}`}
-          >
-            <rect x="2" y="5" width="2" height="7" />
-            <rect x="6" y="2" width="2" height="10" />
-            <rect x="10" y="7" width="2" height="5" />
-          </svg>
+          <NavIcon name={icon} className="size-[18px]" />
         </span>
         {label}
       </Link>
@@ -75,9 +71,12 @@ export default function Sidebar() {
 
   return (
     <aside className="sticky top-0 flex h-screen flex-col overflow-y-auto rounded-br-menu bg-violet pt-[26px] pr-0 pb-10 pl-5 max-[900px]:static max-[900px]:h-auto max-[900px]:rounded-b-[24px] max-[900px]:p-4">
-      <div className="mb-8 ml-5 grid h-[72px] w-[170px] place-items-center bg-logo text-xs text-logo-ink max-[900px]:hidden">
-        Logo
-      </div>
+      <Image
+        src={logo}
+        alt="CoopGiya, giya para sa kooperatiba"
+        loading="eager"
+        className="mb-8 ml-2 h-auto w-[205px] flex-none max-[900px]:hidden"
+      />
       <nav
         aria-label="Main"
         className="flex flex-col max-[900px]:flex-row max-[900px]:flex-wrap max-[900px]:gap-1"
