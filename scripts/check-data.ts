@@ -344,6 +344,13 @@ async function main() {
     engineBoard.every((r) => r.tags.length === 1 && r.tags[0] === bandOf(r.overallScore!)));
   check("engine: lowest overall score first",
     engineBoard.every((r, i) => i === 0 || engineBoard[i - 1].overallScore! <= r.overallScore!));
+  const noted = await Promise.all(engineBoard.map(async (r) => (await engine.getMember(r.id))!));
+  check("engine notes: every member has a reason that ends with the overall score",
+    noted.every((d) => d.reasonShort.endsWith(`Overall ${d.overallScore}.`)));
+  check("engine notes: every payment summary gives that member's score",
+    noted.every((d) => d.transactionSummary.startsWith(`Payment and savings score is ${d.creditScore} out of 100.`)));
+  check("engine notes: a survey note only where there is a survey, with that score",
+    noted.every((d) => (d.basis === "credit only" ? d.surveyNote === "" : d.surveyNote.startsWith(`Survey score is ${d.surveyScore} out of 100.`))));
   check("engine: a blank part has no date, a scored part has one",
     engineBoard.every((r) => PART_KEYS.every((k) => (r.scoreParts[k as keyof MemberRow["scoreParts"]] === null) === (r.partDates![k as keyof MemberRow["scoreParts"]] === null))));
   check("engine: credit only means no survey score, parts, or date",

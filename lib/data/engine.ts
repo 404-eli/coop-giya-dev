@@ -1,6 +1,7 @@
 // Scoring engine data source. Reads the files in data/engine/, written by
 // `python -m scoring.export`. All of it is synthetic. Only lib/data may import it.
-// The engine has no reasons, history, or staff records yet, so those stay empty.
+// Reasons and notes are fixed sentences filled in by scoring/notes.py. The engine
+// has no score history or staff records yet, so those stay empty.
 // Nothing here is taken from the sample files.
 
 import type {
@@ -22,12 +23,16 @@ import summaryFile from "@/data/engine/summary.json";
 /** The date the scores were worked out for. */
 export const asOf: string = membersFile.asOf;
 
-type EngineRecord = Omit<MemberRow, "scoreChange" | "reasonShort">;
+type EngineRecord = Omit<MemberDetail, "scoreChange" | "recommendations">;
 
 const records = membersFile.data as EngineRecord[];
 
+/** The notes belong to the member panel only, so a board row leaves them out. */
 function toRow(record: EngineRecord): MemberRow {
-  return { ...structuredClone(record), scoreChange: null, reasonShort: "" };
+  const row = structuredClone(record) as Partial<EngineRecord>;
+  delete row.transactionSummary;
+  delete row.surveyNote;
+  return { ...(row as Omit<EngineRecord, "transactionSummary" | "surveyNote">), scoreChange: null };
 }
 
 export async function getStats(): Promise<Stats | null> {
@@ -45,7 +50,8 @@ export async function getBoard(): Promise<MemberRow[]> {
 export async function getMember(id: string): Promise<MemberDetail | null> {
   const record = records.find((r) => r.id === id);
   if (!record) return null;
-  return { ...toRow(record), transactionSummary: "", surveyNote: "", recommendations: [] };
+  const { transactionSummary, surveyNote } = record;
+  return { ...toRow(record), transactionSummary, surveyNote, recommendations: [] };
 }
 
 export async function getHelpRequests(): Promise<HelpRequest[]> {

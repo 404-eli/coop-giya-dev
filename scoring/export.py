@@ -15,7 +15,7 @@ from pathlib import Path
 
 import pandas as pd
 
-from scoring import combine, credit, survey
+from scoring import combine, credit, notes, survey
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data" / "synthetic" / "data"
@@ -74,11 +74,12 @@ def differences(members, saved):
     return found
 
 
-def build(members, sentences, people):
+def build(members, sentences, people, credit_scores):
     """One record per member, in member id order."""
     dates = {(t.member_id, t.part): day(t.date) for t in survey.part_scores(sentences).itertuples()}
     rows = members.merge(people, on="member_id", how="left", validate="one_to_one").sort_values("member_id")
-    return [
+    figures = credit_scores.set_index("member_id").to_dict("index")
+    records = [
         {
             "id": r.member_id,
             "name": r.full_name,
@@ -96,6 +97,7 @@ def build(members, sentences, people):
         }
         for r in rows.itertuples()
     ]
+    return [{**record, **notes.notes(record, figures[record["id"]])} for record in records]
 
 
 def percent(part, total):
@@ -161,7 +163,7 @@ def write_json(path, content):
 
 
 def main():
-    members, _, sentences = combine.run(DATA, TRUTH)
+    members, credit_scores, sentences = combine.run(DATA, TRUTH)
     problems = differences(members, pd.read_csv(CSV))
     if problems:
         print(f"Nothing written. {len(problems)} differences from {CSV.name}:")
@@ -169,7 +171,7 @@ def main():
         sys.exit(1)
 
     people = pd.read_csv(DATA / "members.csv", usecols=["member_id", "occupation", "barangay"])
-    records = build(members, sentences, people)
+    records = build(members, sentences, people, credit_scores)
     barangays = pd.read_csv(DATA / "barangays.csv")
     homes = pd.read_csv(DATA / "members.csv", usecols=["barangay", "branch"]).merge(
         barangays[["barangay", "city"]], on="barangay", how="left", validate="many_to_one")
