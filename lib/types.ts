@@ -45,6 +45,7 @@ export type MemberDetail = MemberRow & {
   surveyNote: string;                                               // Derived
   recommendations: Recommendation[];
   suggestions?: Suggestion[];                                       // Derived: not in the sample
+  surveyExcerpts?: SurveyExcerpt[];                                 // engine only
 };
 
 export type HelpRequest = {
@@ -73,6 +74,12 @@ export type ServiceUse = {
   serviceName: string; active: number; completed: number; stopped: number;  // Raw
   comparedSavings: number; savingsChange: number | null;            // Derived, PHP. null: none to compare
   comparedPayments: number; onTimeChange: number | null;            // Derived, percentage points
+};
+
+// Scoring engine only. One sentence from a survey answer, behind one of the four parts.
+export type SurveyExcerpt = {
+  part: keyof ScoreParts; text: string; date: string;               // Raw, ISO date
+  rating: number;                                                   // Derived, 0 to 100
 };
 
 export type CoverageRow = {

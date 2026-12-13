@@ -19,6 +19,7 @@ import type {
   ProductResult,
   ServiceUse,
   Stats,
+  SurveyExcerpt,
 } from "@/lib/types";
 
 import aiTextFile from "@/data/engine/ai_text.json";
@@ -47,9 +48,10 @@ function toRow(record: EngineRecord): MemberRow {
   delete row.transactionSummary;
   delete row.surveyNote;
   delete row.suggestions;
+  delete row.surveyExcerpts;
   const reasonShort = reword(record.reasonShort);
   return {
-    ...(row as Omit<EngineRecord, "transactionSummary" | "surveyNote" | "suggestions">),
+    ...(row as Omit<EngineRecord, "transactionSummary" | "surveyNote" | "suggestions" | "surveyExcerpts">),
     scoreChange: record.scoreChange ?? null,
     reasonShort,
     ...(reasonShort !== record.reasonShort && { aiText: true }),
@@ -76,7 +78,9 @@ export async function getMember(id: string): Promise<MemberDetail | null> {
   // In the panel the mark is about the two notes shown there, not the Board reason.
   const aiText = transactionSummary !== record.transactionSummary || surveyNote !== record.surveyNote;
   const suggestions = structuredClone(record.suggestions);
-  return { ...toRow(record), transactionSummary, surveyNote, recommendations: [], suggestions, aiText };
+  // Missing until the export that writes them has been run.
+  const surveyExcerpts = structuredClone(record.surveyExcerpts) as SurveyExcerpt[] | undefined;
+  return { ...toRow(record), transactionSummary, surveyNote, recommendations: [], suggestions, surveyExcerpts, aiText };
 }
 
 /** Newest first. */

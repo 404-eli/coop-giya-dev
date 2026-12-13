@@ -112,7 +112,7 @@ function vRow(x: unknown, p = "MemberRow", extra: string[] = []): string[] {
 function vDetail(x: unknown, p = "MemberDetail"): string[] {
   const extra = ["transactionSummary", "surveyNote", "recommendations"];
   // Optional: only the engine data has suggestions.
-  const e = vRow(x, p, isObj(x) && "suggestions" in x ? [...extra, "suggestions"] : extra);
+  const e = vRow(x, p, [...extra, ...["suggestions", "surveyExcerpts"].filter((k) => isObj(x) && k in x)]);
   field(x, "transactionSummary", isStr, "a string", p, e);
   field(x, "surveyNote", isStr, "a string", p, e);
   const sugs = isObj(x) ? x.suggestions : undefined;
@@ -438,6 +438,17 @@ async function main() {
     uses.every((s) => (s.savingsChange === null) === (s.comparedSavings === 0) && (s.onTimeChange === null) === (s.comparedPayments === 0)));
   check("engine services: nothing is compared that was not taken",
     uses.every((s) => s.comparedSavings <= s.active + s.completed + s.stopped && s.comparedPayments <= s.comparedSavings));
+  type Quoted = MemberDetail & { basis: string };
+  const quoted = (JSON.parse(readFileSync(join(process.cwd(), "data", "engine", "members.json"), "utf-8")).data as Quoted[])
+    .filter((m) => m.surveyExcerpts !== undefined);
+  if (quoted.length === 0) console.log("  note  no survey sentences yet: run python -m scoring.export");
+  check("engine excerpts: each scored part has sentences, and their average is the score",
+    quoted.every((m) => PART_KEYS.every((key) => {
+      const mine = m.surveyExcerpts!.filter((e) => e.part === key);
+      const value = m.scoreParts[key as keyof MemberRow["scoreParts"]];
+      return value === null ? mine.length === 0
+        : mine.length > 0 && Math.abs(mine.reduce((n, e) => n + e.rating, 0) / mine.length - value) <= 1;
+    })));
   const reasonOf = (id: string) => engineBoard.find((r) => r.id === id)!.reasonShort;
   check("engine help: late payment and low savings requests match the member's figures",
     asked.filter((h) => h.topic === "Late payment").every((h) => saysOverdue(reasonOf(h.memberId))) &&
@@ -459,6 +470,7 @@ async function main() {
   check("engine suggestions: debt counselling only when something is overdue",
     all.filter((s) => s.serviceName === "Debt Counselling").every((s) => saysOverdue(s.reasonShort)));
   check("engine board rows carry no suggestions", engineBoard.every((r) => !("suggestions" in r)));
+  check("engine board rows carry no survey sentences", engineBoard.every((r) => !("surveyExcerpts" in r)));
   const open = asked.find((h) => h.status === "unanswered")!;
   const after = applyChanges(asked, { answered: [open.id], added: [{ ...open, id: "local-1" }] });
   check("help changes: a logged request is listed first and a marked one reads answered",

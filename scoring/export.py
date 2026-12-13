@@ -16,7 +16,7 @@ from pathlib import Path
 
 import pandas as pd
 
-from scoring import change, combine, credit, notes, suggest, survey
+from scoring import change, combine, credit, excerpts, notes, suggest, survey
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data" / "synthetic" / "data"
@@ -84,6 +84,7 @@ def build(members, sentences, people, credit_scores):
     figures = credit_scores.set_index("member_id").to_dict("index")
     changes = change.survey_changes(sentences, survey.PARTS, credit.ASOF)
     catalog, held = services()
+    quotes = excerpts.excerpts(sentences, survey.PARTS, credit.ASOF)
     records = [
         {
             "id": r.member_id,
@@ -106,6 +107,7 @@ def build(members, sentences, people, credit_scores):
     for record in records:
         record.update(notes.notes(record, figures[record["id"]], changes))
         record["suggestions"] = suggest.suggestions(record, figures[record["id"]], catalog, held)
+        record["surveyExcerpts"] = quotes.get(record["id"], [])
     return records
 
 

@@ -14,6 +14,7 @@ import DemoButton from "../ui/DemoButton";
 import EmptyState from "../ui/EmptyState";
 import ErrorState from "../ui/ErrorState";
 import Skeleton from "../ui/Skeleton";
+import PartExcerpts from "./PartExcerpts";
 import MemberTags from "./MemberTags";
 import ScoreSummary from "./ScoreSummary";
 
@@ -177,6 +178,11 @@ export default function MemberDrawer({ memberId, onClose }: MemberDrawerProps) {
 
             <div className={SECTION}>
               <p className={LABEL}>Four elements</p>
+              {Boolean(member.surveyExcerpts?.length) && (
+                <p className="m-0 mb-1 text-[13px] text-muted">
+                  Their own words are under each score. Each sentence is rated 0 to 100, and the score is the average.
+                </p>
+              )}
               {ELEMENTS.map(({ key, label }) => {
                 const value = member.scoreParts[key];
                 const answered = member.partDates?.[key];
@@ -202,6 +208,7 @@ export default function MemberDrawer({ memberId, onClose }: MemberDrawerProps) {
                         Answered {formatDate(answered)}
                       </span>
                     )}
+                    <PartExcerpts excerpts={member.surveyExcerpts?.filter((e) => e.part === key) ?? []} />
                   </div>
                 );
               })}
