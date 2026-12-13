@@ -14,7 +14,7 @@ export default function Button({ variant = "default", type = "button", ...rest }
   return (
     <button
       type={type}
-      className={`min-h-11 rounded-control border px-[22px] py-3 text-[16px] ${VARIANTS[variant]}`}
+      className={`min-h-11 rounded-control border px-[22px] py-3 text-[16px] transition duration-150 hover:-translate-y-px hover:shadow-lift active:translate-y-0 active:scale-[0.97] active:shadow-none ${VARIANTS[variant]}`}
       {...rest}
     />
   );

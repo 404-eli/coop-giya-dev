@@ -43,14 +43,14 @@ export default function Sidebar() {
         href={href}
         aria-current={active ? "page" : undefined}
         className={[
-          "relative flex h-[46px] items-center gap-3.5 rounded-l-tab px-5",
+          "relative flex h-[46px] items-center gap-3.5 rounded-l-tab px-5 transition-[background-color,color,padding] duration-200",
           "font-head text-[14px] leading-none font-medium tracking-[0.02em] no-underline",
           "max-[900px]:h-11 max-[900px]:rounded-[24px]",
           // Inset ring: the default outside ring would blend into the violet menu.
           "focus-visible:-outline-offset-2",
           active
             ? `bg-bg text-violet-ink focus-visible:outline-violet-ink ${TAB_CORNERS}`
-            : "text-card hover:bg-card/8 focus-visible:outline-card",
+            : "text-card hover:bg-card/8 hover:pl-6 focus-visible:outline-card max-[900px]:hover:pl-5",
         ].join(" ")}
       >
         <span

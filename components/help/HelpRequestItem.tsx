@@ -2,6 +2,7 @@ import { formatTimeAgo, isBlank } from "@/lib/format";
 import type { HelpRequest } from "@/lib/types";
 
 import Button from "../ui/Button";
+import DemoButton from "../ui/DemoButton";
 import Tag from "../ui/Tag";
 
 type HelpRequestItemProps = {
@@ -13,12 +14,12 @@ type HelpRequestItemProps = {
   onUndo?: () => void;
 };
 
-// Book a visit and Reply in the app do nothing yet (plan section 12).
+// Book a visit and Reply in the app are not built yet (plan section 12). They say so when clicked.
 export default function HelpRequestItem({ request, now, onAnswer, onUndo }: HelpRequestItemProps) {
   const { name, barangay, topic, message, createdAt, status } = request;
 
   return (
-    <li className="border-b border-rule px-7 pt-[22px] pb-6 last:border-b-0">
+    <li className="rise-in border-b border-rule px-7 pt-[22px] pb-6 transition-colors duration-150 last:border-b-0 hover:bg-violet-soft/25">
       <div className="flex items-center justify-between gap-3">
         <div>
           <span className="text-[16px] font-semibold text-ink">{name}</span>{" "}
@@ -41,10 +42,10 @@ export default function HelpRequestItem({ request, now, onAnswer, onUndo }: Help
       )}
 
       <div className="flex flex-wrap gap-3">
-        <Button variant="soft" aria-label={`Book a visit with ${name}`}>
+        <DemoButton variant="soft" aria-label={`Book a visit with ${name}`}>
           Book a visit
-        </Button>
-        <Button aria-label={`Reply in the app to ${name}`}>Reply in the app</Button>
+        </DemoButton>
+        <DemoButton aria-label={`Reply in the app to ${name}`}>Reply in the app</DemoButton>
         {onAnswer ? (
           <Button onClick={onAnswer} aria-label={`Mark the request from ${name} as answered`}>
             Mark answered

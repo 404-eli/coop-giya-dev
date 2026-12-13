@@ -33,7 +33,7 @@ export default function StatCard({
   valueTone = "neutral",
 }: StatCardProps) {
   return (
-    <div className="rounded-stat bg-card px-[18px] pt-[26px] pb-7 text-center shadow-stat">
+    <div className="rise-in rounded-stat bg-card px-[18px] pt-[26px] pb-7 text-center shadow-stat">
       <dt className="block min-h-[38px] font-mono text-[14px] leading-[1.35] font-bold tracking-[0.18em] text-stat-label uppercase group-data-[size=small]:min-h-[58px]">
         {label}
       </dt>

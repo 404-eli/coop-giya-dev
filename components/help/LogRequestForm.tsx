@@ -33,7 +33,7 @@ export default function LogRequestForm({ members, topics, onSave, onCancel }: Lo
   }
 
   return (
-    <form aria-label="Log a help request" onSubmit={submit} className="border-b border-rule px-7 pt-5 pb-6">
+    <form aria-label="Log a help request" onSubmit={submit} className="rise-in border-b border-rule px-7 pt-5 pb-6">
       <div className="flex flex-wrap gap-4">
         <label className="min-w-[240px] flex-1 text-[14px] text-muted">
           Member

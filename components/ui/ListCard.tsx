@@ -13,7 +13,7 @@ export default function ListCard({ title, subtitle, action, children }: ListCard
   return (
     <section
       aria-labelledby={titleId}
-      className="overflow-hidden rounded-list border border-border bg-card"
+      className="rise-in overflow-hidden rounded-list border border-border bg-card"
     >
       <div className="flex items-start justify-between gap-4 border-b border-rule px-7 pt-7 pb-3.5">
         <div>

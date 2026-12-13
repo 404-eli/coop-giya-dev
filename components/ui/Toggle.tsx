@@ -33,10 +33,10 @@ export default function Toggle({ options, label, value, defaultValue, onChange }
               setInner(option.value);
               onChange?.(option.value);
             }}
-            className={`min-h-11 rounded-control border px-3.5 py-1.5 text-[14px] ${
+            className={`min-h-11 rounded-control border px-3.5 py-1.5 text-[14px] transition duration-150 active:scale-[0.96] ${
               on
                 ? "border-violet-ink bg-violet-soft text-violet-ink"
-                : "border-border bg-bg text-ink"
+                : "border-border bg-bg text-ink hover:-translate-y-px hover:border-violet-ink"
             }`}
           >
             {option.label}

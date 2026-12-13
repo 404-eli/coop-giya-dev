@@ -10,7 +10,7 @@ import { loadMember } from "@/lib/data/actions";
 import { formatDate, formatMonthYear, isBlank, scoreColor } from "@/lib/format";
 import type { MemberDetail, ScoreParts } from "@/lib/types";
 
-import Button from "../ui/Button";
+import DemoButton from "../ui/DemoButton";
 import EmptyState from "../ui/EmptyState";
 import ErrorState from "../ui/ErrorState";
 import Skeleton from "../ui/Skeleton";
@@ -107,21 +107,21 @@ export default function MemberDrawer({ memberId, onClose }: MemberDrawerProps) {
   return (
     <>
       {/* The dimmed page. A click on it closes the panel. */}
-      <div aria-hidden="true" onClick={onClose} className="fixed inset-0 z-[900] bg-ink/12" />
+      <div aria-hidden="true" onClick={onClose} className="fade-in fixed inset-0 z-[900] bg-ink/12" />
 
       <div
         ref={drawerRef}
         role="dialog"
         aria-modal="true"
         aria-label="Member details"
-        className="fixed top-0 right-0 bottom-0 z-[901] w-[min(560px,100vw)] overflow-y-auto border-l border-rule bg-card shadow-drawer"
+        className="slide-in fixed top-0 right-0 bottom-0 z-[901] w-[min(560px,100vw)] overflow-y-auto border-l border-rule bg-card shadow-drawer"
       >
         <button
           ref={closeRef}
           type="button"
           aria-label="Close"
           onClick={onClose}
-          className="absolute top-3.5 right-4 grid size-11 place-items-center rounded-full bg-bg text-[20px] leading-none"
+          className="absolute top-3.5 right-4 grid size-11 place-items-center rounded-full bg-bg text-[20px] leading-none transition duration-150 hover:bg-violet-soft active:scale-95"
         >
           ×
         </button>
@@ -192,7 +192,7 @@ export default function MemberDrawer({ memberId, onClose }: MemberDrawerProps) {
                     ) : (
                       <div className="col-start-1 mt-2 h-1.5 bg-track">
                         <div
-                          className="h-full"
+                          className="bar-fill h-full"
                           style={{ width: `${value}%`, background: scoreColor(value) }}
                         />
                       </div>
@@ -247,8 +247,8 @@ export default function MemberDrawer({ memberId, onClose }: MemberDrawerProps) {
 
             <div className={SECTION}>
               <div className="flex flex-wrap gap-3">
-                <Button variant="soft">Book a visit</Button>
-                <Button>Check benefits they can claim</Button>
+                <DemoButton variant="soft">Book a visit</DemoButton>
+                <DemoButton>Check benefits they can claim</DemoButton>
               </div>
             </div>
 

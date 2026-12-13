@@ -25,7 +25,7 @@ export default function CoverageBar({ row }: CoverageBarProps) {
         aria-hidden="true"
         className="h-5 bg-track max-[900px]:col-span-full max-[900px]:row-start-2"
       >
-        <div className="h-full bg-good" style={{ width: `${fill}%` }} />
+        <div className="bar-fill h-full bg-good" style={{ width: `${fill}%` }} />
       </div>
       <div className={`text-right font-mono text-[13px] leading-[normal] ${isLow ? "text-bad" : "text-muted"}`}>
         {row.surveyedPct}% surveyed

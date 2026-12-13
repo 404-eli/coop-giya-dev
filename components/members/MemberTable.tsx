@@ -137,7 +137,7 @@ export default function MemberTable({ rows, subtitle, title = "Ranked by need" }
                       open(row.id, event.currentTarget);
                     }
                   }}
-                  className="group/row cursor-pointer hover:bg-bg/60 focus-visible:-outline-offset-2"
+                  className="group/row cursor-pointer transition-colors duration-150 hover:bg-violet-soft/45 focus-visible:-outline-offset-2"
                 >
                   <td
                     className={`${TD} w-14 pt-[18px] pl-[22px] font-mono text-[13px] text-muted ${hasScores ? HIDE_PHONE : ""}`}
