@@ -10,6 +10,7 @@ import { join } from "node:path";
 
 import * as live from "../lib/data/live";
 import * as engine from "../lib/data/engine";
+import { applyView, DEFAULT_VIEW, type BoardView } from "../lib/boardView";
 import { formatTimeAgo } from "../lib/format";
 import * as sample from "../lib/data/sample";
 import type {
@@ -346,6 +347,18 @@ async function main() {
     engineBoard.every((r) => PART_KEYS.every((k) => (r.scoreParts[k as keyof MemberRow["scoreParts"]] === null) === (r.partDates![k as keyof MemberRow["scoreParts"]] === null))));
   check("engine: credit only means no survey score, parts, or date",
     engineBoard.every((r) => r.basis !== "credit only" || (r.surveyScore === null && r.lastSurveyDate === null && Object.values(r.scoreParts).every((v) => v === null))));
+  const shown = (change: Partial<BoardView>) => applyView(engineBoard, { ...DEFAULT_VIEW, ...change });
+  check("board view: starts on the 124 members with a survey", shown({}).length === 124);
+  check("board view: survey choices add up", shown({ survey: "recent" }).length === 79 && shown({ survey: "old" }).length === 45 && shown({ survey: "credit" }).length === 101 && shown({ survey: "all" }).length === 225);
+  check("board view: all 14 Fragile members with Everyone", shown({ survey: "all", bands: ["Fragile"] }).length === 14);
+  check("board view: any part under 40 finds 48", shown({ survey: "all", lowPart: "any" }).length === 48);
+  const byGoals = shown({ survey: "all", sort: "goals" }).map((r) => r.scoreParts.goals);
+  check("board view: part sort is lowest first, blanks last",
+    byGoals.every((v, i) => i === 0 || v === null || (byGoals[i - 1] !== null && byGoals[i - 1]! <= v)));
+  const byNewest = shown({ survey: "all", sort: "newest" }).map((r) => r.lastSurveyDate);
+  check("board view: newest survey first, blanks last",
+    byNewest.every((v, i) => i === 0 || v === null || (byNewest[i - 1] !== null && byNewest[i - 1]! >= v)));
+  check("board view: the data is left as it was", engineBoard[0].overallScore === (await engine.getBoard())[0].overallScore && engineBoard.length === 225);
   report("engine getMember: MemberDetail", vDetail(await engine.getMember("M080")));
   check("engine getMember: unknown id gives null", (await engine.getMember("m1")) === null);
   check("engine gives no sample figures", (await engine.getStats()) === null && (await engine.getHelpRequests()).length === 0 && (await engine.getCoverage()).length === 0);

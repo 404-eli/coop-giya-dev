@@ -1,20 +1,21 @@
 "use client";
 
-// Client component: it holds the search text and which member's panel is open.
-// Rows keep the order they arrive in. The ranking comes from the data. Engine
-// data is shown as two lists, so credit only members are not ranked among the rest.
+// Client component: it holds the search text, the filters, and which member's
+// panel is open. Sample rows keep the order they arrive in. Engine rows can be
+// filtered and sorted, and start on members with a survey, lowest score first.
 
 import { useRef, useState } from "react";
 
+import { applyView, DEFAULT_VIEW, isPart, PARTS, type BoardView } from "@/lib/boardView";
 import { bandColor, formatChange, formatDate, isBlank } from "@/lib/format";
 import type { MemberRow } from "@/lib/types";
 
 import EmptyState from "../ui/EmptyState";
 import ListCard from "../ui/ListCard";
 import SearchBar from "../ui/SearchBar";
-import Toggle from "../ui/Toggle";
 import BasisTag from "./BasisTag";
 import MemberDrawer from "./MemberDrawer";
+import MemberFilters from "./MemberFilters";
 import MemberTags from "./MemberTags";
 import ScoreShape from "./ScoreShape";
 
@@ -36,15 +37,16 @@ export default function MemberTable({ rows, subtitle, title = "Ranked by need" }
   const [query, setQuery] = useState("");
   const [openId, setOpenId] = useState<string | null>(null);
   const openerRef = useRef<HTMLElement | null>(null);
-  // Sample data has no overall score, so it gets no score column and one list.
+  // Sample data has no overall score, so it gets no score column or filters.
   // Engine data has no score history, so it gets no change column.
   const hasScores = rows.some((row) => row.overallScore !== undefined);
-  const [list, setList] = useState("survey");
-  const creditOnly = rows.filter((row) => row.basis === "credit only");
-  const surveyed = rows.filter((row) => row.basis !== "credit only");
-  const listed = !hasScores ? rows : list === "survey" ? surveyed : creditOnly;
+  const [view, setView] = useState<BoardView>(DEFAULT_VIEW);
+  const listed = hasScores ? applyView(rows, view) : rows;
+  // The part the user is looking at, so its number can be shown in the row.
+  const shownPart = isPart(view.lowPart) ? view.lowPart : isPart(view.sort) ? view.sort : null;
+  const shownLabel = PARTS.find((part) => part.key === shownPart)?.label;
 
-  // Keep each member's place in the ranking, even when the search hides others.
+  // Keep each member's place in the list, even when the search hides others.
   const needle = query.trim().toLowerCase();
   const visible = listed
     .map((row, i) => ({ row, rank: i + 1 }))
@@ -70,28 +72,41 @@ export default function MemberTable({ rows, subtitle, title = "Ranked by need" }
         onChange={(event) => setQuery(event.target.value)}
       />
 
+      {hasScores && (
+        <>
+          <MemberFilters
+            rows={rows}
+            view={view}
+            onChange={setView}
+            onClear={() => {
+              setView({ ...DEFAULT_VIEW, sort: view.sort });
+              setQuery("");
+            }}
+          />
+          {view.survey === "with" && (
+            <p className="mt-0 mb-3 text-[13.5px] text-muted">
+              Showing members with a survey. Choose Everyone to include credit only members.
+            </p>
+          )}
+          {view.survey === "all" && (
+            <p className="mt-0 mb-3 text-[13.5px] text-muted">
+              Credit only scores tend to be higher, so compare the two groups with care.
+            </p>
+          )}
+        </>
+      )}
+
       <ListCard
-        title={title}
-        subtitle={subtitle}
-        action={
-          hasScores && (
-            <Toggle
-              label="Show members"
-              value={list}
-              onChange={setList}
-              options={[
-                { value: "survey", label: `With survey (${surveyed.length})` },
-                { value: "credit", label: `Credit only (${creditOnly.length})` },
-              ]}
-            />
-          )
+        title={hasScores ? "Members" : title}
+        subtitle={
+          hasScores ? `${visible.length} of ${rows.length} members. Click a member to see more.` : subtitle
         }
       >
         {rows.length === 0 ? (
           <EmptyState message="No members to show yet" />
         ) : visible.length === 0 ? (
           <EmptyState
-            message={hasScores ? "No match in this list. Try the other list." : "No members match your search"}
+            message={hasScores ? "No members match these filters" : "No members match your search"}
           />
         ) : (
           <table className="w-full border-collapse">
@@ -147,6 +162,11 @@ export default function MemberTable({ rows, subtitle, title = "Ranked by need" }
                   )}
                   <td className={`${TD} text-[14px]`}>
                     <ScoreShape parts={row.scoreParts} />
+                    {shownPart && (
+                      <div className="mt-1 max-w-[84px] text-[12.5px] leading-snug text-muted">
+                        {shownLabel} {row.scoreParts[shownPart] ?? "not mentioned"}
+                      </div>
+                    )}
                   </td>
                   <td className={`${TD} ${HIDE_NARROW} pt-[18px] text-[14px]`}>
                     {isBlank(row.reasonShort) ? (
