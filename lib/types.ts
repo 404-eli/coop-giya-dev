@@ -3,7 +3,7 @@
 export type Stats = {
   fragileCount: number; fragileChange: string;          // Derived
   surveyedPct: number; surveyedChange: string;          // Derived
-  helpCount: number; helpUnanswered: number;            // Raw
+  helpCount: number | null; helpUnanswered: number;     // Raw. null: not tracked
   healthyCount: number; healthyChange: string;          // Derived
 };
 

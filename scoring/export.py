@@ -1,4 +1,5 @@
-"""Write the engine results as JSON for the dashboard: data/engine/members.json.
+"""Write the engine results as JSON for the dashboard, in data/engine/:
+members.json (one record per member) and summary.json (branch counts).
 
 Run from the repo folder:  python -m scoring.export
 
@@ -21,6 +22,7 @@ DATA = ROOT / "data" / "synthetic" / "data"
 TRUTH = ROOT / "data" / "synthetic" / "truth"
 CSV = ROOT / "scoring" / "out" / "member_scores.csv"
 OUT = ROOT / "data" / "engine" / "members.json"
+SUMMARY = ROOT / "data" / "engine" / "summary.json"
 
 # Bands for the overall score, agreed 13 Dec 2026. Team judgement, not validated.
 FRAGILE_BELOW = 60             # under this: Fragile
@@ -93,6 +95,37 @@ def build(members, sentences, people):
     ]
 
 
+def percent(part, total):
+    return int(100 * part / total + 0.5)
+
+
+def summary(records):
+    """The stat card and coverage figures, counted from the member records.
+
+    "Surveyed" means a survey of any age. There are no earlier figures to compare
+    with and no help requests, so the change notes are blank and help is None.
+    """
+    tags = [r["tags"][0] for r in records]
+    surveyed = [r for r in records if r["basis"] != "credit only"]
+    coverage = []
+    for name in sorted({r["barangay"] for r in records}):
+        here = [r for r in records if r["barangay"] == name]
+        answered = sum(r["basis"] != "credit only" for r in here)
+        coverage.append({"barangay": name, "members": len(here), "surveyedPct": percent(answered, len(here))})
+    coverage.sort(key=lambda row: (row["surveyedPct"], row["barangay"]))
+    stats = {
+        "fragileCount": tags.count("Fragile"), "fragileChange": "",
+        "surveyedPct": percent(len(surveyed), len(records)), "surveyedChange": "",
+        "helpCount": None, "helpUnanswered": 0,
+        "healthyCount": tags.count("Healthy"), "healthyChange": "",
+    }
+    return {"stats": stats, "coverage": coverage}
+
+
+def write_json(path, content):
+    path.write_text(json.dumps(content, indent=2, ensure_ascii=False, allow_nan=False) + "\n", encoding="utf-8")
+
+
 def main():
     members, _, sentences = combine.run(DATA, TRUTH)
     problems = differences(members, pd.read_csv(CSV))
@@ -105,7 +138,8 @@ def main():
     records = build(members, sentences, people)
     OUT.parent.mkdir(parents=True, exist_ok=True)
     content = {"synthetic": True, "note": NOTE, "asOf": credit.ASOF, "data": records}
-    OUT.write_text(json.dumps(content, indent=2, ensure_ascii=False, allow_nan=False) + "\n", encoding="utf-8")
+    write_json(OUT, content)
+    write_json(SUMMARY, {"synthetic": True, "note": NOTE, "asOf": credit.ASOF, **summary(records)})
     print(f"Scores match {CSV.name}. Wrote {len(records)} members to {OUT.relative_to(ROOT)}.")
 
 

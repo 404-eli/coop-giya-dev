@@ -28,9 +28,9 @@ export default function BranchStats({ stats }: BranchStatsProps) {
       />
       <StatCard
         label="Asked for help"
-        value={formatNumber(stats.helpCount)}
-        note={`${formatNumber(stats.helpUnanswered)} unanswered`}
-        noteTone="bad"
+        value={stats.helpCount === null ? "n/a" : formatNumber(stats.helpCount)}
+        note={stats.helpCount === null ? "Not tracked yet" : `${formatNumber(stats.helpUnanswered)} unanswered`}
+        noteTone={stats.helpCount === null ? "neutral" : "bad"}
       />
       <StatCard
         label="Healthy members"

@@ -71,7 +71,8 @@ const score = (x: unknown) => isNum(x) && x >= 0 && x <= 100;
 function vStats(x: unknown, p = "Stats"): string[] {
   const e: string[] = [];
   keys(x, ["fragileCount", "fragileChange", "surveyedPct", "surveyedChange", "helpCount", "helpUnanswered", "healthyCount", "healthyChange"], p, e);
-  for (const k of ["fragileCount", "surveyedPct", "helpCount", "helpUnanswered", "healthyCount"]) field(x, k, isNum, "a number", p, e);
+  for (const k of ["fragileCount", "surveyedPct", "helpUnanswered", "healthyCount"]) field(x, k, isNum, "a number", p, e);
+  field(x, "helpCount", (v) => v === null || isNum(v), "a number or null", p, e);
   for (const k of ["fragileChange", "surveyedChange", "healthyChange"]) field(x, k, isStr, "a string", p, e);
   return e;
 }
@@ -361,7 +362,21 @@ async function main() {
   check("board view: the data is left as it was", engineBoard[0].overallScore === (await engine.getBoard())[0].overallScore && engineBoard.length === 225);
   report("engine getMember: MemberDetail", vDetail(await engine.getMember("M080")));
   check("engine getMember: unknown id gives null", (await engine.getMember("m1")) === null);
-  check("engine gives no sample figures", (await engine.getStats()) === null && (await engine.getHelpRequests()).length === 0 && (await engine.getCoverage()).length === 0);
+  const engineStats = (await engine.getStats())!;
+  const engineCoverage = await engine.getCoverage();
+  report("engine getStats: Stats", vStats(engineStats));
+  const tagged = (tag: string) => engineBoard.filter((r) => r.tags[0] === tag).length;
+  const answered = engineBoard.filter((r) => r.basis !== "credit only");
+  check("engine stats match the member records",
+    engineStats.fragileCount === tagged("Fragile") && engineStats.healthyCount === tagged("Healthy") &&
+    engineStats.surveyedPct === Math.round((100 * answered.length) / engineBoard.length));
+  check("engine coverage matches the member records",
+    engineCoverage.length === new Set(engineBoard.map((r) => r.barangay)).size &&
+    engineCoverage.every((c) => {
+      const here = engineBoard.filter((r) => r.barangay === c.barangay);
+      return c.members === here.length && c.surveyedPct === Math.round((100 * answered.filter((r) => r.barangay === c.barangay).length) / here.length);
+    }));
+  check("engine gives no sample help requests", engineStats.helpCount === null && (await engine.getHelpRequests()).length === 0);
 
   console.log("\nlib/data/index.ts follows the switch");
   const asLive = process.argv.includes("--live-index");

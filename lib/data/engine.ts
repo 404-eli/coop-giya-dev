@@ -1,4 +1,4 @@
-// Scoring engine data source. Reads data/engine/members.json, written by
+// Scoring engine data source. Reads the files in data/engine/, written by
 // `python -m scoring.export`. All of it is synthetic. Only lib/data may import it.
 // The engine has no reasons, history, or staff records yet, so those stay empty.
 // Nothing here is taken from the sample files.
@@ -16,6 +16,7 @@ import type {
 } from "@/lib/types";
 
 import membersFile from "@/data/engine/members.json";
+import summaryFile from "@/data/engine/summary.json";
 
 /** The date the scores were worked out for. */
 export const asOf: string = membersFile.asOf;
@@ -28,9 +29,8 @@ function toRow(record: EngineRecord): MemberRow {
   return { ...structuredClone(record), scoreChange: null, reasonShort: "" };
 }
 
-/** null until the stat cards are built from engine data. */
 export async function getStats(): Promise<Stats | null> {
-  return null;
+  return { ...summaryFile.stats };
 }
 
 /** Every member, lowest overall score first. Equal scores go by member id. */
@@ -58,8 +58,9 @@ export async function getDidItWork(): Promise<{
   throw new Error("The scoring engine has no results for this yet.");
 }
 
+/** Lowest share surveyed first. */
 export async function getCoverage(): Promise<CoverageRow[]> {
-  return [];
+  return structuredClone(summaryFile.coverage);
 }
 
 export async function getAreaStats(): Promise<AreaStat[]> {

@@ -1,0 +1,52 @@
+{
+  "synthetic": true,
+  "note": "SYNTHETIC DATA. Written by scoring/export.py for a class demo. No real person or record.",
+  "asOf": "2026-11-30",
+  "stats": {
+    "fragileCount": 14,
+    "fragileChange": "",
+    "surveyedPct": 55,
+    "surveyedChange": "",
+    "helpCount": null,
+    "helpUnanswered": 0,
+    "healthyCount": 152,
+    "healthyChange": ""
+  },
+  "coverage": [
+    {
+      "barangay": "Mandug",
+      "members": 36,
+      "surveyedPct": 42
+    },
+    {
+      "barangay": "Tibungco",
+      "members": 36,
+      "surveyedPct": 47
+    },
+    {
+      "barangay": "Waan",
+      "members": 35,
+      "surveyedPct": 54
+    },
+    {
+      "barangay": "Katipunan",
+      "members": 37,
+      "surveyedPct": 57
+    },
+    {
+      "barangay": "Bangkas Heights",
+      "members": 27,
+      "surveyedPct": 63
+    },
+    {
+      "barangay": "Salvacion",
+      "members": 24,
+      "surveyedPct": 63
+    },
+    {
+      "barangay": "Cabantian",
+      "members": 30,
+      "surveyedPct": 67
+    }
+  ]
+}

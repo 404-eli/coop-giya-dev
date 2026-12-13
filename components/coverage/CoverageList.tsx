@@ -13,9 +13,11 @@ import CoverageBar from "./CoverageBar";
 
 type CoverageListProps = {
   rows: CoverageRow[];
+  /** Engine data counts any survey and has no estimated scores, so it is worded differently. */
+  engine?: boolean;
 };
 
-export default function CoverageList({ rows }: CoverageListProps) {
+export default function CoverageList({ rows, engine = false }: CoverageListProps) {
   const [query, setQuery] = useState("");
 
   const needle = query.trim().toLowerCase();
@@ -34,17 +36,21 @@ export default function CoverageList({ rows }: CoverageListProps) {
       />
 
       <ListCard
-        title="Surveyed against estimated"
-        subtitle="Thin coverage quietly weakens every score in that barangay"
+        title={engine ? "Surveyed by barangay" : "Surveyed against estimated"}
+        subtitle={
+          engine
+            ? "Members without a survey are scored on credit only"
+            : "Thin coverage quietly weakens every score in that barangay"
+        }
       >
         <div className="flex flex-wrap items-center gap-x-7 gap-y-2 px-7 pt-4 pb-1 text-[13.5px] text-muted">
           <span>
             <i className="mr-2 inline-block size-3.5 rounded-xs bg-good align-[-2px]" />
-            Answered in the last 90 days
+            {engine ? "Answered a survey" : "Answered in the last 90 days"}
           </span>
           <span>
             <i className="mr-2 inline-block size-3.5 rounded-xs bg-track align-[-2px]" />
-            Estimated from transaction data
+            {engine ? "No survey yet" : "Estimated from transaction data"}
           </span>
         </div>
         {visible.length === 0 ? (
