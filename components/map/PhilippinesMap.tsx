@@ -4,7 +4,7 @@
 // browser. No map tiles are fetched, so it works without a connection. At
 // barangay level it draws saved roads, when public/geo/roads.json is there.
 
-import { useEffect, useState } from "react";
+import { useEffect, useState, useSyncExternalStore } from "react";
 import L from "leaflet";
 import { CircleMarker, GeoJSON, MapContainer, Tooltip, useMap } from "react-leaflet";
 
@@ -75,8 +75,35 @@ function Fit({ areas, at, barangays }: Pick<PhilippinesMapProps, "areas" | "at" 
   return null;
 }
 
+let mounts = 0;
+
+/**
+ * A new number each time the page re-runs its effects (Strict Mode, Fast Refresh, or
+ * coming back to a cached page), and null in between. react-leaflet removes its map in
+ * a cleanup but never builds another on the same container, so a new number lets the
+ * map start again on a fresh container instead of "Map container is being reused".
+ */
+function useMapInstance() {
+  const [store] = useState(() => {
+    let current: number | null = null;
+    return {
+      subscribe(notify: () => void) {
+        current = ++mounts;
+        notify();
+        return () => {
+          current = null;
+          notify();
+        };
+      },
+      get: () => current,
+    };
+  });
+  return useSyncExternalStore(store.subscribe, store.get, () => null);
+}
+
 export default function PhilippinesMap(props: PhilippinesMapProps) {
   const { areas, context, allCities, at, stats, branches, barangays, scale, barangayScale, onPick } = props;
+  const instance = useMapInstance();
   const level = `${at.r}-${at.p}-${at.c}`;
   // Layers do not restyle themselves, so a new key redraws them.
   const key = `${level}-${scale.steps.map((s) => s.color + s.label).join()}`;
@@ -91,8 +118,11 @@ export default function PhilippinesMap(props: PhilippinesMapProps) {
   // The rough area shapes do not line up with real roads and coast, so they give way.
   const streets = barangays.length > 0 ? roads : null;
 
+  if (instance === null) return null;
+
   return (
     <MapContainer
+      key={instance}
       center={[12.3, 122.6]}
       zoom={5}
       minZoom={4}
