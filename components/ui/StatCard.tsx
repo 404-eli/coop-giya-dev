@@ -45,7 +45,7 @@ export default function StatCard({
   detail,
 }: StatCardProps) {
   return (
-    <div className="rise-in rounded-stat bg-card px-[18px] pt-[26px] pb-7 text-center shadow-card-shadow">
+    <div className="rise-in rounded-stat bg-card px-[18px] pt-[26px] pb-7 text-center shadow-card-shadow transition duration-200 hover:-translate-y-1 hover:shadow-card-hover">
       <dt className="block min-h-[38px] font-mono text-[14px] leading-[1.35] font-bold tracking-[0.18em] text-stat-label uppercase group-data-[size=small]:min-h-[58px]">
         {label}
       </dt>

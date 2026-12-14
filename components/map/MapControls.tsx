@@ -26,7 +26,7 @@ function Pick({ label, blank, areas, value, disabled, onPick }: PickProps) {
     <label className="flex min-w-0 flex-col gap-1 text-[12.5px] text-muted">
       {label}
       <select
-        className="min-h-11 max-w-[260px] rounded-control border border-border bg-bg px-3 text-[14px] text-ink disabled:opacity-60"
+        className="min-h-11 max-w-[260px] rounded-control border border-border bg-bg px-3 text-[14px] text-ink transition duration-150 enabled:cursor-pointer enabled:hover:border-violet-ink disabled:opacity-60"
         value={value}
         disabled={disabled}
         onChange={(e) => onPick(Number(e.target.value))}

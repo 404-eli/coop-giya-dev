@@ -28,7 +28,7 @@ export default function PriorityList({ rows }: { rows: MemberRow[] }) {
             <li key={row.id} className="border-b border-rule last:border-b-0">
               <button
                 type="button"
-                className="flex w-full cursor-pointer items-start gap-5 border-0 bg-transparent px-7 py-4 text-left hover:bg-track"
+                className="flex w-full cursor-pointer items-start gap-5 border-0 bg-transparent px-7 py-4 text-left transition-[background-color,box-shadow,padding] duration-150 hover:bg-violet-soft/45 hover:pl-9 hover:pr-5 hover:shadow-[inset_4px_0_0_var(--color-violet)] active:bg-violet-soft"
                 onClick={(event) => {
                   openerRef.current = event.currentTarget;
                   setOpenId(row.id);

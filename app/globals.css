@@ -100,6 +100,7 @@
   --shadow-card-shadow: 0 1px 2px rgba(83, 89, 168, 0.06), 0 12px 28px -10px rgba(83, 89, 168, 0.22); /* stat card */
   --shadow-drawer: -10px 0 30px rgba(20, 20, 40, 0.08); /* member panel, from reference/styles.css */
   --shadow-lift: 0 4px 10px rgba(20, 20, 40, 0.12); /* a button under the pointer */
+  --shadow-card-hover: 0 2px 4px rgba(83, 89, 168, 0.1), 0 20px 36px -10px rgba(83, 89, 168, 0.38); /* stat card under the pointer */
 }
 
 body {

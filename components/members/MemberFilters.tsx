@@ -12,7 +12,9 @@ type MemberFiltersProps = {
   onClear: () => void;
 };
 
-const CONTROL = "min-h-11 rounded-control border px-3 text-[14px]";
+const CONTROL = "min-h-11 rounded-control border px-3 text-[14px] transition duration-150 hover:border-violet-ink";
+// Added to the buttons only, so the dropdowns do not move.
+const PRESS = "hover:-translate-y-px hover:shadow-lift active:translate-y-0 active:scale-[0.96] active:shadow-none";
 const PLAIN = "border-border bg-bg text-ink";
 const PICKED = "border-violet-ink bg-violet-soft text-violet-ink";
 
@@ -51,7 +53,7 @@ export default function MemberFilters({ rows, view, onChange, onClear }: MemberF
               type="button"
               aria-pressed={view.bands.includes(band)}
               onClick={() => toggleBand(band)}
-              className={`${CONTROL} ${view.bands.includes(band) ? PICKED : PLAIN}`}
+              className={`${CONTROL} ${PRESS} ${view.bands.includes(band) ? PICKED : PLAIN}`}
             >
               {band}
             </button>
@@ -126,7 +128,7 @@ export default function MemberFilters({ rows, view, onChange, onClear }: MemberF
         Short payment history
       </label>
 
-      <button type="button" onClick={onClear} className={`${CONTROL} ${PLAIN}`}>
+      <button type="button" onClick={onClear} className={`${CONTROL} ${PRESS} ${PLAIN}`}>
         Clear filters
       </button>
     </div>
