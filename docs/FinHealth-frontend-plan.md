@@ -62,7 +62,7 @@ These values come straight from the prototype's `styles.css`. Use these tokens e
 | `good` | `#2E7D5B` | Rising good numbers, healthy scores, coverage bars |
 | `warn` | `#C98A2E` | Middle scores, moderate confidence |
 | `bad` | `#B23A2E` | Falling scores, fragile counts, low coverage |
-| `peach-shadow` | `rgba(244, 160, 128, 0.35)` | Stat card shadow |
+| `card-shadow` | `0 1px 2px rgba(83,89,168,.06), 0 12px 28px -10px rgba(83,89,168,.22)` | Stat card shadow |
 | `alert-bg` / `alert-ink` | `#F7E0DC` / `#A33A2D` | Red product alert box |
 | `branch-dot` | `#F08A5D` | Branch markers on the map |
 
@@ -107,7 +107,7 @@ These values come straight from the prototype's `styles.css`. Use these tokens e
 | --- | --- | --- |
 | Side menu | 40 px (bottom right) | Width 250 px |
 | Active menu tab | 26 px (left side), curved corners above and below | Background matches `bg` |
-| Stat card | 36 px | Shadow `6px 8px 14px peach-shadow` |
+| Stat card | 36 px | Shadow `card-shadow` |
 | List card | 40 px | 1 px `border` |
 | Search bar | 10 px | Max width 680 px |
 | Buttons and tags | 3 px | Buttons 44 px tall minimum |

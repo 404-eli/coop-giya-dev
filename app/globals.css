@@ -32,7 +32,6 @@
   --color-bad: #b23a2e;
 
   /* Other */
-  --color-peach-shadow: rgba(244, 160, 128, 0.35);
   --color-alert-bg: #f7e0dc;
   --color-alert-ink: #a33a2d;
   --color-branch-dot: #f08a5d;
@@ -98,7 +97,7 @@
   --radius-map: 16px;
 
   /* Shadow */
-  --shadow-stat: 6px 8px 14px var(--color-peach-shadow);
+  --shadow-card-shadow: 0 1px 2px rgba(83, 89, 168, 0.06), 0 12px 28px -10px rgba(83, 89, 168, 0.22); /* stat card */
   --shadow-drawer: -10px 0 30px rgba(20, 20, 40, 0.08); /* member panel, from reference/styles.css */
   --shadow-lift: 0 4px 10px rgba(20, 20, 40, 0.12); /* a button under the pointer */
 }
