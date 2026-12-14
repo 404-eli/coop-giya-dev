@@ -112,7 +112,7 @@ function vRow(x: unknown, p = "MemberRow", extra: string[] = []): string[] {
 function vDetail(x: unknown, p = "MemberDetail"): string[] {
   const extra = ["transactionSummary", "surveyNote", "recommendations"];
   // Optional: only the engine data has suggestions.
-  const e = vRow(x, p, [...extra, ...["suggestions", "surveyExcerpts"].filter((k) => isObj(x) && k in x)]);
+  const e = vRow(x, p, [...extra, ...["suggestions", "surveyExcerpts", "servicesOnRecord"].filter((k) => isObj(x) && k in x)]);
   field(x, "transactionSummary", isStr, "a string", p, e);
   field(x, "surveyNote", isStr, "a string", p, e);
   const sugs = isObj(x) ? x.suggestions : undefined;
@@ -469,6 +469,12 @@ async function main() {
     all.length > 0 && all.every((s) => allowed.includes(s.serviceName) && s.reason !== "" && s.fee >= 0));
   check("engine suggestions: debt counselling only when something is overdue",
     all.filter((s) => s.serviceName === "Debt Counselling").every((s) => saysOverdue(s.reasonShort)));
+  check("engine services on record: every record up to the as of date is in one panel",
+    panels.reduce((n, m) => n + (m?.servicesOnRecord?.length ?? 0), 0) === taken);
+  check("engine services on record: known status, and only active ones have no end date",
+    panels.every((m) => m?.servicesOnRecord?.every((s) =>
+      ["active", "completed", "stopped"].includes(s.status) && (s.status === "active") === (s.endDate === null))));
+  check("engine board rows carry no service records", engineBoard.every((r) => !("servicesOnRecord" in r)));
   check("engine board rows carry no suggestions", engineBoard.every((r) => !("suggestions" in r)));
   check("engine board rows carry no survey sentences", engineBoard.every((r) => !("surveyExcerpts" in r)));
   const open = asked.find((h) => h.status === "unanswered")!;

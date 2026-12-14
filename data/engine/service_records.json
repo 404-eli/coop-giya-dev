@@ -1,0 +1,601 @@
+{
+  "synthetic": true,
+  "asOf": "2026-11-30",
+  "data": {
+    "M046": [
+      {
+        "serviceName": "FuneCare",
+        "startDate": "2026-11-28",
+        "endDate": null,
+        "status": "active",
+        "remarks": null
+      }
+    ],
+    "M073": [
+      {
+        "serviceName": "Ancillary Rental",
+        "startDate": "2026-11-26",
+        "endDate": "2026-11-27",
+        "status": "stopped",
+        "remarks": null
+      },
+      {
+        "serviceName": "Debt Counselling",
+        "startDate": "2026-09-05",
+        "endDate": null,
+        "status": "active",
+        "remarks": null
+      }
+    ],
+    "M185": [
+      {
+        "serviceName": "Livelihood Loan Referral",
+        "startDate": "2026-11-23",
+        "endDate": null,
+        "status": "active",
+        "remarks": null
+      },
+      {
+        "serviceName": "Daily Savings",
+        "startDate": "2026-11-06",
+        "endDate": null,
+        "status": "active",
+        "remarks": null
+      }
+    ],
+    "M091": [
+      {
+        "serviceName": "GAD Livelihood Training",
+        "startDate": "2026-11-14",
+        "endDate": null,
+        "status": "active",
+        "remarks": "Referred by branch staff"
+      },
+      {
+        "serviceName": "Livelihood Loan Referral",
+        "startDate": "2026-05-08",
+        "endDate": "2026-06-07",
+        "status": "completed",
+        "remarks": null
+      },
+      {
+        "serviceName": "Emergency Share Savings",
+        "startDate": "2026-01-11",
+        "endDate": null,
+        "status": "active",
+        "remarks": null
+      }
+    ],
+    "M075": [
+      {
+        "serviceName": "Debt Counselling",
+        "startDate": "2026-11-14",
+        "endDate": null,
+        "status": "active",
+        "remarks": null
+      }
+    ],
+    "M191": [
+      {
+        "serviceName": "Debt Counselling",
+        "startDate": "2026-11-09",
+        "endDate": null,
+        "status": "active",
+        "remarks": "Referred by branch staff"
+      },
+      {
+        "serviceName": "Financial Literacy Seminar",
+        "startDate": "2025-07-16",
+        "endDate": "2025-08-15",
+        "status": "completed",
+        "remarks": null
+      }
+    ],
+    "M163": [
+      {
+        "serviceName": "Emergency Share Savings",
+        "startDate": "2026-11-09",
+        "endDate": null,
+        "status": "active",
+        "remarks": null
+      }
+    ],
+    "M106": [
+      {
+        "serviceName": "MBA Insurance",
+        "startDate": "2026-10-23",
+        "endDate": "2026-10-29",
+        "status": "stopped",
+        "remarks": null
+      }
+    ],
+    "M184": [
+      {
+        "serviceName": "MBA Insurance",
+        "startDate": "2026-10-22",
+        "endDate": "2026-11-09",
+        "status": "stopped",
+        "remarks": null
+      }
+    ],
+    "M053": [
+      {
+        "serviceName": "Financial Literacy Seminar",
+        "startDate": "2026-10-21",
+        "endDate": "2026-11-20",
+        "status": "completed",
+        "remarks": null
+      }
+    ],
+    "M213": [
+      {
+        "serviceName": "Ancillary Rental",
+        "startDate": "2026-10-16",
+        "endDate": null,
+        "status": "active",
+        "remarks": null
+      }
+    ],
+    "M104": [
+      {
+        "serviceName": "Financial Literacy Seminar",
+        "startDate": "2026-10-15",
+        "endDate": "2026-11-14",
+        "status": "completed",
+        "remarks": null
+      }
+    ],
+    "M061": [
+      {
+        "serviceName": "Livelihood Loan Referral",
+        "startDate": "2026-10-15",
+        "endDate": "2026-11-14",
+        "status": "completed",
+        "remarks": null
+      }
+    ],
+    "M130": [
+      {
+        "serviceName": "Debt Counselling",
+        "startDate": "2026-10-07",
+        "endDate": null,
+        "status": "active",
+        "remarks": null
+      }
+    ],
+    "M152": [
+      {
+        "serviceName": "Emergency Share Savings",
+        "startDate": "2026-10-05",
+        "endDate": null,
+        "status": "active",
+        "remarks": null
+      }
+    ],
+    "M019": [
+      {
+        "serviceName": "Emergency Share Savings",
+        "startDate": "2026-09-26",
+        "endDate": null,
+        "status": "active",
+        "remarks": "Referred by branch staff"
+      },
+      {
+        "serviceName": "Debt Counselling",
+        "startDate": "2024-03-07",
+        "endDate": "2024-06-05",
+        "status": "completed",
+        "remarks": "Finished"
+      }
+    ],
+    "M055": [
+      {
+        "serviceName": "Emergency Share Savings",
+        "startDate": "2026-09-09",
+        "endDate": null,
+        "status": "active",
+        "remarks": null
+      }
+    ],
+    "M151": [
+      {
+        "serviceName": "Livelihood Loan Referral",
+        "startDate": "2026-08-31",
+        "endDate": "2026-09-30",
+        "status": "completed",
+        "remarks": null
+      },
+      {
+        "serviceName": "Financial Literacy Seminar",
+        "startDate": "2026-08-27",
+        "endDate": "2026-09-26",
+        "status": "completed",
+        "remarks": null
+      }
+    ],
+    "M058": [
+      {
+        "serviceName": "Debt Counselling",
+        "startDate": "2026-07-26",
+        "endDate": "2026-09-11",
+        "status": "stopped",
+        "remarks": "Missed contributions"
+      }
+    ],
+    "M183": [
+      {
+        "serviceName": "FuneCare",
+        "startDate": "2026-07-23",
+        "endDate": null,
+        "status": "active",
+        "remarks": null
+      }
+    ],
+    "M131": [
+      {
+        "serviceName": "GAD Livelihood Training",
+        "startDate": "2026-07-07",
+        "endDate": "2026-08-21",
+        "status": "stopped",
+        "remarks": "Stopped attending"
+      }
+    ],
+    "M023": [
+      {
+        "serviceName": "Debt Counselling",
+        "startDate": "2026-06-28",
+        "endDate": "2026-09-04",
+        "status": "stopped",
+        "remarks": null
+      }
+    ],
+    "M012": [
+      {
+        "serviceName": "Debt Counselling",
+        "startDate": "2026-06-21",
+        "endDate": "2026-09-19",
+        "status": "completed",
+        "remarks": null
+      }
+    ],
+    "M158": [
+      {
+        "serviceName": "Debt Counselling",
+        "startDate": "2026-06-20",
+        "endDate": "2026-07-10",
+        "status": "stopped",
+        "remarks": "Missed contributions"
+      }
+    ],
+    "M137": [
+      {
+        "serviceName": "Financial Literacy Seminar",
+        "startDate": "2026-05-31",
+        "endDate": "2026-06-30",
+        "status": "completed",
+        "remarks": null
+      }
+    ],
+    "M199": [
+      {
+        "serviceName": "FuneCare",
+        "startDate": "2026-05-21",
+        "endDate": null,
+        "status": "active",
+        "remarks": "Referred by branch staff"
+      }
+    ],
+    "M147": [
+      {
+        "serviceName": "Livelihood Loan Referral",
+        "startDate": "2026-05-16",
+        "endDate": "2026-06-15",
+        "status": "completed",
+        "remarks": null
+      },
+      {
+        "serviceName": "Financial Literacy Seminar",
+        "startDate": "2025-04-08",
+        "endDate": "2025-05-08",
+        "status": "completed",
+        "remarks": null
+      }
+    ],
+    "M120": [
+      {
+        "serviceName": "Debt Counselling",
+        "startDate": "2026-04-21",
+        "endDate": "2026-07-20",
+        "status": "completed",
+        "remarks": "Finished"
+      },
+      {
+        "serviceName": "GAD Livelihood Training",
+        "startDate": "2025-12-22",
+        "endDate": "2026-02-05",
+        "status": "completed",
+        "remarks": null
+      }
+    ],
+    "M067": [
+      {
+        "serviceName": "Debt Counselling",
+        "startDate": "2026-04-18",
+        "endDate": "2026-04-23",
+        "status": "stopped",
+        "remarks": null
+      }
+    ],
+    "M180": [
+      {
+        "serviceName": "Ancillary Rental",
+        "startDate": "2026-03-19",
+        "endDate": null,
+        "status": "active",
+        "remarks": null
+      }
+    ],
+    "M173": [
+      {
+        "serviceName": "MBA Insurance",
+        "startDate": "2026-03-19",
+        "endDate": "2026-05-16",
+        "status": "stopped",
+        "remarks": "Stopped attending"
+      },
+      {
+        "serviceName": "Livelihood Loan Referral",
+        "startDate": "2025-06-23",
+        "endDate": "2025-07-02",
+        "status": "stopped",
+        "remarks": "Missed contributions"
+      },
+      {
+        "serviceName": "Emergency Share Savings",
+        "startDate": "2025-02-16",
+        "endDate": "2025-08-08",
+        "status": "stopped",
+        "remarks": "Missed contributions"
+      }
+    ],
+    "M062": [
+      {
+        "serviceName": "Daily Savings",
+        "startDate": "2026-03-12",
+        "endDate": null,
+        "status": "active",
+        "remarks": null
+      }
+    ],
+    "M028": [
+      {
+        "serviceName": "Financial Literacy Seminar",
+        "startDate": "2026-03-05",
+        "endDate": "2026-04-04",
+        "status": "completed",
+        "remarks": "Finished"
+      },
+      {
+        "serviceName": "FuneCare",
+        "startDate": "2026-01-02",
+        "endDate": "2026-07-19",
+        "status": "stopped",
+        "remarks": "Missed contributions"
+      }
+    ],
+    "M113": [
+      {
+        "serviceName": "Financial Literacy Seminar",
+        "startDate": "2026-02-26",
+        "endDate": "2026-03-28",
+        "status": "completed",
+        "remarks": "Finished"
+      }
+    ],
+    "M037": [
+      {
+        "serviceName": "Financial Literacy Seminar",
+        "startDate": "2026-02-23",
+        "endDate": "2026-03-25",
+        "status": "completed",
+        "remarks": null
+      }
+    ],
+    "M124": [
+      {
+        "serviceName": "Ancillary Rental",
+        "startDate": "2026-02-18",
+        "endDate": null,
+        "status": "active",
+        "remarks": null
+      }
+    ],
+    "M057": [
+      {
+        "serviceName": "Debt Counselling",
+        "startDate": "2026-02-17",
+        "endDate": "2026-05-18",
+        "status": "completed",
+        "remarks": null
+      },
+      {
+        "serviceName": "Emergency Share Savings",
+        "startDate": "2025-07-05",
+        "endDate": "2026-06-28",
+        "status": "stopped",
+        "remarks": "Stopped attending"
+      }
+    ],
+    "M100": [
+      {
+        "serviceName": "FuneCare",
+        "startDate": "2026-01-23",
+        "endDate": null,
+        "status": "active",
+        "remarks": null
+      }
+    ],
+    "M110": [
+      {
+        "serviceName": "Debt Counselling",
+        "startDate": "2025-12-28",
+        "endDate": "2026-03-28",
+        "status": "completed",
+        "remarks": null
+      }
+    ],
+    "M003": [
+      {
+        "serviceName": "Ancillary Rental",
+        "startDate": "2025-12-23",
+        "endDate": null,
+        "status": "active",
+        "remarks": null
+      }
+    ],
+    "M160": [
+      {
+        "serviceName": "Debt Counselling",
+        "startDate": "2025-12-17",
+        "endDate": "2026-03-17",
+        "status": "completed",
+        "remarks": null
+      }
+    ],
+    "M071": [
+      {
+        "serviceName": "Ancillary Rental",
+        "startDate": "2025-12-16",
+        "endDate": null,
+        "status": "active",
+        "remarks": null
+      }
+    ],
+    "M177": [
+      {
+        "serviceName": "Debt Counselling",
+        "startDate": "2025-12-15",
+        "endDate": "2026-03-15",
+        "status": "completed",
+        "remarks": "Finished"
+      }
+    ],
+    "M056": [
+      {
+        "serviceName": "Debt Counselling",
+        "startDate": "2025-12-04",
+        "endDate": "2026-03-04",
+        "status": "completed",
+        "remarks": null
+      }
+    ],
+    "M042": [
+      {
+        "serviceName": "Livelihood Loan Referral",
+        "startDate": "2025-09-15",
+        "endDate": "2025-10-15",
+        "status": "completed",
+        "remarks": null
+      }
+    ],
+    "M068": [
+      {
+        "serviceName": "Financial Literacy Seminar",
+        "startDate": "2025-01-25",
+        "endDate": "2025-02-24",
+        "status": "completed",
+        "remarks": null
+      }
+    ],
+    "M102": [
+      {
+        "serviceName": "Ancillary Rental",
+        "startDate": "2025-01-19",
+        "endDate": null,
+        "status": "active",
+        "remarks": null
+      }
+    ],
+    "M038": [
+      {
+        "serviceName": "FuneCare",
+        "startDate": "2025-01-17",
+        "endDate": "2026-01-17",
+        "status": "completed",
+        "remarks": null
+      }
+    ],
+    "M017": [
+      {
+        "serviceName": "Financial Literacy Seminar",
+        "startDate": "2025-01-12",
+        "endDate": "2025-02-11",
+        "status": "completed",
+        "remarks": null
+      }
+    ],
+    "M072": [
+      {
+        "serviceName": "Debt Counselling",
+        "startDate": "2025-01-08",
+        "endDate": "2025-04-08",
+        "status": "completed",
+        "remarks": null
+      }
+    ],
+    "M117": [
+      {
+        "serviceName": "Ancillary Rental",
+        "startDate": "2024-11-19",
+        "endDate": null,
+        "status": "active",
+        "remarks": "Referred by branch staff"
+      }
+    ],
+    "M051": [
+      {
+        "serviceName": "MBA Insurance",
+        "startDate": "2024-09-22",
+        "endDate": "2025-09-22",
+        "status": "completed",
+        "remarks": null
+      }
+    ],
+    "M138": [
+      {
+        "serviceName": "Financial Literacy Seminar",
+        "startDate": "2024-08-04",
+        "endDate": "2024-09-03",
+        "status": "completed",
+        "remarks": null
+      }
+    ],
+    "M076": [
+      {
+        "serviceName": "GAD Livelihood Training",
+        "startDate": "2024-05-27",
+        "endDate": "2024-07-11",
+        "status": "completed",
+        "remarks": "Finished"
+      }
+    ],
+    "M210": [
+      {
+        "serviceName": "Debt Counselling",
+        "startDate": "2024-02-15",
+        "endDate": "2024-05-15",
+        "status": "completed",
+        "remarks": "Finished"
+      }
+    ],
+    "M054": [
+      {
+        "serviceName": "Financial Literacy Seminar",
+        "startDate": "2024-01-20",
+        "endDate": "2024-02-19",
+        "status": "completed",
+        "remarks": null
+      }
+    ]
+  }
+}

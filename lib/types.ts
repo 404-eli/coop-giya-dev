@@ -40,12 +40,20 @@ export type Suggestion = {
   serviceName: string; reason: string; fee: number;                 // Derived: fixed rules
 };
 
+// A service the member has taken, from the coop's records.
+export type ServiceRecord = {
+  serviceName: string; startDate: string; endDate: string | null;  // Raw, ISO dates
+  status: 'active' | 'completed' | 'stopped';                     // Raw
+  remarks: string | null;                                         // Raw
+};
+
 export type MemberDetail = MemberRow & {
   transactionSummary: string;                                       // AI
   surveyNote: string;                                               // Derived
   recommendations: Recommendation[];
   suggestions?: Suggestion[];                                       // Derived: not in the sample
   surveyExcerpts?: SurveyExcerpt[];                                 // engine only
+  servicesOnRecord?: ServiceRecord[];                               // engine only, newest first
 };
 
 export type HelpRequest = {

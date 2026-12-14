@@ -37,6 +37,12 @@ const ELEMENTS: { key: keyof ScoreParts; label: string }[] = [
 
 const OUTCOME_COLOR = { good: "text-good", bad: "text-bad", pending: "text-muted" } as const;
 
+const STATUS = {
+  active: { label: "Active", color: "text-violet-ink" },
+  completed: { label: "Completed", color: "text-good" },
+  stopped: { label: "Stopped", color: "text-muted" },
+} as const;
+
 const SECTION = "border-b border-rule px-8 py-[22px] last:border-b-0";
 const LABEL = "m-0 mb-3.5 font-mono text-[11px] tracking-[0.16em] text-muted uppercase";
 const FOCUSABLE = 'button, [href], input, select, textarea, [tabindex]:not([tabindex="-1"])';
@@ -253,27 +259,60 @@ export default function MemberDrawer({ memberId, onClose }: MemberDrawerProps) {
               </div>
             )}
 
-            <div className={SECTION}>
-              <p className={LABEL}>Recommendations and what came of them</p>
-              {member.recommendations.length === 0 ? (
-                <p className="m-0 text-[16px] text-muted">No recommendations yet</p>
-              ) : (
-                member.recommendations.map((rec, i) => (
-                  <div
-                    key={i}
-                    className="grid grid-cols-[90px_minmax(0,1fr)] gap-4 border-b border-rule py-3.5 last:border-b-0"
-                  >
-                    <time dateTime={rec.date} className="font-mono text-[13px] text-muted">
-                      {formatMonthYear(rec.date)}
-                    </time>
-                    <div>
-                      <b className="block font-semibold">{rec.productName}</b>
-                      <span className={OUTCOME_COLOR[rec.outcomeStatus]}>{rec.outcomeText}</span>
+            {member.servicesOnRecord ? (
+              <div className={SECTION}>
+                <p className={LABEL}>Services on record</p>
+                <p className="m-0 mb-2 text-[13px] text-muted">
+                  What the member has taken. Regular savings is not listed, since every member has it.
+                </p>
+                {member.servicesOnRecord.length === 0 ? (
+                  <p className="m-0 text-[16px] text-muted">No other services on record</p>
+                ) : (
+                  <ul className="m-0 list-none p-0">
+                    {member.servicesOnRecord.map((record) => (
+                      <li
+                        key={`${record.serviceName}-${record.startDate}`}
+                        className="border-b border-rule py-3 last:border-b-0"
+                      >
+                        <span className="flex items-baseline justify-between gap-4">
+                          <b className="font-semibold">{record.serviceName}</b>
+                          <span className={`text-[14px] ${STATUS[record.status].color}`}>
+                            {STATUS[record.status].label}
+                          </span>
+                        </span>
+                        <span className="block text-[13px] text-muted">
+                          Started {formatDate(record.startDate)}
+                          {record.endDate && `, ended ${formatDate(record.endDate)}`}
+                        </span>
+                        {record.remarks && <span className="block text-[13px] text-muted">{record.remarks}</span>}
+                      </li>
+                    ))}
+                  </ul>
+                )}
+              </div>
+            ) : (
+              <div className={SECTION}>
+                <p className={LABEL}>Recommendations and what came of them</p>
+                {member.recommendations.length === 0 ? (
+                  <p className="m-0 text-[16px] text-muted">No recommendations yet</p>
+                ) : (
+                  member.recommendations.map((rec, i) => (
+                    <div
+                      key={i}
+                      className="grid grid-cols-[90px_minmax(0,1fr)] gap-4 border-b border-rule py-3.5 last:border-b-0"
+                    >
+                      <time dateTime={rec.date} className="font-mono text-[13px] text-muted">
+                        {formatMonthYear(rec.date)}
+                      </time>
+                      <div>
+                        <b className="block font-semibold">{rec.productName}</b>
+                        <span className={OUTCOME_COLOR[rec.outcomeStatus]}>{rec.outcomeText}</span>
+                      </div>
                     </div>
-                  </div>
-                ))
-              )}
-            </div>
+                  ))
+                )}
+              </div>
+            )}
 
             <div className={SECTION}>
               <div className="flex flex-wrap gap-3">

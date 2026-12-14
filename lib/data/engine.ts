@@ -18,6 +18,7 @@ import type {
   MemberRow,
   ScoreHistory,
   ProductResult,
+  ServiceRecord,
   ServiceUse,
   Stats,
   SurveyExcerpt,
@@ -28,6 +29,7 @@ import answersFile from "@/data/engine/answers.json";
 import helpFile from "@/data/engine/help.json";
 import historyFile from "@/data/engine/history.json";
 import membersFile from "@/data/engine/members.json";
+import serviceRecordsFile from "@/data/engine/service_records.json";
 import servicesFile from "@/data/engine/services.json";
 import summaryFile from "@/data/engine/summary.json";
 
@@ -106,7 +108,12 @@ export async function getMember(id: string): Promise<MemberDetail | null> {
   const suggestions = structuredClone(record.suggestions);
   // Missing until the export that writes them has been run.
   const surveyExcerpts = structuredClone(record.surveyExcerpts) as SurveyExcerpt[] | undefined;
-  return { ...toRow(record), transactionSummary, surveyNote, recommendations: [], suggestions, surveyExcerpts, aiText };
+  const held = serviceRecordsFile.data as Record<string, ServiceRecord[] | undefined>;
+  const servicesOnRecord = structuredClone(held[record.id] ?? []);
+  return {
+    ...toRow(record), transactionSummary, surveyNote, recommendations: [], suggestions, surveyExcerpts,
+    servicesOnRecord, aiText,
+  };
 }
 
 /** Newest first. */
