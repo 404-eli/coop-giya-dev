@@ -1,6 +1,13 @@
 @import "tailwindcss";
 
 /*
+ * Tailwind applies hover styles only where the main pointer can hover. Touchscreen
+ * laptops such as a Surface can report that it cannot, even with a mouse or trackpad
+ * in use, which turns every hover effect off. This applies them on any device.
+ */
+@custom-variant hover (&:hover);
+
+/*
  * Design tokens. Source: section 4 of docs/FinHealth-frontend-plan.md,
  * which comes from reference/styles.css. Components use these names only.
  * Never type a raw hex color outside this block.
