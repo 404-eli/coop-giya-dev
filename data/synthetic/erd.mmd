@@ -1,0 +1,68 @@
+erDiagram
+    barangays ||--|{ members : houses
+    members ||--|{ loans : borrows
+    loans ||--|{ repayments : schedules
+    members ||--|{ savings_transactions : posts
+    members ||--o{ services_availed : avails
+    services_catalog ||--o{ services_availed : defines
+    members ||--o{ survey_index : answers
+    survey_index ||--|| survey_responses : has_text
+
+    barangays {
+        string barangay PK
+        int member_count
+    }
+    members {
+        string member_id PK
+        string barangay FK
+        string full_name
+        string occupation
+    }
+    loans {
+        string loan_id PK
+        string member_id FK
+        string product
+        int principal
+        date release_date
+        int term_months
+        decimal monthly_installment
+    }
+    repayments {
+        string loan_id PK, FK
+        int installment_no PK
+        date due_date
+        decimal amount_due
+        date date_paid
+        decimal amount_paid
+    }
+    savings_transactions {
+        string txn_id PK
+        string member_id FK
+        date date
+        string type
+        int amount
+        int balance_after
+    }
+    services_catalog {
+        string service_id PK
+        string service_name
+        string category
+    }
+    services_availed {
+        string availed_id PK
+        string member_id FK
+        string service_id FK
+        date availed_date
+        string status
+    }
+    survey_index {
+        string response_id PK
+        string member_id FK
+        int line_number
+        date date
+    }
+    survey_responses {
+        int line_number PK
+        string response_text
+    }
+    
