@@ -14,10 +14,7 @@ export default function CoverageLoading() {
         ))}
       </StatGrid>
       <Skeleton className="mb-9 h-[53px] max-w-[680px] rounded-search" />
-      <ListCard
-        title="Surveyed against estimated"
-        subtitle="Thin coverage quietly weakens every score in that barangay"
-      >
+      <ListCard title="Loading coverage…">
         {[0, 1, 2, 3, 4, 5, 6].map((i) => (
           <div key={i} className="border-b border-rule px-7 py-3.5 last:border-b-0">
             <Skeleton className="h-[42px] w-full" />

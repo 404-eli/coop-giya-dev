@@ -7,17 +7,14 @@ import StatGrid from "@/components/ui/StatGrid";
 export default function BoardLoading() {
   return (
     <div role="status" aria-label="Loading members">
-      <PageTitle
-        title="Members needing attention"
-        subtitle="Ranked by how far scores have fallen, not by loan size."
-      />
+      <PageTitle title="Members needing attention" />
       <StatGrid>
         {[0, 1, 2, 3].map((i) => (
           <Skeleton key={i} className="h-[195px] rounded-stat" />
         ))}
       </StatGrid>
       <Skeleton className="mb-9 h-[53px] max-w-[680px] rounded-search" />
-      <ListCard title="Ranked by need" subtitle="Loading members…">
+      <ListCard title="Loading members…">
         {[0, 1, 2, 3, 4].map((i) => (
           <div key={i} className="flex items-start gap-6 border-b border-rule px-7 py-4 last:border-b-0">
             <Skeleton className="mt-1 h-4 w-6" />

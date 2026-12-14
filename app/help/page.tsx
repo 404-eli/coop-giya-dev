@@ -32,11 +32,6 @@ export default async function HelpPage() {
     <>
       <PageTitle
         title="Asked for help"
-        subtitle={
-          usingEngineData
-            ? "Made up requests for this demo. There is no member app yet, so no real member sent these."
-            : 'Members who tapped "I need help with this" in their own app.'
-        }
       />
       <BranchStats stats={stats} />
       <HelpRequestList requests={requests} now={now} members={members} />

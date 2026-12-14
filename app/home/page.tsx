@@ -33,11 +33,6 @@ export default async function HomePage() {
     <>
       <PageTitle
         title="Home"
-        subtitle={
-          usingEngineData
-            ? "How members are doing, where they are, and who to check on first."
-            : "Where Tagum Coop members are across the Philippines, and how many are fragile."
-        }
       />
       <BranchStats stats={stats} />
       {!stats && <div className="h-6" />}

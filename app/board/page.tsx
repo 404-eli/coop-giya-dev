@@ -19,11 +19,6 @@ export default async function BoardPage() {
     <>
       <PageTitle
         title="Members needing attention"
-        subtitle={
-          usingEngineData
-            ? "Filter and sort to find who to check on."
-            : "Ranked by how far scores have fallen, not by loan size."
-        }
       />
       <BranchStats stats={stats} />
       {!stats && <div className="h-6" />}

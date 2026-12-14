@@ -7,17 +7,14 @@ import StatGrid from "@/components/ui/StatGrid";
 export default function HelpLoading() {
   return (
     <div role="status" aria-label="Loading help requests">
-      <PageTitle
-        title="Asked for help"
-        subtitle='Members who tapped "I need help with this" in their own app.'
-      />
+      <PageTitle title="Asked for help" />
       <StatGrid>
         {[0, 1, 2, 3].map((i) => (
           <Skeleton key={i} className="h-[195px] rounded-stat" />
         ))}
       </StatGrid>
       <Skeleton className="mb-9 h-[53px] max-w-[680px] rounded-search" />
-      <ListCard title="They came to you" subtitle="Loading requests…">
+      <ListCard title="Loading requests…">
         {[0, 1, 2].map((i) => (
           <div key={i} className="border-b border-rule px-7 pt-[22px] pb-6 last:border-b-0">
             <Skeleton className="h-5 w-64" />

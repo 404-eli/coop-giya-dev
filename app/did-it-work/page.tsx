@@ -26,9 +26,11 @@ export default async function DidItWorkPage() {
       <>
         <PageTitle
           title="Did it work?"
-          subtitle="Too few records to judge. This shows what changed, not what the service caused. All data is synthetic."
+          subtitle="Product results and score history of members"
         />
-        <ProductTable products={await getExampleProducts()} example />
+        <div className="mt-6">
+          <ProductTable products={await getExampleProducts()} example />
+        </div>
         <h3 className="mt-10 mb-0 font-head text-[18px] font-medium text-ink">From the synthetic records</h3>
         <MemberHistoryCard months={history.months} members={history.members} />
         <BranchHistory months={history.months} branch={history.branch} />
@@ -46,7 +48,6 @@ export default async function DidItWorkPage() {
     <>
       <PageTitle
         title="Did it work?"
-        subtitle="Members who got a recommendation 3 or 6 months ago, against members who didn't."
       />
       <ResultsStats summary={summary} />
       <ProductTable products={products} />
